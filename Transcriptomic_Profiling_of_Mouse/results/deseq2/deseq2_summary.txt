@@ -1,0 +1,8 @@
+dpi 11  [total / up / down]
+  article                       :   936 /   789 /   147
+  p < 0.05,    |log2FC| >= 1.5  :  2265 /  1532 /   733
+  padj < 0.05, |log2FC| >  1.5  :   920 /   776 /   144
+dpi 33  [total / up / down]
+  article                       :  2081 /  1908 /   173
+  p < 0.05,    |log2FC| >= 1.5  :  3624 /  2984 /   640
+  padj < 0.05, |log2FC| >  1.5  :  1994 /  1832 /   162

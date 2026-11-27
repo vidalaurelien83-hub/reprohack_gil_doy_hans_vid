@@ -1,0 +1,18 @@
+figures/venn_2B : zones non vides (nous / article)  AU=Acute_up AD=Acute_down CU=Chronic_up CD=Chronic_down
+  AU             570 /   169
+  AD             648 /   139
+  CU            2020 /  1288
+  CD             557 /   165
+  AU&CU          937 /   618
+  AU&CD           25 /     2
+  AD&CU           27 /     2
+  AD&CD           58 /     6
+figures/venn_2B_padj : zones non vides (nous / article)  AU=Acute_up AD=Acute_down CU=Chronic_up CD=Chronic_down
+  AU             169 /   169
+  AD             138 /   139
+  CU            1227 /  1288
+  CD             154 /   165
+  AU&CU          603 /   618
+  AU&CD            4 /     2
+  AD&CU            2 /     2
+  AD&CD            4 /     6

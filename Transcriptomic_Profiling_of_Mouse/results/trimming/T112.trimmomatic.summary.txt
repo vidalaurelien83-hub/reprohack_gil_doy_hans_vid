@@ -1,0 +1,9 @@
+Input Read Pairs: 33537239
+Both Surviving Reads: 31643033
+Both Surviving Read Percent: 94.35
+Forward Only Surviving Reads: 1387150
+Forward Only Surviving Read Percent: 4.14
+Reverse Only Surviving Reads: 287142
+Reverse Only Surviving Read Percent: 0.86
+Dropped Reads: 219914
+Dropped Read Percent: 0.66
