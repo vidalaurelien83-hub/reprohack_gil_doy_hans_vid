@@ -17,6 +17,8 @@ suppressPackageStartupMessages({
 })
 
 args        <- commandArgs(trailingOnly = TRUE)
+p_cut       <- as.numeric(Sys.getenv('DETS_PVALUE', '0.05'))
+lfc_cut     <- as.numeric(Sys.getenv('DETS_LFC', '1.5'))
 sheet_file  <- args[1]
 gtf_file    <- args[2]
 quant_files <- args[-c(1, 2)]
@@ -80,8 +82,8 @@ for (dpi in c(11, 33)) {
   write.table(out, paste0('results_dpi', dpi, '.tsv'), sep = '\t', quote = FALSE, row.names = FALSE)
 
   # --- 4. Sélection des DETs (les deux formulations de l'article) -----
-  det      <- out[!is.na(out$pvalue) & out$pvalue < 0.05 & abs(out$log2FoldChange) >= 1.5, ]
-  det_padj <- out[!is.na(out$padj)   & out$padj   < 0.05 & abs(out$log2FoldChange) >  1.5, ]
+  det      <- out[!is.na(out$pvalue) & out$pvalue < p_cut & abs(out$log2FoldChange) >= lfc_cut, ]
+  det_padj <- out[!is.na(out$padj)   & out$padj   < p_cut & abs(out$log2FoldChange) >  lfc_cut, ]
   write.table(det,      paste0('det_dpi', dpi, '.tsv'),      sep = '\t', quote = FALSE, row.names = FALSE)
   write.table(det_padj, paste0('det_dpi', dpi, '_padj.tsv'), sep = '\t', quote = FALSE, row.names = FALSE)
 

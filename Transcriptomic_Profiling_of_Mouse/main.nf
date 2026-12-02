@@ -15,11 +15,14 @@ params.gtf_url     = 'https://ftp.ensembl.org/pub/release-100/gtf/mus_musculus/M
 params.trim_adapters = '/opt/conda/share/trimmomatic/adapters/TruSeq3-PE.fa'
 params.trim_args     = "ILLUMINACLIP:${params.trim_adapters}:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36"
 // Les FASTQ de l'ENA sont déjà nettoyés : leur nombre de reads est exactement
-// la colonne "Clean reads" du Tableau 1. --skip_trimming les donne
-// directement à Salmon, sans repasser par Trimmomatic.
-params.skip_trimming = false
+// la colonne "Clean reads" du Tableau 1 : pas de Trimmomatic par défaut.
+params.skip_trimming = true
 // Salmon library type is automatically inferred; these bias/mapping options are recorded here.
-params.salmon_extra  = '--validateMappings --seqBias --gcBias'
+params.salmon_k       = 31
+params.salmon_libtype = 'A'
+params.salmon_extra   = '--seqBias --gcBias'
+params.dets_pvalue    = 0.05
+params.dets_lfc       = 1.5
 // Optional GO/KEGG enrichment with the clusterProfiler image.
 params.run_enrichment = false
 
@@ -27,6 +30,11 @@ process DOWNLOAD_FASTQ {
     tag "$sample"
     container = "${projectDir}/images/wget_1.21.3.sif"
     publishDir "${params.datadir}/fastq", mode: 'symlink'
+    // Téléchargement corrompu ou erreur serveur : on recommence (3 fois max),
+    // avec 4 téléchargements simultanés au plus pour ne pas saturer l'EBI.
+    errorStrategy 'retry'
+    maxRetries 3
+    maxForks 4
 
     input:
     tuple val(sample), val(url1), val(md51), val(url2), val(md52)
@@ -101,7 +109,7 @@ process SALMON_INDEX {
 
     script:
     """
-    salmon index -t ${cdna} -i salmon_index -k 31
+    salmon index -t ${cdna} -i salmon_index -k ${params.salmon_k}
     """
 }
 
@@ -121,7 +129,7 @@ process SALMON_QUANT {
     script:
     """
     set -euo pipefail
-    salmon quant -i ${index} -l A -1 ${read1} -2 ${read2} \\
+    salmon quant -i ${index} -l ${params.salmon_libtype} -1 ${read1} -2 ${read2} \\
       -p ${task.cpus} ${params.salmon_extra} -o ${sample}_quant
     cp ${sample}_quant/quant.sf ${sample}.quant.sf
     """
@@ -146,6 +154,7 @@ process DESEQ2 {
     script:
     """
     set -euo pipefail
+    DETS_PVALUE=${params.dets_pvalue} DETS_LFC=${params.dets_lfc} \\
     Rscript "${projectDir}/bin/deseq2.R" '${samplesheet}' '${gtf}' *.quant.sf | tee deseq2_summary.txt
     """
 }
