@@ -9,3 +9,15 @@ images/
 *.sif
 figures_vm/
 biblio/
+
+# LaTeX (fichiers auxiliaires de compilation)
+Rapport_latex/*.aux
+Rapport_latex/*.log
+Rapport_latex/*.fdb_latexmk
+Rapport_latex/*.fls
+Rapport_latex/*.synctex.gz
+Rapport_latex/*.out
+Rapport_latex/*.toc
+
+# Fichiers de verrou Word
+~$*

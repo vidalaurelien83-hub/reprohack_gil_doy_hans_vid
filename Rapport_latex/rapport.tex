@@ -1,0 +1,361 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{needspace} % garde un titre avec le tableau qui le suit
+\usepackage[section]{placeins} % les flottants ne dépassent pas leur section
+\usepackage{soul}
+\usepackage{parskip}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{media/}}
+
+% Texte à compléter / vérifier (apparaît en rouge dans le PDF)
+\newcommand{\afaire}[1]{\textcolor{red}{[À compléter : #1]}}
+% Nom d'outil, de fichier ou de paramètre
+\newcommand{\code}[1]{\texttt{#1}}
+% Colonne de tableau qui passe à la ligne, alignée à gauche
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\title{Rapport~Hackathon Reproductibilité}
+\author{DOYON Valentin, GILBERT Mélina, HANS Héli, VIDAL Aurélien}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+% ---------------------------------------------------------------------------
+\section*{I. Introduction}
+
+\subsection*{1) Crise de la reproductibilité}
+
+Depuis une quinzaine d'années, la recherche scientifique fait face à une
+« crise de la reproductibilité » : une part importante des résultats
+publiés ne peut pas être retrouvée par d'autres équipes.
+Ce problème vient souvent d'un manque de transparence
+sur les données, les méthodes utilisées et les analyses.
+
+Il faut distinguer la \textbf{reproductibilité}, qui consiste à obtenir
+les mêmes résultats à partir des mêmes données et des mêmes méthodes, de
+la \textbf{réplicabilité}, qui consiste à retrouver les mêmes
+conclusions à partir de nouvelles données. En bio-informatique, la
+reproductibilité devrait en théorie être simple à atteindre puisque les
+analyses sont informatiques. En pratique, elle dépend de nombreux
+éléments souvent mal documentés : la version des outils et des
+bibliothèques, les paramètres choisis ou encore la disponibilité du
+code.
+
+Plusieurs bonnes pratiques permettent de limiter ces problèmes : publier
+les données brutes dans des bases publiques comme GEO ou SRA, en suivant
+les principes FAIR (données faciles à trouver, accessibles,
+interopérables et réutilisables), suivre le code avec un gestionnaire de
+version comme Git, figer l'environnement logiciel dans
+des conteneurs (Docker, Apptainer), et automatiser les analyses avec un
+gestionnaire de workflow comme Nextflow ou Snakemake.
+
+\subsection*{2) Présentation du projet}
+
+Dans ce projet, nous avons utilisé ces pratiques dans le but de
+reproduire certaines figures de deux articles~:
+
+\begin{itemize}
+  \item \textbf{Intracellular \emph{Staphylococcus aureus} persisters upon
+  antibiotic exposure, Peyrusson, F., Varet, H., Nguyen, T.K. \emph{et
+  al.}, 2020}
+\end{itemize}
+
+Cet article s`intéresse aux cellules persistantes c'est-à-dire des
+cellules bactériennes qui ont un phénotype transitoire avec un état de
+non-prolifération et une tolérance aux antibiotiques. L'article vise à
+montrer la présence de cellules persistantes de \emph{S. aureus} au sein
+de cellules hôtes infectées.
+
+L'objectif du projet était de reproduire l'analyse des données de RNA-seq
+afin de montrer une synthèse protéique dérégulée mais active dans les
+cellules persistantes. Nous devions reproduire deux figures~:
+
+\begin{figure}[H]
+  \centering
+  % Les deux images ont la même hauteur pour être alignées
+  \begin{minipage}[t]{0.47\textwidth}
+    \vspace{0pt}
+    \centering
+    \includegraphics[height=5.5cm,width=\linewidth,keepaspectratio]{image1.jpeg}
+
+    \medskip
+    \raggedright\small
+    \underline{Figure 3C~:} Représentation graphique des gènes liés à la
+    traduction. Le graphique représente le logarithme en base 2 du
+    changement d'expression en fonction du logarithme en
+    base 2 de la moyenne (signal d'expression moyen sur
+    l'ensemble des échantillons). Les membres typiques de la
+    fonction sont indiqués et les aminoacyl-ARNt synthétases sont
+    représentées en noir. La ligne pointillée indique le niveau
+    d'expression basal dans les échantillons témoins. La
+    significativité statistique est basée sur la valeur P ajustée.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.47\textwidth}
+    \vspace{0pt}
+    \centering
+    \includegraphics[height=5.5cm,width=\linewidth,keepaspectratio]{image2.png}
+
+    \medskip
+    \raggedright\small
+    \underline{Figure 3 Supplémentaire :} Graphique MA de
+    l'ensemble complet de données de séquençage
+    d'ARN. Le graphique présente le changement
+    d'expression (log2 Fold Change) en fonction du nombre
+    moyen de comptes pour l'ensemble des échantillons. Les
+    points rouges représentent les gènes présentant une expression
+    différentielle significative, sur la base de la p-value ajustée.
+  \end{minipage}
+\end{figure}
+
+\begin{itemize}
+  \item \textbf{Transcriptomic Profiling of Mouse Brain During Acute and
+  Chronic Infections by \emph{Toxoplasma gondii} Oocysts, Hu R-S, He
+  J-J, Elsheikha HM, Zou Y, Ehsan M, Ma Q-N, Zhu X-Q and Cong W, 2020}
+\end{itemize}
+
+Cet article s'intéresse au parasite \emph{Toxoplasma gondii}, un parasite
+eucaryote intracellulaire capable d'infecter de nombreux vertébrés, y
+compris l'Homme. Ce parasite peut atteindre divers organes dont le
+système nerveux central et persister dans le cerveau sous forme de
+kystes. L'article vise à montrer comment l'infection cérébrale par
+\emph{Toxoplasma gondii} modifie le transcriptome de la souris au cours
+du temps. L'objectif du projet était de reproduire les données de
+RNA-seq afin de montrer comment l'infection par
+\emph{Toxoplasma gondii} modifie le transcriptome du cerveau de souris.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.6\textwidth]{image3.jpeg}
+
+  \medskip
+
+  \begin{minipage}{0.6\textwidth}
+    \raggedright\small
+    \underline{Figure 2B~:} Diagramme de Venn illustrant le chevauchement des DET
+    dans le cerveau de souris présentant une infection aiguë et chronique, y
+    compris les transcrits surexprimés et sous-exprimés.
+  \end{minipage}
+\end{figure}
+
+\begin{quote}
+Les auteurs ont comparé des souris infectées à des souris témoins à deux
+moments après l'infection : 11 jours, qui correspond à
+la phase aiguë, et 33 jours, qui correspond à la phase chronique. Chaque
+groupe comptait trois souris. Nous devions reproduire la figure 2B, un
+diagramme de Venn qui compare les transcrits différentiellement exprimés
+(DETs) entre les deux phases, séparément pour les transcrits surexprimés
+et sous-exprimés. Les auteurs identifient 936 DETs en phase aiguë (789
+surexprimés et 147 sous-exprimés) et 2 081 en phase chronique (1 908
+surexprimés et 173 sous-exprimés). Parmi les transcrits surexprimés, 618
+sont communs aux deux phases, ce qui suggère une réponse immunitaire de
+l'hôte qui s'installe dès la phase aiguë
+et se maintient ensuite. À l'inverse, seuls 6 transcrits
+sous-exprimés sont communs, ce qui montre que la répression des gènes
+diffère fortement entre les deux phases.
+\end{quote}
+
+% ---------------------------------------------------------------------------
+\section*{II. Matériel et méthodes}
+\label{sec:methodes}
+
+\subsection*{1) Environnement de travail}
+
+
+L'ensemble du travail (code, workflows, scripts R, recettes de conteneurs, figures obtenues) est disponible sur Github :
+\url{https://github.com/vidalaurelien83-hub/reprohack_gil_doy_hans_vid}.
+
+Nous avons utilisé un environnement de travail par projet. Pour chaque projet, 
+les analyses sont automatisées par \textbf{Nextflow} (version 25.04.8, syntaxe DSL2, Java 17). 
+Le système de conteneurs \textbf{Apptainer} (version 1.4.5) est utilisé pour exécuter chaque outil dans son propre conteneur, construit à partir d'une recette (\code{.def}) présente dans le dépôt.
+Les versions de Nextflow, de Java et d'Apptainer sont téléchargées au lancement du script \code{setup.sh}.
+
+Chaque outil utilisé dans l'analyse s'exécute dans son propre conteneur Apptainer.
+Toutes les recettes de conteneur (\code{.def}) 
+permettent de reconstruire les conteneurs à partir de zéro lors de la première exécution.
+Cela se fait au lancement du script \code{build\_images.sh}.
+Les outils les plus récents sont installés depuis Bioconda, les outils Bowtie 0.12.7
+et Subread 1.4.6-p3, trop anciens pour être disponibles sur Bioconda sont téléchargés depuis les binaires officiels.
+Cela permet d'utiliser au plus proche des versions définies dans les articles.
+
+
+Les analyses ont été exécutées sur une machine virtuelle du cloud IFB
+(Ubuntu 24.04, architecture x86\_64, 4 coeurs, 16 Go de RAM, 100 Go d'espace disque). 
+Trois scripts permettent de tout relancer : \code{setup.sh} (installation de Java, Nextflow et
+Apptainer), \code{build\_images.sh} (construction des images) et
+\code{run.sh} (lancement du workflow).
+
+\subsection*{2) Projet 1 : \emph{Staphylococcus aureus}}
+
+Les données de RNA-seq sont celles déposées par
+les auteurs sur GEO (\textbf{GSE139659}) : 6 échantillons
+single-end, 3 de cellules persistantes (GSM4145661, GSM4145662, GSM4145663) et 3 contrôles (GSM4145664, GSM4145665, GSM4145666), correspondant
+aux runs SRA SRR10379721 à SRR10379726. Les fichiers FASTQ sont
+téléchargés depuis l'ENA.
+Le génome de référence de \emph{S. aureus} NCTC 8325
+(\textbf{CP000253.1}) et son annotation (GFF3) sont téléchargés depuis le
+NCBI.
+
+% Needspace : si la place restante est inférieure à la hauteur du titre +
+% tableau, les deux passent ensemble à la page suivante
+\Needspace*{8cm}
+\paragraph{Étapes et paramètres.} Le tableau~\ref{tab:saureus}
+résume les étapes du workflow.
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{Étapes du workflow \emph{S. aureus}.}
+  \label{tab:saureus}
+  \begin{tabularx}{\textwidth}{@{}P{3.3cm} P{3.4cm} L@{}}
+    \toprule
+    \textbf{Étape} & \textbf{Outil (version)} & \textbf{Paramètres} \\
+    \midrule
+    Nettoyage des lectures & Cutadapt 1.11 &
+      adaptateur TruSeq \code{-a AGATCGGAAGAGC}, qualité \code{-q 30},
+      longueur minimale \code{-m 25} \\
+    \addlinespace
+    Indexation, alignement & Bowtie 0.12.7 & paramètres par défaut \\
+    \addlinespace
+    Tri et indexation des BAM & samtools 1.16 & -- \\
+    \addlinespace
+    Comptage par gène & featureCounts (Subread 1.4.6-p3) &
+      \code{-t gene -g ID -s 1} (librairie orientée) \\
+    \addlinespace
+    Analyse différentielle & R 3.4.1, DESeq2 1.16.1 &
+      modèle $\sim$\,\code{condition}, test de Wald,
+      correction de Benjamini-Hochberg ; gène différentiellement
+      exprimé si $p_{adj} < 0{,}05$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Les gènes liés à la traduction sont récupérés
+dans la hiérarchie KEGG BRITE de \emph{S. aureus} NCTC 8325
+(\code{sao00001}). Les catégories choisies sont les catégories Ribosome (03010), Aminoacyl-tRNA
+biosynthesis (00970), Translation factors (03012), Ribosome biogenesis
+(03009) et Transfer RNA biogenesis (03016). Ce sont les catégories qui permettent d'avoir le plus de gènes en commun 
+avec les analyses des auteurs. La bibliothèque KEGG a certainement changé depuis la parution de l'article.
+Les aminoacyl-ARNt synthétases sont identifiées par leur numéro EC (6.1.1.x) et les noms
+courts des gènes (\emph{frr}, \emph{infA}, \emph{pth}\ldots) sont
+obtenus depuis AureoWiki. Ces bases étant mises à jour régulièrement,
+elles sont téléchargées au moment de l'exécution.
+
+Nous avons comparé nos résultats gène par gène à la table de résultats publiée par les auteurs
+sur GEO (\code{GSE139659\_IPvsctrl.complete.xls}) grâce au script \code{compare\_reference.R}.
+
+\FloatBarrier
+\subsection*{3) Projet 2 : \emph{Toxoplasma gondii} (cerveau de souris)}
+
+Les données proviennent du BioProject
+\textbf{PRJNA483261} : 12 échantillons \emph{paired-end} (runs SRA
+SRR7657872 à SRR7657883). Nous disposons de 3 souris infectées et 3 souris
+contrôles à 11 jours (phase aiguë) et de 3 souris infectées et 3 souris
+contrôles à 33 jours (phase chronique). Les fichiers FASTQ sont téléchargés depuis l'ENA. 
+
+Le transcriptome de la souris (cDNA) et son annotation sont téléchargés depuis Ensembl (\textbf{GRCm38.p6}).
+Cela  correspond à la version citée dans l'article.
+
+\Needspace*{10cm}
+\paragraph{Étapes et paramètres.} Le tableau~\ref{tab:souris} résume
+les étapes du workflow.
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{Étapes du workflow souris.}
+  \label{tab:souris}
+  \begin{tabularx}{\textwidth}{@{}P{3.3cm} P{3.4cm} L@{}}
+    \toprule
+    \textbf{Étape} & \textbf{Outil (version)} & \textbf{Paramètres} \\
+    \midrule
+    Nettoyage des lectures & Trimmomatic 0.39 &
+      non appliqué par défaut (voir ci-dessous) ; option testée :
+      \code{ILLUMINACLIP:TruSeq3-PE:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36} \\
+    \addlinespace
+    Indexation, quantification & Salmon 1.2.0 &
+      $k = 31$, type de librairie détecté automatiquement (\code{-l A}),
+      \code{-{}-seqBias -{}-gcBias} \\
+    \addlinespace
+    Import des quantifications & R 3.6.1, tximport 1.14.0 &
+      niveau transcrit (\code{txOut = TRUE}) \\
+    \addlinespace
+    Analyse différentielle & DESeq2 1.26.0 &
+      une analyse séparée à 11 et à 33 jours, infectés contre contrôles \\
+    \addlinespace
+    Sélection des DETs & -- &
+      $p < 0{,}05$ et $|\log_2 FC| \geq 1{,}5$ ; variante :
+      $p_{adj} < 0{,}05$ et $|\log_2 FC| > 1{,}5$ \\
+    \addlinespace
+    Diagramme de Venn (Fig. 2B) & R & DETs surexprimés et sous-exprimés,
+      11 contre 33 jours \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Les fichiers FASTQ disponibles sur l'ENA sont déjà nettoyés. En effet les fichiers correspondent
+exactement à la colonne « Clean reads » du Tableau~1 de l'article. 
+Nous avons donc choisi de ne pas appliquer le trimming par défaut dans l'analyse.
+
+
+L'article compte des
+transcrits différentiellement exprimés (DETs) et non des gènes : les
+quantifications Salmon sont donc analysées au niveau transcrit, sans
+agrégation par gène. L'annotation GTF sert uniquement à associer un
+nom de gène à chaque transcrit.
+
+Pour le seuil de détection des DETs, l'article donne deux seuils
+différents : $p < 0{,}05$ et $|\log_2 FC| \geq 1{,}5$ dans les
+Méthodes, $p_{adj} < 0{,}05$ et $|\log_2 FC| > 1{,}5$ dans les
+Résultats. Les deux sont calculés par le workflow et les seuils sont
+paramétrables (\code{dets\_pvalue}, \code{dets\_lfc}).
+
+% ---------------------------------------------------------------------------
+\section*{III. Résultats}
+
+\begin{itemize}
+  \item Le schéma du workflow (DAG Nextflow) et la description de chaque
+  processus.
+  \item L'exécution : temps de calcul, ressources, sorties
+  produites.
+  \item Les contrôles qualité : qualité des reads, taux
+  d'alignement.
+  \item Les figures reproduites, à comparer côte à côte avec celles de
+  l'article (nombre de gènes différentiellement
+  exprimés, MA-plot, etc.).
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\section*{IV. Conclusion et perspectives}
+
+\begin{itemize}
+  \item L'interprétation : ce qui concorde avec
+  l'article, ce qui diverge et pourquoi.
+  \item Le bilan sur la reproductibilité : l'article est-il
+  reproductible, et à quel point ?
+  \item \textbf{Reproducibility gaps} (projet 2) : ce qui manquait ou restait
+  ambigu (versions d'outils, paramètres, source du
+  génome, annotation, code non publié, seuils statistiques), avec pour
+  chaque manque le choix fait et sa justification. Un tableau « manque,
+  choix, impact » rend cette partie lisible.
+  \item Les améliorations possibles pour le workflow et les recommandations
+  aux auteurs.
+\end{itemize}
+
+\end{document}
