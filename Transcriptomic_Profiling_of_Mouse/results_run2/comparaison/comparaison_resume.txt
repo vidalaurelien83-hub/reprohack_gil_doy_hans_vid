@@ -1,0 +1,32 @@
+=====================================================================
+ Comparaison de nos DETs avec ceux des auteurs (Hu et al. 2020)
+ Seuils : padj < 0.05 et |log2FC| > 1.5 
+=====================================================================
+
+--- 11 dpi ---
+  DETs auteurs : 936 (up 789 / down 147)
+  DETs nous    : 939 (up 789 / down 150)
+  communs      : 841 (89.9 % des DETs des auteurs)
+  seulement nous : 98, dont 59 proches de nos seuils (padj > 0,01 ou |log2FC| < 2)
+  corrélation des log2FC (DETs des auteurs) : r = 0.951
+  DETs des auteurs, vus de notre côté :
+
+DET chez les deux       sens opposé        seuil padj      seuil log2FC 
+              841                 0                21                 5 
+ padj NA (filtré) non DET chez nous  absent chez nous 
+               12                57                 0 
+
+--- 33 dpi ---
+  DETs auteurs : 2081 (up 1908 / down 173)
+  DETs nous    : 2041 (up 1888 / down 153)
+  communs      : 1898 (91.2 % des DETs des auteurs)
+  seulement nous : 143, dont 95 proches de nos seuils (padj > 0,01 ou |log2FC| < 2)
+  corrélation des log2FC (DETs des auteurs) : r = 0.965
+  DETs des auteurs, vus de notre côté :
+
+DET chez les deux       sens opposé        seuil padj      seuil log2FC 
+             1898                 0                52                16 
+ padj NA (filtré) non DET chez nous  absent chez nous 
+               29                83                 3 
+
+Fichiers écrits dans /home/aurel/reprohack_gil_doy_hans_vid/Transcriptomic_Profiling_of_Mouse/results_run2/comparaison 
