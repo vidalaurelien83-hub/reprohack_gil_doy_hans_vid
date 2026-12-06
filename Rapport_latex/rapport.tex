@@ -20,6 +20,7 @@
 \usepackage[hidelinks]{hyperref}
 
 \graphicspath{{media/}}
+\input{schemas} % schémas TikZ des deux workflows
 
 % Texte à compléter / vérifier (apparaît en rouge dans le PDF)
 \newcommand{\afaire}[1]{\textcolor{red}{[À compléter : #1]}}
@@ -340,11 +341,11 @@ exécuté dans le conteneur de l'outil indiqué.
 
 \begin{figure}[H]
   \centering
-  % À régénérer : le schéma indique encore -q 20 pour Cutadapt (-q 30 dans main.nf)
-  \includegraphics[width=\textwidth]{saureus_workflow.png}
+  \schemaSaureus
   \caption{Workflow \emph{S. aureus}. Les entrées sont en pointillés, les
-  sorties en vert foncé. Les processus marqués « x6 » sont lancés une fois
-  par échantillon, en parallèle.}
+  sorties en vert foncé ; la couleur des processus indique l'outil
+  utilisé. Les processus marqués « $\times$6 » sont lancés une fois par
+  échantillon, en parallèle.}
   \label{fig:workflow_saureus}
 \end{figure}
 
@@ -356,13 +357,13 @@ est quantifié en parallèle.
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=\textwidth]{souris_workflow.png}
-  \caption{Workflow souris, avec et sans trimming. La branche sans
-  trimming est celle retenue par défaut.}
+  \schemaSouris
+  \caption{Workflow souris. Par défaut, les lectures passent directement
+  à Salmon ; l'étape Trimmomatic (en pointillés) est une option, activée
+  avec \code{-{}-skip\_trimming false}. Les processus marqués
+  « $\times$12 » sont lancés une fois par échantillon, en parallèle.}
   \label{fig:workflow_souris}
 \end{figure}
-
-\afaire{mettre à jour le schéma \emph{S. aureus} avec \code{-q 30}}
 
 Le tableau~\ref{tab:execution} résume les ressources utilisées par
 chaque workflow sur la machine virtuelle IFB.

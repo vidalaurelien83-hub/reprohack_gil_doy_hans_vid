@@ -7,7 +7,7 @@ flowchart LR
 
   DLF["DOWNLOAD_FASTQ  x6<br/>wget"]
   DLG["DOWNLOAD_GENOME<br/>wget : FASTA + GFF3"]
-  TRIM["TRIM  x6<br/>cutadapt 1.11<br/>-a TruSeq · -q 20 · -m 25"]
+  TRIM["TRIM  x6<br/>cutadapt 1.11<br/>-a TruSeq · -q 30 · -m 25"]
   IDX["BOWTIE_INDEX<br/>bowtie-build 0.12.7"]
   MAP["MAPPING  x6<br/>Bowtie 0.12.7 + samtools 1.16.1<br/>BAM trié et indexé"]
   CNT["COUNT<br/>featureCounts 1.4.6-p3<br/>-t gene · -g ID · -s 1"]
@@ -18,7 +18,7 @@ flowchart LR
 
   OSUP[["Supp. Fig. 3<br/>MA-plot de tous les gènes"]]
   OF3C[["Fig. 3c<br/>MA-plot traduction"]]
-  OCMP[["Bilan : 1 485 DEG<br/>(article : 1 477)"]]
+  OCMP[["Bilan : DEG nous vs auteurs"]]
 
   SRA --> DLF --> TRIM --> MAP
   NCBI --> DLG

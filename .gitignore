@@ -21,3 +21,7 @@ Rapport_latex/*.toc
 
 # Fichiers de verrou Word
 ~$*
+
+# Archive de collecte des résultats de la VM (collecte_vm.sh)
+collecte_vm/
+collecte_vm.tar.gz

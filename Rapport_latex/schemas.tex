@@ -1,0 +1,116 @@
+% ---------------------------------------------------------------------------
+% Schémas des workflows (TikZ), inclus dans rapport.tex par \input{schemas}
+% Couleurs reprises de Staphylococcus_aureus/docs/workflow.mmd :
+% une couleur par outil (conteneur). Entrées en pointillés, sorties en vert.
+% Grille : colonnes espacées de 2,28 cm, lignes de 1,8 cm.
+% ---------------------------------------------------------------------------
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,babel}
+
+\definecolor{wfEntreeF}{HTML}{EEF3F1}\definecolor{wfEntreeB}{HTML}{7A8C84}
+\definecolor{wfWgetF}{HTML}{F1F4F2}
+\definecolor{wfTrimF}{HTML}{FCF1DF}\definecolor{wfTrimB}{HTML}{C27A12}
+\definecolor{wfAlnF}{HTML}{E5EFFA}\definecolor{wfAlnB}{HTML}{2C6CB0}
+\definecolor{wfCntF}{HTML}{F0E8FA}\definecolor{wfCntB}{HTML}{7A4FB0}
+\definecolor{wfRF}{HTML}{FAE6E8}\definecolor{wfRB}{HTML}{B23A48}
+\definecolor{wfSortie}{HTML}{1F6E5A}
+
+\tikzset{
+  wf/.style={draw, rounded corners=2pt, align=center,
+             font=\sffamily\scriptsize, text width=1.85cm,
+             minimum height=1.15cm, inner sep=2pt, line width=0.8pt},
+  entree/.style={wf, fill=wfEntreeF, draw=wfEntreeB, dashed, line width=0.5pt},
+  wget/.style={wf, fill=wfWgetF, draw=wfEntreeB},
+  trim/.style={wf, fill=wfTrimF, draw=wfTrimB},
+  aln/.style={wf, fill=wfAlnF, draw=wfAlnB},
+  cnt/.style={wf, fill=wfCntF, draw=wfCntB},
+  rr/.style={wf, fill=wfRF, draw=wfRB},
+  sortie/.style={wf, fill=wfSortie, draw=wfSortie, text=white,
+                 font=\sffamily\scriptsize\bfseries},
+  fl/.style={-{Stealth[length=4pt]}, line width=0.6pt, draw=black!65},
+  lbl/.style={font=\sffamily\tiny, fill=white, inner sep=1pt, text=black!70},
+}
+% Nom de processus Nextflow
+\newcommand{\proc}[1]{\textbf{#1}}
+
+\newcommand{\schemaSaureus}{%
+\begin{tikzpicture}[x=2.28cm, y=1.8cm]
+  % ligne du haut : comparaison aux résultats des auteurs
+  \node[entree] (geo)  at (4,1) {Résultats des auteurs\\GEO GSE139659};
+  \node[rr]     (cmp)  at (5,1) {\proc{COMPARE}\\nous / auteurs};
+  \node[sortie] (ocmp) at (6,1) {Bilan de la\\comparaison};
+  % lectures
+  \node[entree] (sra)  at (0,0) {Lectures ENA\\SRR10379721\\à 26};
+  \node[wget]   (dlf)  at (1,0) {\proc{DOWNLOAD\\FASTQ} $\times$6\\wget};
+  \node[trim]   (trm)  at (2,0) {\proc{TRIM} $\times$6\\Cutadapt 1.11\\\texttt{-q 30 -m 25}};
+  \node[aln]    (map)  at (3,0) {\proc{MAPPING} $\times$6\\Bowtie 0.12.7\\+ samtools};
+  \node[cnt]    (cnt)  at (4,0) {\proc{COUNT}\\featureCounts\\1.4.6-p3};
+  \node[rr]     (de)   at (5,0) {\proc{DESEQ2}\\R 3.4.1\\DESeq2 1.16.1};
+  \node[sortie] (osup) at (6,0) {Fig. S3\\MA-plot de\\tous les gènes};
+  % génome de référence et plan d'expérience
+  \node[entree] (ncbi) at (0,-1) {Génome NCBI\\CP000253.1};
+  \node[wget]   (dlg)  at (1,-1) {\proc{DOWNLOAD\\GENOME}\\FASTA + GFF3};
+  \node[aln]    (idx)  at (2,-1) {\proc{BOWTIE\\INDEX}\\bowtie-build};
+  \node[entree] (des)  at (4,-1) {\texttt{samples.csv}\\plan\\d'expérience};
+  % annotations fonctionnelles
+  \node[entree] (kegg) at (0,-2) {KEGG sao00001\\+ AureoWiki};
+  \node[wget]   (dla)  at (1,-2) {\proc{DOWNLOAD\\ANNOT}\\wget};
+  \node[rr]     (f3c)  at (5,-2) {\proc{FIG3C}\\gènes de la\\traduction};
+  \node[sortie] (of3c) at (6,-2) {Fig. 3C\\MA-plot de la\\traduction};
+
+  \draw[fl] (sra) -- (dlf);
+  \draw[fl] (dlf) -- (trm);
+  \draw[fl] (trm) -- (map);
+  \draw[fl] (map) -- (cnt);
+  \draw[fl] (cnt) -- (de);
+  \draw[fl] (de)  -- (osup);
+  \draw[fl] (ncbi) -- (dlg);
+  \draw[fl] (dlg) -- (idx);
+  \draw[fl] (idx.east) -| (map.south);
+  \draw[fl] (dlg.south) -- ++(0,-0.12) -| node[lbl, pos=0.3]{GFF3}
+        (3.5,-0.5) -| (cnt.south);
+  \draw[fl] (des.east) -| ([xshift=-7pt]de.south);
+  \draw[fl] ([xshift=7pt]de.south) -- ([xshift=7pt]f3c.north);
+  \draw[fl] (geo) -- (cmp);
+  \draw[fl] (de) -- (cmp);
+  \draw[fl] (cmp) -- (ocmp);
+  \draw[fl] (kegg) -- (dla);
+  \draw[fl] (dla) -- (f3c);
+  \draw[fl] (f3c) -- (of3c);
+\end{tikzpicture}%
+}
+
+\newcommand{\schemaSouris}{%
+\begin{tikzpicture}[x=2.28cm, y=1.8cm]
+  \node[entree] (des)  at (4,1) {\texttt{samples.csv}\\plan d'expérience};
+  % lectures
+  \node[entree] (sra)  at (0,0) {Lectures ENA\\PRJNA483261\\12 échantillons};
+  \node[wget]   (dlf)  at (1,0) {\proc{DOWNLOAD\\FASTQ} $\times$12\\wget + MD5};
+  \node[trim, dashed] (trm) at (2,0) {\proc{TRIMMO-\\MATIC}\\$\times$12, v0.39\\(option)};
+  \node[cnt]    (qnt)  at (3,0) {\proc{SALMON\\QUANT} $\times$12\\Salmon 1.2.0};
+  \node[rr]     (de)   at (4,0) {\proc{DESEQ2}\\tximport\\DESeq2 1.26.0};
+  \node[rr]     (ven)  at (5,0) {\proc{VENN}\\4 ensembles};
+  \node[sortie] (oven) at (6,0) {Fig. 2B\\diagramme\\de Venn};
+  % référence
+  \node[entree] (ens)  at (0,-1) {Ensembl 100\\GRCm38.p6};
+  \node[wget]   (dlr)  at (1,-1) {\proc{DOWNLOAD\\REFERENCE}\\cDNA + GTF};
+  \node[cnt]    (idx)  at (2,-1) {\proc{SALMON\\INDEX}\\$k = 31$};
+  \node[sortie] (odet) at (6,-1) {Tables des DETs\\11 et 33 jours};
+
+  \draw[fl] (sra) -- (dlf);
+  \draw[fl, dashed] (dlf) -- (trm);
+  \draw[fl, dashed] (trm) -- (qnt);
+  \draw[fl] (dlf.north) to[out=50, in=130]
+     node[lbl, pos=0.5]{par défaut : lectures déjà nettoyées} (qnt.north);
+  \draw[fl] (qnt) -- (de);
+  \draw[fl] (des) -- (de);
+  \draw[fl] (de) -- (ven);
+  \draw[fl] (ven) -- (oven);
+  \draw[fl] (ens) -- (dlr);
+  \draw[fl] (dlr) -- (idx);
+  \draw[fl] (idx.east) -| (qnt.south);
+  \draw[fl] (dlr.south) -- ++(0,-0.12) -| node[lbl, pos=0.3]{GTF}
+        ([xshift=-7pt]de.south);
+  \draw[fl] ([xshift=7pt]de.south) |- (odet.west);
+\end{tikzpicture}%
+}
