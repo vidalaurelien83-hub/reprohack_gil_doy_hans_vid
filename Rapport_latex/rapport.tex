@@ -328,18 +328,418 @@ paramétrables (\code{dets\_pvalue}, \code{dets\_lfc}).
 
 % ---------------------------------------------------------------------------
 \section*{III. Résultats}
+\label{sec:resultats}
 
+\subsection*{1) Exécution des workflows}
+
+Les deux workflows s'exécutent de bout en bout avec une seule commande
+(\code{run.sh}), du téléchargement des données brutes jusqu'aux figures.
+La figure~\ref{fig:workflow_saureus} présente le workflow
+\emph{S. aureus}. Chaque boîte correspond à un processus Nextflow,
+exécuté dans le conteneur de l'outil indiqué.
+
+\begin{figure}[H]
+  \centering
+  % À régénérer : le schéma indique encore -q 20 pour Cutadapt (-q 30 dans main.nf)
+  \includegraphics[width=\textwidth]{saureus_workflow.png}
+  \caption{Workflow \emph{S. aureus}. Les entrées sont en pointillés, les
+  sorties en vert foncé. Les processus marqués « x6 » sont lancés une fois
+  par échantillon, en parallèle.}
+  \label{fig:workflow_saureus}
+\end{figure}
+
+Le workflow souris (figure~\ref{fig:workflow_souris}) a deux variantes,
+choisies par le paramètre \code{skip\_trimming} : avec ou sans
+Trimmomatic. Dans les deux cas, le transcriptome de référence est
+téléchargé et indexé une seule fois par Salmon, puis chaque échantillon
+est quantifié en parallèle.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{souris_workflow.png}
+  \caption{Workflow souris, avec et sans trimming. La branche sans
+  trimming est celle retenue par défaut.}
+  \label{fig:workflow_souris}
+\end{figure}
+
+\afaire{mettre à jour le schéma \emph{S. aureus} avec \code{-q 30}}
+
+Le tableau~\ref{tab:execution} résume les ressources utilisées par
+chaque workflow sur la machine virtuelle IFB.
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{Exécution des workflows (VM IFB, 4 c\oe urs, 16 Go de RAM).}
+  \label{tab:execution}
+  \begin{tabularx}{\textwidth}{@{}L P{4.2cm} P{4.2cm}@{}}
+    \toprule
+    & \textbf{\emph{S. aureus}} & \textbf{Souris} \\
+    \midrule
+    Nombre de processus lancés & \textcolor{red}{?} & \textcolor{red}{?} \\
+    Durée totale & \textcolor{red}{?} & \textcolor{red}{?} \\
+    Étape la plus longue & \textcolor{red}{?} & \textcolor{red}{?} \\
+    Pic de mémoire & \textcolor{red}{?} & \textcolor{red}{?} \\
+    Volume des données brutes & \textcolor{red}{?} & \textcolor{red}{?} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+% Valeurs à lire dans les rapports Nextflow : relancer avec
+% -with-report report.html -with-timeline timeline.html (ou nextflow log)
+
+\FloatBarrier
+\subsection*{2) Projet 1 : \emph{Staphylococcus aureus}}
+
+\paragraph{Contrôle qualité et alignement.}
+Les lectures déposées sur l'ENA ont toutes une longueur de 65 nucléotides
+et ne contiennent quasiment plus d'adaptateur : sur un échantillon de
+100 000 lectures par fichier, aucune ne contient la séquence TruSeq. Le
+nettoyage par Cutadapt agit donc surtout par le filtre de qualité
+(\code{-q 30}) et la longueur minimale.
+
+Les taux d'alignement de Bowtie sur le génome de \emph{S. aureus} sont
+compris entre 61 et 63~\% pour les persisters et atteignent 67 et
+77~\% pour les contrôles 1 et 2. Le contrôle 3 fait exception avec
+seulement 36~\% de lectures alignées ; c'est aussi l'échantillon le moins
+profond (27 millions de lectures). Les lectures non alignées proviennent
+probablement de l'ARN des macrophages hôtes, les bactéries ayant été
+récupérées à partir de cellules infectées.
+\afaire{vérifier ces taux sur le run \code{-q 30} (ils viennent du run
+\code{-q 20}) et ajouter un tableau par échantillon : lectures brutes,
+après Cutadapt, alignées, assignées par featureCounts}
+
+Après comptage, nos comptages bruts diffèrent de moins de 2~\% de ceux
+publiés par les auteurs sur GEO pour chacun des six échantillons.
+
+\Needspace*{8cm}
+\paragraph{Gènes différentiellement exprimés.}
+Le tableau~\ref{tab:deg_saureus} compare le nombre de gènes
+différentiellement exprimés (DEG) obtenus avec celui de l'article et
+celui du fichier de résultats déposé par les auteurs sur GEO.
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{Gènes différentiellement exprimés ($p_{adj} < 0{,}05$),
+  persisters contre contrôles.}
+  \label{tab:deg_saureus}
+  \begin{tabularx}{\textwidth}{@{}L r r r r@{}}
+    \toprule
+    & \textbf{Article} & \textbf{GEO (auteurs)}
+    & \textbf{Nous (\code{-q 20})} & \textbf{Nous (\code{-q 30})} \\
+    \midrule
+    Gènes analysés      & 2 967 & 2 975 & 2 967 & \textcolor{red}{?} \\
+    DEG                 & 1 477 & 1 479 & 1 485 & \textcolor{red}{?} \\
+    \quad surexprimés   &   710 &   711 &   712 & \textcolor{red}{?} \\
+    \quad sous-exprimés &   767 &   768 &   773 & \textcolor{red}{?} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+L'écart du nombre de gènes analysés (2 967 contre 2 975 dans le fichier
+GEO) vient de l'annotation : le fichier GFF3 téléchargé aujourd'hui sur
+le NCBI n'est plus celui utilisé par les auteurs en 2019. Le nombre de
+DEG que nous obtenons s'écarte de moins de 1~\% de celui de l'article,
+et la répartition entre gènes surexprimés et sous-exprimés est
+conservée.
+
+\Needspace*{9cm}
+\paragraph{MA-plot de l'ensemble des gènes (Figure supplémentaire 3).}
+La figure~\ref{fig:ma_all} compare le MA-plot publié et le nôtre.
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{image2.png}
+    \caption{Article (Figure supplémentaire 3).}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{saureus_MA_all.pdf}
+    \caption{Notre reproduction.}
+  \end{subfigure}
+  \caption{MA-plot de l'ensemble des gènes, persisters contre contrôles.
+  En rouge, les gènes différentiellement exprimés ($p_{adj} < 0{,}05$) ;
+  les triangles indiquent les gènes dont le $\log_2$ fold change dépasse
+  l'axe ($\pm 4$).}
+  \label{fig:ma_all}
+\end{figure}
+
+Les deux graphiques ont la même allure : les DEG (en rouge) sont
+répartis de façon à peu près symétrique entre surexpression et
+sous-expression, et concentrés parmi les gènes suffisamment exprimés
+(moyenne des comptages normalisés supérieure à 10 environ). Les gènes
+faiblement exprimés, à gauche, ont des $\log_2$ fold change dispersés
+mais ne sont pas significatifs, faute de puissance statistique. Les seules
+différences sont graphiques (thème \code{ggplot2} chez les auteurs, R de
+base chez nous).
+
+\Needspace*{9cm}
+\paragraph{Gènes liés à la traduction (Figure 3C).}
+La figure~\ref{fig:fig3c} compare la figure 3C de l'article avec notre
+reproduction, réalisée sur les 182 gènes des cinq catégories KEGG
+retenues (voir partie~II).
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[t]{0.46\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{image1.jpeg}
+    \caption{Article (Figure 3C).}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.50\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{saureus_MA_traduction.pdf}
+    \caption{Notre reproduction.}
+  \end{subfigure}
+  \caption{MA-plot des gènes liés à la traduction. En rouge, les gènes
+  différentiellement exprimés ; les aminoacyl-ARNt synthétases sont
+  cerclées de noir.}
+  \label{fig:fig3c}
+\end{figure}
+
+Notre figure retrouve les observations de l'article :
 \begin{itemize}
-  \item Le schéma du workflow (DAG Nextflow) et la description de chaque
-  processus.
-  \item L'exécution : temps de calcul, ressources, sorties
-  produites.
-  \item Les contrôles qualité : qualité des reads, taux
-  d'alignement.
-  \item Les figures reproduites, à comparer côte à côte avec celles de
-  l'article (nombre de gènes différentiellement
-  exprimés, MA-plot, etc.).
+  \item les facteurs de traduction nommés par les auteurs (\emph{infA},
+  \emph{infB}, \emph{infC}, \emph{tsf}, \emph{frr}) sont surexprimés chez
+  les persisters, et \emph{pth} est sous-exprimé ;
+  \item la grande majorité des aminoacyl-ARNt synthétases sont
+  sous-exprimées, avec des $\log_2$ fold change compris entre $-0{,}5$ et
+  $-5$ ; les deux plus fortement réprimées ($\log_2 FC \approx -3{,}2$
+  et $-4{,}8$) se retrouvent à la même position que dans l'article ;
+  \item les gènes de la traduction se répartissent de part et d'autre de
+  la ligne de base, ce que les auteurs interprètent comme une synthèse
+  protéique dérégulée mais toujours active.
 \end{itemize}
+Le nuage de points n'est pas strictement identique : la liste exacte des
+gènes utilisés par les auteurs n'est pas publiée, et les catégories KEGG
+ont évolué depuis 2020.
+
+\Needspace*{8cm}
+\paragraph{Comparaison gène par gène avec les auteurs.}
+Le fichier de résultats déposé sur GEO permet de comparer nos
+$\log_2$ fold change à ceux des auteurs pour chaque gène
+(figure~\ref{fig:comp_saureus}).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.55\textwidth]{saureus_comparaison_log2FC.pdf}
+  \caption{Nos $\log_2$ fold change en fonction de ceux des auteurs
+  (fichier GEO). La diagonale correspond à des résultats identiques.}
+  \label{fig:comp_saureus}
+\end{figure}
+
+La grande majorité des gènes se trouve sur la diagonale, en particulier
+les DEG communs (en rouge). Une partie des gènes significatifs d'un seul
+côté (en orange) est proche de la diagonale et de $\log_2 FC = 0$ : ce
+sont des gènes à la limite du seuil de significativité. D'autres
+s'écartent nettement de la diagonale, ce qui traduit une différence de
+comptage entre les auteurs et nous ; ces écarts sont étudiés en
+partie~IV.
+\afaire{corrélation des $\log_2$ FC, nombre de DEG communs, seulement
+nous et seulement auteurs (sortie de \code{compare\_reference.R}, run
+\code{-q 30})}
+
+\FloatBarrier
+\subsection*{3) Projet 2 : \emph{Toxoplasma gondii} (cerveau de souris)}
+
+\paragraph{Contrôle qualité.}
+Le trimming, testé en option, confirme que les lectures de l'ENA sont
+déjà nettoyées : selon les échantillons, Trimmomatic conserve entre
+88,9 et 96,1~\% des paires intactes et n'élimine complètement que moins
+de 1~\% des paires (tableau~\ref{tab:trimming}). Les deux échantillons
+infectés à 33 jours T332 et T333 perdent un peu plus de lectures : pour
+7,5 et 9,5~\% de leurs paires, seule la lecture R1 est conservée.
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{Effet de Trimmomatic sur les 12 échantillons (option testée,
+  non appliquée par défaut).}
+  \label{tab:trimming}
+  \begin{tabular}{@{}l r r r@{\hspace{2em}}l r r r@{}}
+    \toprule
+    \textbf{Éch.} & \textbf{Paires} & \textbf{Intactes} & \textbf{Perdues}
+    & \textbf{Éch.} & \textbf{Paires} & \textbf{Intactes} & \textbf{Perdues} \\
+    \midrule
+    C111 & 37,5 M & 94,8~\% & 0,60~\% & C331 & 30,1 M & 93,5~\% & 0,64~\% \\
+    C112 & 34,0 M & 94,2~\% & 0,66~\% & C332 & 41,2 M & 96,1~\% & 0,38~\% \\
+    C113 & 33,2 M & 94,1~\% & 0,66~\% & C333 & 34,5 M & 93,6~\% & 0,64~\% \\
+    T111 & 32,8 M & 94,1~\% & 0,67~\% & T331 & 33,4 M & 93,3~\% & 0,66~\% \\
+    T112 & 33,5 M & 94,4~\% & 0,66~\% & T332 & 34,6 M & 90,9~\% & 0,85~\% \\
+    T113 & 32,9 M & 94,4~\% & 0,66~\% & T333 & 32,0 M & 88,9~\% & 0,91~\% \\
+    \bottomrule
+  \end{tabular}
+
+  \smallskip
+  \raggedright\footnotesize
+  C = contrôle, T = infecté ; le premier chiffre donne le jour (11 ou 33),
+  le dernier le réplicat. Intactes : les deux lectures de la paire sont
+  conservées ; perdues : les deux lectures sont éliminées.
+\end{table}
+
+\afaire{taux de mapping Salmon par échantillon
+et type de librairie détecté, à lire dans \code{logs/salmon\_quant.log}
+ou dans le fichier \code{meta\_info.json} (champ \code{percent\_mapped})}
+
+\Needspace*{9cm}
+\paragraph{Transcrits différentiellement exprimés.}
+Le tableau~\ref{tab:dets} donne le nombre de DETs obtenus selon les deux
+seuils de l'article, avec et sans trimming.
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{Nombre de DETs, infectés contre contrôles (total / surexprimés
+  / sous-exprimés).}
+  \label{tab:dets}
+  \begin{tabularx}{\textwidth}{@{}L c c@{}}
+    \toprule
+    & \textbf{11 jours (aiguë)} & \textbf{33 jours (chronique)} \\
+    \midrule
+    Article & 936 / 789 / 147 & 2 081 / 1 908 / 173 \\
+    \addlinespace
+    \multicolumn{3}{@{}l}{\emph{Sans trimming (analyse retenue)}} \\
+    \quad $p_{adj} < 0{,}05$ et $|\log_2 FC| > 1{,}5$
+      & \textbf{939 / 789 / 150} & \textbf{2 041 / 1 888 / 153} \\
+    \quad $p < 0{,}05$ et $|\log_2 FC| \geq 1{,}5$
+      & 2 312 / 1 575 / 737 & 3 650 / 3 035 / 615 \\
+    \addlinespace
+    \multicolumn{3}{@{}l}{\emph{Avec trimming}} \\
+    \quad $p_{adj} < 0{,}05$ et $|\log_2 FC| > 1{,}5$
+      & 920 / 776 / 144 & 1 994 / 1 832 / 162 \\
+    \quad $p < 0{,}05$ et $|\log_2 FC| \geq 1{,}5$
+      & 2 265 / 1 532 / 733 & 3 624 / 2 984 / 640 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Le seuil des Méthodes ($p < 0{,}05$, sans correction pour les tests
+multiples) donne 2,5 fois plus de DETs que l'article à 11 jours et
+1,8 fois plus à 33 jours. Le seuil des Résultats ($p_{adj} < 0{,}05$)
+redonne au contraire des valeurs très proches de celles publiées. C'est
+donc ce seuil qu'ont réellement appliqué les auteurs, ce que confirme
+leur table S1 : tous les DETs listés ont un $p_{adj} < 0{,}05$ et un
+$|\log_2 FC| > 1{,}5$. Les données
+de l'ENA étant déjà nettoyées, un second trimming fait perdre des
+lectures et éloigne légèrement nos résultats de ceux de l'article,
+surtout à 33 jours (1 994 DETs contre 2 041 sans trimming, pour 2 081
+dans l'article). L'analyse sans trimming est donc celle que nous
+retenons pour la suite.
+
+\Needspace*{10cm}
+\paragraph{Diagramme de Venn (Figure 2B).}
+La figure~\ref{fig:venn} compare la figure 2B de l'article avec le
+diagramme de Venn obtenu avec le seuil $p_{adj} < 0{,}05$, et le
+tableau~\ref{tab:venn} compare chaque zone du diagramme.
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[t]{0.42\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{image3.jpeg}
+    \caption{Article (Figure 2B).}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.54\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{souris_venn_padj.pdf}
+    \caption{Notre reproduction ($p_{adj} < 0{,}05$,
+    $|\log_2 FC| > 1{,}5$).}
+  \end{subfigure}
+  \caption{Chevauchement des DETs surexprimés et sous-exprimés entre la
+  phase aiguë (11 jours) et la phase chronique (33 jours).}
+  \label{fig:venn}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{Effectifs des zones du diagramme de Venn. Les zones vides dans
+  les trois cas ne sont pas montrées.}
+  \label{tab:venn}
+  \begin{tabularx}{\textwidth}{@{}L r r r@{}}
+    \toprule
+    \textbf{Zone} & \textbf{Article} & \textbf{Nous ($p_{adj}$)}
+    & \textbf{Nous ($p$ brute)} \\
+    \midrule
+    Surexprimés en phase aiguë seulement      &   169 &   167 &   578 \\
+    Sous-exprimés en phase aiguë seulement    &   139 &   144 &   662 \\
+    Surexprimés en phase chronique seulement  & 1 288 & 1 265 & 2 034 \\
+    Sous-exprimés en phase chronique seulement&   165 &   148 &   544 \\
+    \addlinespace
+    \textbf{Surexprimés dans les deux phases} & \textbf{618} & \textbf{620}
+      & 974 \\
+    Sous-exprimés dans les deux phases        &     6 &     3 &    48 \\
+    Surexprimés en aiguë, sous-exprimés en chronique &  2 &  2 &  23 \\
+    Sous-exprimés en aiguë, surexprimés en chronique &  2 &  3 &  27 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Avec le seuil $p_{adj}$, toutes les zones du diagramme sont retrouvées
+à quelques transcrits près. En particulier, nous obtenons 620 transcrits
+surexprimés dans les deux phases, contre 618 dans l'article, et
+seulement 3 transcrits sous-exprimés communs (6 dans l'article). La
+conclusion des auteurs est donc reproduite : la surexpression, liée à la
+réponse immunitaire, s'installe dès la phase aiguë et se maintient en
+phase chronique, alors que les transcrits réprimés diffèrent presque
+totalement entre les deux phases. Avec le seuil $p$ brute, la forme
+générale est conservée mais toutes les zones sont nettement plus
+grandes que dans l'article.
+
+\Needspace*{8cm}
+\paragraph{Comparaison transcrit par transcrit avec les auteurs.}
+La table supplémentaire S1 de l'article liste les DETs des auteurs, avec
+leurs $\log_2$ fold change et $p_{adj}$. Nous l'avons comparée à nos
+résultats (script \code{compare\_auteurs.R}, figure~\ref{fig:comp_souris}
+et tableau~\ref{tab:comp_souris}).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{souris_comparaison_log2FC.pdf}
+  \caption{Nos $\log_2$ fold change en fonction de ceux des auteurs pour
+  les DETs de la table S1, à 11 et 33 jours. Les points sont colorés
+  selon le statut du transcrit dans notre analyse ; les traits bleus à
+  gauche indiquent les DETs trouvés seulement par nous.}
+  \label{fig:comp_souris}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{Les DETs des auteurs (table S1) vus par notre analyse.}
+  \label{tab:comp_souris}
+  \begin{tabularx}{\textwidth}{@{}L r r@{}}
+    \toprule
+    & \textbf{11 jours} & \textbf{33 jours} \\
+    \midrule
+    DETs des auteurs                                  & 936 & 2 081 \\
+    \quad aussi DETs chez nous                        & 841 (89,9~\%) & 1 898 (91,2~\%) \\
+    \quad sens de variation opposé                    & 0 & 0 \\
+    \quad juste au-dessus du seuil $p_{adj}$ ($0{,}05$ à $0{,}1$) & 21 & 52 \\
+    \quad $p_{adj} < 0{,}05$ mais $|\log_2 FC| \leq 1{,}5$ & 5 & 16 \\
+    \quad $p_{adj}$ non calculé (filtrage de DESeq2)  & 12 & 29 \\
+    \quad non différentiellement exprimés chez nous   & 57 & 83 \\
+    \quad absents de nos résultats                    & 0 & 3 \\
+    \addlinespace
+    DETs trouvés seulement par nous                   & 98 & 143 \\
+    \quad dont proches de nos seuils                  & 59 & 95 \\
+    \addlinespace
+    Corrélation des $\log_2$ FC (DETs des auteurs)    & $r = 0{,}951$ & $r = 0{,}965$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Environ 90~\% des DETs des auteurs sont retrouvés à l'identique, et
+aucun ne varie dans le sens opposé chez nous. Parmi les autres, une
+partie est à la limite des seuils (padj entre 0,05 et 0,1, ou
+$|\log_2 FC|$ juste sous 1,5) : ce sont des transcrits dont le statut
+bascule pour de petites variations de quantification. Les points gris
+de la figure~\ref{fig:comp_souris}, éloignés de la diagonale, sont en
+revanche de vraies divergences : ce sont des transcrits fortement
+différentiellement exprimés pour les auteurs, mais pas pour nous. Ces
+écarts sont discutés en partie~IV.
 
 % ---------------------------------------------------------------------------
 \section*{IV. Conclusion et perspectives}
