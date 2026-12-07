@@ -1,0 +1,59 @@
+=====================================================================
+ Analyses complémentaires - S. aureus persisters vs contrôles
+ Comptages : AUTEURS (table GEO) 
+ R 4.5.3 / DESeq2 1.50.2 
+=====================================================================
+Gènes : 2967  | DEG (padj < 0.05) : 1479 (up 711 / down 768 )
+
+--- 1. Librairies ---
+  echantillon condition reads_comptes genes_a_zero size_factor
+1          P1 persister      24749166          245       1.436
+2          P2 persister      20702466          248       1.109
+3          P3 persister      18571121          247       1.053
+4          C1   control      22455266          250       1.430
+5          C2   control      26374259          259       1.758
+6          C3   control       6350097          294       0.246
+
+--- 2. ACP (VST, 500 gènes les plus variables) ---
+  PC1 :  86.9 % de variance
+   PC2 :   9.5 % de variance
+   PC3 :   2.4 % de variance
+   PC4 :   0.8 % de variance
+   PC5 :   0.4 % de variance
+  PC1 moyenne contrôles = 30.3, persisters = -30.3
+
+  Parmi les 25 gènes qui portent le plus PC1, 25 sont DEG (padj < 0.05)
+
+--- 3. Corrélations de Pearson entre échantillons (VST) ---
+      P1    P2    P3    C1    C2    C3
+P1 1.000 0.996 0.996 0.944 0.928 0.904
+P2 0.996 1.000 0.994 0.949 0.933 0.912
+P3 0.996 0.994 1.000 0.937 0.922 0.896
+C1 0.944 0.949 0.937 1.000 0.990 0.964
+C2 0.928 0.933 0.922 0.990 1.000 0.965
+C3 0.904 0.912 0.896 0.964 0.965 1.000
+  corrélation moyenne intra-contrôles = 0.973, intra-persisters = 0.996, inter = 0.925
+
+--- 6. Diagnostics ---
+  p-values < 0.05 (brutes) : 1612 / 2736 
+  gènes sans padj (filtrage indépendant / outliers de Cook) : 231 
+
+--- 7a. Nombre de DEG selon les seuils (article : 1477 à padj < 0.05) ---
+      abs_log2FC
+padj      0  0.5    1    2
+  0.01 1205 1205 1040  409
+  0.05 1479 1469 1135  420
+  0.1  1646 1618 1165  425
+
+--- 7b. Leave-one-out (DESeq2 relancé sans chaque échantillon) ---
+ echantillon_retire  DEG communs jaccard
+                 P1 1127    1127   0.762
+                 P2 1241    1234   0.830
+                 P3 1113    1110   0.749
+                 C1 1415    1326   0.846
+                 C2 1339    1276   0.827
+                 C3 1844    1457   0.781
+
+--- 8. Reproductibilité : sautée (les comptages analysés sont ceux des auteurs) ---
+
+Fichiers écrits dans /home/aurel/reprohack_gil_doy_hans_vid/Staphylococcus_aureus/Interpretability/results_auteurs 
