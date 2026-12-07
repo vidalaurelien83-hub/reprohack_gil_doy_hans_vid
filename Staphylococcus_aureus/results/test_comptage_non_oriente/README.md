@@ -42,13 +42,13 @@ ont-ils été obtenus sans tenir compte du brin, contrairement à ce que dit l'a
 Fig. 3C et discordances lancées sur le PC (R de base) :
 
 ```bash
-cd Interpretability/test_comptage_non_oriente/fig3c
+cd results/test_comptage_non_oriente/fig3c
 Rscript ../../../bin/ma_translation.R ../deseq2/deseq2_results.tsv \
     ../annotation/kegg_sao00001.keg ../annotation/aureowiki_NCTC8325.tsv
 cd ../../..      # retour dans Staphylococcus_aureus/
-Rscript Interpretability/discordance.R Interpretability/test_comptage_non_oriente/deseq2/deseq2_results.tsv \
-    Interpretability/test_comptage_non_oriente/comptages/counts_s0.txt samples.csv \
-    reference/GSE139659_IPvsctrl.complete.xls.gz Interpretability/test_comptage_non_oriente/discordance
+Rscript Interpretability/discordance.R results/test_comptage_non_oriente/deseq2/deseq2_results.tsv \
+    results/test_comptage_non_oriente/comptages/counts_s0.txt samples.csv \
+    reference/GSE139659_IPvsctrl.complete.xls.gz results/test_comptage_non_oriente/discordance
 ```
 
 ## Résultats

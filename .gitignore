@@ -2,12 +2,15 @@
 reference.fasta
 reference.gff
 data/
-results/
+# Résultats : on versionne results/, sauf les fichiers lourds (régénérés par le pipeline)
+*.bam
+*.bai
+results/trimmed/
+results/index/
 work/
 .nextflow*
 images/
 *.sif
-figures_vm/
 biblio/
 
 # LaTeX (fichiers auxiliaires de compilation)
@@ -25,3 +28,10 @@ Rapport_latex/*.toc
 # Archive de collecte des résultats de la VM (collecte_vm.sh)
 collecte_vm/
 collecte_vm.tar.gz
+
+# Souris : sorties locales lourdes des runs "avec trimming" (results/) et
+# "sans trimming" (results_notrim/) ; le run retenu est results_run2/ (versionné)
+Transcriptomic_Profiling_of_Mouse/results/quantification/
+Transcriptomic_Profiling_of_Mouse/results/deseq2/results_dpi*.tsv
+Transcriptomic_Profiling_of_Mouse/results_notrim/quantification/
+Transcriptomic_Profiling_of_Mouse/results_notrim/deseq2/results_dpi*.tsv

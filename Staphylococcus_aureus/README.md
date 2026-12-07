@@ -38,7 +38,14 @@ scp "ubuntu@<IP-DE-LA-VM>:~/reprohack_gil_doy_hans_vid/Staphylococcus_aureus/res
 
 ## Résultats
 
-Figures obtenues avec ce workflow (copie de `results/deseq2/`) :
-- [figures/MA_plot_all.pdf](figures/MA_plot_all.pdf) 
-- [figures/MA_plot_translation.pdf](figures/MA_plot_translation.pdf)
+Tous les résultats sont dans `results/` (run `-q 30`). Les fichiers lourds (BAM, FASTQ nettoyés, index) restent sur la VM et ne sont pas versionnés.
+
+| Dossier | Contenu |
+|---|---|
+| `results/deseq2/` | résultats DESeq2, [MA-plot de tous les gènes](results/deseq2/MA_plot_all.pdf) (Fig. S3), [MA-plot de la traduction](results/deseq2/MA_plot_translation.pdf) (Fig. 3C) |
+| `results/comparison/` | comparaison avec les résultats des auteurs (GEO) : [log2FC nous vs auteurs](results/comparison/comparison_log2FC.pdf) |
+| `results/counts/` | table de comptages featureCounts et son résumé |
+| `results/bam/` | logs Bowtie (taux d'alignement) |
+| `results/discordance/` | analyse des gènes discordants avec les auteurs (`Interpretability/discordance.R`) |
+| `results/test_comptage_non_oriente/` | test featureCounts `-s 0` : les comptages GEO des auteurs sont non orientés (voir son README) |
 
