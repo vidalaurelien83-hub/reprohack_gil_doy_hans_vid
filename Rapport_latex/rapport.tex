@@ -638,18 +638,20 @@ différentiellement exprimés pour les auteurs, mais pas pour nous. Ces
 % ---------------------------------------------------------------------------
 \section*{IV. Conclusion et perspectives}
 
+Les résultats concordent globalement avec les conclusions biologiques des deux articles, mais leur reproduction a révélé des écarts liés aux choix de traitement et à la documentation des analyses.
+
+Pour le projet 1, le comptage orienté indiqué par l’article (-s~1) ne reproduit pas les comptages déposés sur GEO. Le comptage non orienté (-s~0) s’en rapproche davantage : 2 783 gènes sur 2 967 ont alors des comptages concordants à 1~\% près, sans gène différentiel exprimé dans le sens opposé aux auteurs. La figure 3C et son interprétation restent proches avec les deux méthodes. Ce cas indique qu’un paramètre pourtant documenté dans l’article peut ne pas correspondre au traitement réellement appliqué aux données publiées et ainsi créer des soucis de reproductibilité.
+
+Pour le projet 2, l’analyse sans trimming retrouve des effectifs proches de l’article : 939 DETs à 11 jours contre 936, et 2 041 à 33 jours contre 2 081. Le chevauchement des transcrits surexprimés est également proche (620 contre 618), tandis que celui des transcrits sous-exprimés diffère davantage (3 contre 6). Environ 90~\% des DETs publiés sont retrouvés, sans inversion de leur sens de variation. La reproduction est donc bonne sur les tendances principales, et tendrait à amener les mêmes conclusions donc une bonne réplicabilité, sans pour autant reproduire exactement les mêmes résultats, ce qui indique une limite quant à la reproductibilité de ces résultats. Les FASTQ étant déjà nettoyés, le trimming les éloigne légèrement des résultats de l’article, c’est pourquoi cette étape documentée dans l’article a été enlevée de notre workflow.
+
+Parmi les points à clarifier, nous avons retenu ceux-ci :
 \begin{itemize}
-  \item L'interprétation : ce qui concorde avec
-  l'article, ce qui diverge et pourquoi.
-  \item Le bilan sur la reproductibilité : l'article est-il
-  reproductible, et à quel point ?
-  \item \textbf{Reproducibility gaps} (projet 2) : ce qui manquait ou restait
-  ambigu (versions d'outils, paramètres, source du
-  génome, annotation, code non publié, seuils statistiques), avec pour
-  chaque manque le choix fait et sa justification. Un tableau « manque,
-  choix, impact » rend cette partie lisible.
-  \item Les améliorations possibles pour le workflow et les recommandations
-  aux auteurs.
+  \item Projet 2 — Seuil statistique : les méthodes indiquent p < 0,05, tandis que les résultats et la table S1 correspondent à padj < 0,05. Nous avons retenu le seuil ajusté, qui donne des effectifs proches de ceux de l’article. Le seuil brut augmente fortement le nombre de DETs.
+  \item Projet 2 — Prétraitement et quantification : les paramètres complets ne sont pas tous précisés. Nous avons consigné les versions et options utilisées dans le workflow. Les FASTQ de l’ENA étant déjà nettoyés, nous avons retenu l’analyse sans trimming ; le trimming supplémentaire éloigne légèrement les résultats de ceux de l’article.
+  \item Projet 2 — Référence : l’article indique GRCm38.p6 et Ensembl 100, mais ne fournit pas le fichier exact ni son checksum. Nous avons utilisé le cDNA et le GTF de cette version, archiver leurs checksums améliorerait la traçabilité.
+  \item Projet 1 — L’orientation du comptage : l’article indique un comptage orienté (-s~1), mais les comptages déposés sur GEO correspondent davantage à un comptage non orienté (-s~0). Avec ce dernier choix, 2 783 gènes sur 2 967 ont des comptages concordants à 1~\% près, et aucun gène différentiel n’a un sens de variation opposé. Cela suggère que le dépôt GEO ne reflète pas le paramètre indiqué dans l’article.
 \end{itemize}
+
+Avec davantage de temps, nous testerions systématiquement les paramètres influençant les écarts et rechercherions des jeux de données publics comparables, dont le retraitement demanderait toutefois un stockage et un temps de calcul importants. Nous pensons qu’il serait utile que les auteurs publient les commandes exactes, le code, les fichiers de référence versionnés et les listes utilisées pour les figures, et qu’ils harmonisent les seuils statistiques entre les méthodes et les résultats.
 
 \end{document}

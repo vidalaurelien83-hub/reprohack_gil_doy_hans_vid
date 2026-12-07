@@ -47,5 +47,5 @@ Tous les résultats sont dans `results/` (run `-q 30`). Les fichiers lourds (BAM
 | `results/counts/` | table de comptages featureCounts et son résumé |
 | `results/bam/` | logs Bowtie (taux d'alignement) |
 | `results/discordance/` | analyse des gènes discordants avec les auteurs (`Interpretability/discordance.R`) |
-| `results/test_comptage_non_oriente/` | test featureCounts `-s 0` : les comptages GEO des auteurs sont non orientés (voir son README) |
+| `results/test_comptage_non_oriente/` | test featureCounts `-s 0` : les comptages GEO des auteurs sont non orientés |
 
