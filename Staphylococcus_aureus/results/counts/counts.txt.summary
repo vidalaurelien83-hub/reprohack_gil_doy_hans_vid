@@ -1,0 +1,12 @@
+Status	SRR10379726.bam	SRR10379723.bam	SRR10379725.bam	SRR10379724.bam	SRR10379722.bam	SRR10379721.bam
+Assigned	6408884	18226421	26120821	22238067	20385331	24281314
+Unassigned_Ambiguity	245226	594201	804798	658416	662511	782530
+Unassigned_MultiMapping	0	0	0	0	0	0
+Unassigned_NoFeatures	3061237	5642992	8670345	8867179	6073309	7784035
+Unassigned_Unmapped	17190292	15063899	10492243	15370102	16936695	18861907
+Unassigned_MappingQuality	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0
+Unassigned_Secondary	0	0	0	0	0	0
+Unassigned_Nonjunction	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0

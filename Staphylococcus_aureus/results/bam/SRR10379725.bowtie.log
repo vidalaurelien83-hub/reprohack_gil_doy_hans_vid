@@ -1,0 +1,4 @@
+# reads processed: 46088207
+# reads with at least one reported alignment: 35595964 (77.23%)
+# reads that failed to align: 10492243 (22.77%)
+Reported 35595964 alignments to 1 output stream(s)

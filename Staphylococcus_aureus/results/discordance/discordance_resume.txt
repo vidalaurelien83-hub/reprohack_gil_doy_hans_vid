@@ -1,0 +1,65 @@
+=====================================================================
+ Discordances S. aureus : nos résultats vs ceux des auteurs (GEO)
+=====================================================================
+
+Gènes communs : 2967 
+DEG nous : 1482  | DEG auteurs : 1479  | communs : 1349 
+
+--- Catégories ---
+  effet de seuil       : log2FC proches (écart < 0,5) mais padj de part et d'autre de 0,05
+  faible expression    : baseMean < 10, log2FC peu fiable
+  comptages différents : écart de log2FC >= 0,5 entre nous et les auteurs
+  sens opposé          : DEG chez les deux, mais dans des sens contraires
+
+
+          concordant       effet de seuil    faible expression 
+                2692                  141                   47 
+comptages différents          sens opposé 
+                  75                   12 
+
+--- D'où viennent les écarts de log2FC ? ---
+Si l'écart vient des comptages (amont), delta_lfc ~ delta_comptages (pente ~ 1).
+  corrélation delta_lfc / delta_comptages : r = 0.901
+  pente de la régression                  : 1.169
+
+--- Chevauchement d'un autre gène sur le même brin (%) ---
+          concordant       effet de seuil    faible expression 
+                24.7                 23.4                  8.5 
+comptages différents          sens opposé 
+                16.0                  0.0 
+
+--- Gènes les plus discordants ---
+           gene            categorie lfc_nous lfc_auteurs ecart_C ecart_P
+  SAOUHSC_02602          sens opposé     1.86       -3.84   -6.18   -1.56
+  SAOUHSC_01364          sens opposé    -2.62        2.47   -0.29   -5.39
+  SAOUHSC_01309          sens opposé     2.48       -2.46   -3.43   -0.58
+ SAOUHSC_A00219          sens opposé     3.01       -1.52   -3.98   -1.68
+  SAOUHSC_01422          sens opposé    -1.30        2.50   -2.12   -5.38
+  SAOUHSC_02325          sens opposé     2.98       -0.70   -4.72   -3.28
+  SAOUHSC_02380          sens opposé    -2.18        1.48   -0.04   -3.75
+  SAOUHSC_00342          sens opposé    -1.56        1.69   -0.04   -3.29
+  SAOUHSC_00825          sens opposé     1.51       -1.25   -6.54   -3.82
+  SAOUHSC_02638          sens opposé    -2.01        0.50   -1.90   -4.43
+  SAOUHSC_02392          sens opposé    -0.99        1.08   -0.13   -2.12
+  SAOUHSC_01053          sens opposé     1.16       -0.60   -2.68   -1.05
+ SAOUHSC_A02771 comptages différents     0.35       -5.96   -0.87    0.74
+  SAOUHSC_01428 comptages différents     5.04        0.12   -0.87    0.41
+  SAOUHSC_01906 comptages différents     2.81       -1.44   -1.24    0.70
+ chevauche                                  produit
+     FALSE                     hypothetical protein
+     FALSE        prephenate dehydrogenase putative
+     FALSE                     hypothetical protein
+     FALSE                     hypothetical protein
+     FALSE           conserved hypothetical protein
+     FALSE                     hypothetical protein
+     FALSE          purine nucleoside phosphorylase
+     FALSE chromosome partioning protein ParB famil
+     FALSE           conserved hypothetical protein
+     FALSE           conserved hypothetical protein
+     FALSE                      truncated resolvase
+     FALSE           conserved hypothetical protein
+     FALSE                     hypothetical protein
+     FALSE                     hypothetical protein
+     FALSE           truncated transposase putative
+
+Fichiers écrits dans /home/aurel/reprohack_gil_doy_hans_vid/Staphylococcus_aureus/results/discordance 

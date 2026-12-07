@@ -1,0 +1,4 @@
+Gènes testés           : 2967 
+DEG (padj < 0.05)      : 1482 (article : 1477)
+  up chez persisters   : 711 (article : 710)
+  down chez persisters : 771 (article : 767)

@@ -1,0 +1,18 @@
+=== Gènes analysés ===
+Nous              : 2967 
+Auteurs (GEO)     : 2975 
+Communs           : 2967 
+Seulement auteurs : SAOUHSC_1307a SAOUHSC_01055a SAOUHSC_3042a SAOUHSC_00381a SAOUHSC_02512a SAOUHSC_03037a SAOUHSC_01761a SAOUHSC_1342a 
+
+=== Gènes différentiellement exprimés (padj < 0.05) ===
+Article (texte)   : 1477
+Auteurs (GEO)     : 1479 
+Nous              : 1482 
+DEG communs       : 1349 
+  dont même sens  : 1337 
+Seulement nous    : 133 
+Seulement auteurs : 130 
+
+=== Corrélation (gènes communs) ===
+log2FoldChange    : r = 0.9206 
+baseMean (log10)  : r = 0.9553 
