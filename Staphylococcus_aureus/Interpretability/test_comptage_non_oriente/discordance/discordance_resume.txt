@@ -1,0 +1,41 @@
+=====================================================================
+ Discordances S. aureus : nos résultats vs ceux des auteurs (GEO)
+=====================================================================
+
+Gènes communs : 2967 
+DEG nous : 1462  | DEG auteurs : 1479  | communs : 1446 
+
+--- Catégories ---
+  effet de seuil       : log2FC proches (écart < 0,5) mais padj de part et d'autre de 0,05
+  faible expression    : baseMean < 10, log2FC peu fiable
+  comptages différents : écart de log2FC >= 0,5 entre nous et les auteurs
+  sens opposé          : DEG chez les deux, mais dans des sens contraires
+
+
+          concordant       effet de seuil    faible expression 
+                2918                   33                   13 
+comptages différents          sens opposé 
+                   3                    0 
+
+--- D'où viennent les écarts de log2FC ? ---
+Si l'écart vient des comptages (amont), delta_lfc ~ delta_comptages (pente ~ 1).
+  corrélation delta_lfc / delta_comptages : r = 0.592
+  pente de la régression                  : 0.929
+
+--- Chevauchement d'un autre gène sur le même brin (%) ---
+          concordant       effet de seuil    faible expression 
+                24.3                 15.2                  0.0 
+comptages différents          sens opposé 
+                 0.0                   NA 
+
+--- Gènes les plus discordants ---
+           gene            categorie lfc_nous lfc_auteurs ecart_C ecart_P
+  SAOUHSC_T0008 comptages différents     0.81        4.33    2.53    1.25
+ SAOUHSC_R00016 comptages différents     0.17        2.48    1.49    0.26
+  SAOUHSC_00545 comptages différents     0.85        1.40    0.89    0.48
+ chevauche               produit
+     FALSE                  <NA>
+     FALSE                  <NA>
+     FALSE sdrD protein putative
+
+Fichiers écrits dans /home/aurel/reprohack_gil_doy_hans_vid/Staphylococcus_aureus/Interpretability/test_comptage_non_oriente/discordance 

@@ -1,0 +1,4119 @@
+locus tag	pan gene symbol	product
+S1	-	RNA feature, 5'UTR of SAOUHSC_00001
+SAOUHSC_00001	dnaA	chromosomal replication initiation protein
+S2	-	RNA feature, intergenic transcript
+SAOUHSC_00002	dnaN	DNA polymerase III subunit beta
+SAOUHSC_00003	-	hypothetical protein
+SAOUHSC_00004	recF	recombination protein F
+SAOUHSC_00005	gyrB	DNA gyrase subunit B
+SAOUHSC_00006	gyrA	DNA gyrase subunit A
+SAOUHSC_00007	nnrD	hypothetical protein
+S3	-	RNA feature, 5'UTR of SAOUHSC_00007
+SAOUHSC_00008	hutH	histidine ammonia-lyase
+S4	-	RNA feature, 5'UTR of SAOUHSC_00009, T-box(Ser)
+S5	-	RNA feature, intergenic transcript
+SAOUHSC_00009	serS	seryl-tRNA synthetase
+S6	-	RNA feature, 3'UTR of SAOUHSC_00009
+SAOUHSC_00010	-	hypothetical protein
+SAOUHSC_00012	-	hypothetical protein
+S7	-	RNA feature, 5'UTR of SAOUHSC_00013, S-box
+SAOUHSC_00013	metX	hypothetical protein
+S8	-	RNA feature, intergenic transcript
+SAOUHSC_00014	-	hypothetical protein
+SAOUHSC_00015	gdpP	hypothetical protein
+SAOUHSC_00017	rplI	50S ribosomal protein L9
+SAOUHSC_00018	dnaC	replicative DNA helicase
+SAOUHSC_00019	purA	adenylosuccinate synthetase
+SAOUHSC_T00018	trnaE	tRNA-Glu
+SAOUHSC_T00011	trnaD	tRNA-Asp
+S9	-	RNA feature, 5'UTR of SAOUHSC_00020
+SAOUHSC_00020	walR	two-component response regulator
+SAOUHSC_00021	walK	sensory box histidine kinase VicK
+SAOUHSC_00022	walH	hypothetical protein
+SAOUHSC_00023	walI	hypothetical protein
+S10	-	RNA feature, 5'UTR of SAOUHSC_00024
+SAOUHSC_00024	walJ	hypothetical protein
+SAOUHSC_00025	adsA	hypothetical protein
+SAOUHSC_00026	-	hypothetical protein
+S11	-	RNA feature, 5'UTR of SAOUHSC_00027, antisense RNA
+SAOUHSC_00027	orfX	23S rRNA (pseudouridine(1915)-N(3))-methyltransferase RlmH
+S12	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_00028	-	hypothetical protein
+SAOUHSC_00029	-	hypothetical protein
+S13	-	RNA feature, intergenic transcript
+SAOUHSC_00030	-	hypothetical protein
+S14	-	RNA feature, 3'UTR of SAOUHSC_00030
+SAOUHSC_00031	-	hypothetical protein
+SAOUHSC_00032	-	hypothetical protein
+S15	-	RNA feature, intergenic transcript
+SAOUHSC_00033	tauE	hypothetical protein
+SAOUHSC_00034	cstR	hypothetical protein
+SAOUHSC_00035	cstA	hypothetical protein
+SAOUHSC_00036	cstB	hypothetical protein
+SAOUHSC_00037	sqr	hypothetical protein
+S16	-	RNA feature, 3'UTR of SAOUHSC_00037
+SAOUHSC_00038	-	hypothetical protein
+S17	-	RNA feature, intergenic transcript
+SAOUHSC_00039	-	hypothetical protein
+S18	-	RNA feature, 5'UTR of SAOUHSC_00039
+S19	-	RNA feature, 5'UTR of SAOUHSC_00039
+SAOUHSC_00040	-	hypothetical protein
+SAOUHSC_00041	-	hypothetical protein
+SAOUHSC_00042	-	hypothetical protein
+SAOUHSC_00043	-	hypothetical protein
+SAOUHSC_00044	-	hypothetical protein
+S20	-	RNA feature, 3'UTR of SAOUHSC_00044
+S21	-	RNA feature, 3'UTR of SAOUHSC_00045
+SAOUHSC_00045	-	hypothetical protein
+SAOUHSC_00046	-	hypothetical protein
+SAOUHSC_00047	-	hypothetical protein
+SAOUHSC_00049	-	hypothetical protein
+SAOUHSC_00050	-	hypothetical protein
+SAOUHSC_00051	plc	1-phosphatidylinositol phosphodiesterase
+SAOUHSC_00052	csa1A	hypothetical protein
+SAOUHSC_00053	-	hypothetical protein
+SAOUHSC_00054	-	hypothetical protein
+SAOUHSC_00055	-	hypothetical protein
+S22	-	RNA feature, independent transcript, antisense RNA
+S23	-	RNA feature, 5'UTR of SAOUHSC_00056
+SAOUHSC_00056	-	hypothetical protein
+SAOUHSC_00057	-	hypothetical protein
+SAOUHSC_00058	norC	hypothetical protein
+S24	-	RNA feature, 3'UTR of SAOUHSC_00058
+S25	-	RNA feature, 3'UTR of SAOUHSC_00060
+SAOUHSC_00060	nptA	hypothetical protein
+SAOUHSC_00061	-	myosin-cross-reactive antigen
+SAOUHSC_00062	-	hypothetical protein
+SAOUHSC_00064	norG	hypothetical protein
+S26	-	RNA feature, 5'UTR of SAOUHSC_00065
+SAOUHSC_00065	-	hypothetical protein
+S27	-	RNA feature, intergenic transcript
+S28	-	RNA feature, 5'UTR of SAOUHSC_00067
+SAOUHSC_00067	lctP1	L-lactate permease
+S29	-	RNA feature, 3'UTR of SAOUHSC_00067
+SAOUHSC_00069	spa	protein A
+SAOUHSC_00070	sarS	accessory regulator-like protein
+SAOUHSC_00071	sirC	lipoprotein SirC
+S30	-	RNA feature, intergenic transcript
+SAOUHSC_00072	sirB	lipoprotein SirB
+SAOUHSC_00074	sirA	periplasmic binding protein
+S31	-	RNA feature, 5'UTR of SAOUHSC_00074
+S32	-	RNA feature, 5'UTR of SAOUHSC_00075
+SAOUHSC_00075	sbnA	2,3-diaminopropionate biosynthesis protein SbnA
+SAOUHSC_00076	sbnB	2,3-diaminopropionate biosynthesis protein SbnB
+SAOUHSC_00077	sbnC	hypothetical protein
+SAOUHSC_00078	sbnD	hypothetical protein
+SAOUHSC_00079	sbnE	hypothetical protein
+SAOUHSC_00080	sbnF	hypothetical protein
+SAOUHSC_00081	sbnG	hypothetical protein
+SAOUHSC_00082	sbnH	hypothetical protein
+SAOUHSC_00083	sbnI	hypothetical protein
+SAOUHSC_A00084	-	hypothetical protein
+S33	-	RNA feature, 3'UTR of SAOUHSC_00083, antisense RNA
+SAOUHSC_00084	-	hypothetical protein
+SAOUHSC_00085	-	hypothetical protein
+SAOUHSC_00086	butA	acetoin reductase
+SAOUHSC_00087	-	hypothetical protein
+SAOUHSC_00088	sscA	hypothetical protein
+SAOUHSC_00089	sscB	hypothetical protein
+SAOUHSC_00090	sscC	hypothetical protein
+SAOUHSC_00091	sscD	hypothetical protein
+SAOUHSC_00092	sscE	hypothetical protein
+SAOUHSC_00093	sodM	superoxide dismutase
+SAOUHSC_00094	sasD	hypothetical protein
+S34	-	RNA feature, 3'UTR of SAOUHSC_00094
+SAOUHSC_00096	-	GntR family transcriptional regulator
+SAOUHSC_A00097	-	hypothetical protein
+SAOUHSC_00097	deoD1	purine nucleoside phosphorylase
+SAOUHSC_00099	tet38	hypothetical protein
+SAOUHSC_00100	deoC1	2-deoxyribose-5-phosphate aldolase
+SAOUHSC_00101	deoB	phosphopentomutase
+SAOUHSC_00102	phnE1	phosphonates ABC transporter permease
+SAOUHSC_00103	phnE2	phosphonates ABC transporter permease
+SAOUHSC_00104	phnC	amino acid ABC transporter ATP-binding protein
+SAOUHSC_00105	phnD	phosphonate ABC transporter substrate-binding protein
+SAOUHSC_00106	-	hypothetical protein
+SAOUHSC_00107	-	hypothetical protein
+SAOUHSC_00108	-	hypothetical protein
+SAOUHSC_00109	-	replication initiation protein
+SAOUHSC_00110	-	truncated replication initiation protein
+SAOUHSC_00111	-	hypothetical protein
+S35	-	RNA feature, independent transcript
+SAOUHSC_00112	-	
+SAOUHSC_00113	adhE	bifunctional acetaldehyde-CoA/alcohol dehydrogenase
+S36	-	RNA feature, 3'UTR of SAOUHSC_00113
+S37	-	RNA feature, 5'UTR of SAOUHSC_00114
+SAOUHSC_00114	capA	capsular polysaccharide biosynthesis protein
+SAOUHSC_00115	capB	capsular polysaccharide biosynthesis protein Cap5B
+SAOUHSC_00116	capC	capsular polysaccharide biosynthesis protein Cap8C
+SAOUHSC_00117	capD	capsular polysaccharide biosynthesis protein Cap5D
+SAOUHSC_00118	capE	capsular polysaccharide biosynthesis protein Cap5E
+SAOUHSC_00119	capF	capsular polysaccharide biosynthesis protein Cap8F
+SAOUHSC_00120	capG	UDP-N-acetylglucosamine 2-epimerase
+SAOUHSC_00121	capH	capsular polysaccharide biosynthesis protein O-acetyl transferase Cap5H
+SAOUHSC_00122	capI	capsular polysaccharide biosynthesis protein Cap5I
+SAOUHSC_00123	capJ	capsular polysaccharide biosynthesis protein Cap5J
+SAOUHSC_00124	capK	capsular polysaccharide biosynthesis protein Cap5K
+SAOUHSC_00125	capL	cap5L protein/glycosyltransferase
+SAOUHSC_00126	capM	capsular polysaccharide biosynthesis protein Cap8M
+SAOUHSC_00127	capN	cap5N protein/UDP-glucose 4-epimerase
+SAOUHSC_00128	capO	cap5O protein/UDP-N-acetyl-D-mannosaminuronic acid dehydrogenase
+S38	-	RNA feature, intergenic transcript
+SAOUHSC_00129	capP	UDP-N-acetylglucosamine 2-epimerase
+SAOUHSC_00130	isdI	heme-degrading monooxygenase IsdI
+SAOUHSC_00131	-	hypothetical protein
+S39	-	RNA feature, 5'UTR of SAOUHSC_00131
+S40	-	RNA feature, 5'UTR of SAOUHSC_00132
+SAOUHSC_00132	aldA	aldehyde dehydrogenase
+S41	-	RNA feature, 3'UTR of SAOUHSC_00132
+S42	-	RNA feature, 3'UTR of SAOUHSC_00134, antisense RNA
+S43	-	RNA feature, 5'UTR of SAOUHSC_00133
+SAOUHSC_00133	-	hypothetical protein
+SAOUHSC_00134	-	hypothetical protein
+SAOUHSC_00135	-	hypothetical protein
+S44	-	RNA feature, intergenic transcript
+SAOUHSC_00136	ssuB	hypothetical protein
+SAOUHSC_00137	ssuA	hypothetical protein
+SAOUHSC_00138	ssuC	hypothetical protein
+SAOUHSC_00139	-	hypothetical protein
+S45	-	RNA feature, intergenic transcript
+SAOUHSC_00141	-	hypothetical protein
+S46	-	RNA feature, intergenic transcript
+SAOUHSC_00142	fdh	formate dehydrogenase
+S47	-	RNA feature, 3'UTR of SAOUHSC_00142
+S48	-	RNA feature, 5'UTR of SAOUHSC_00143
+SAOUHSC_00143	-	hypothetical protein
+S49	-	RNA feature, intergenic transcript
+SAOUHSC_00144	ausA	hypothetical protein
+SAOUHSC_00145	-	hypothetical protein
+SAOUHSC_00146	-	hypothetical protein
+SAOUHSC_00147	argB	acetylglutamate kinase
+SAOUHSC_00148	argJ	bifunctional ornithine acetyltransferase/N-acetylglutamate synthase
+SAOUHSC_00149	argC	N-acetyl-gamma-glutamyl-phosphate reductase
+SAOUHSC_00150	argD	ornithine aminotransferase
+SAOUHSC_00151	brnQ1	branched-chain amino acid transport system II carrier protein
+SAOUHSC_00152	-	hypothetical protein
+S50	-	RNA feature, intergenic transcript
+SAOUHSC_00153	-	indolepyruvate decarboxylase
+SAOUHSC_00154	-	hypothetical protein
+SAOUHSC_00155	glcA	PTS system glucose-specific protein
+S51	-	RNA feature, 5'UTR of SAOUHSC_00155
+S52	-	RNA feature, 5'UTR of SAOUHSC_00156
+SAOUHSC_00156	mupG	hypothetical protein
+SAOUHSC_00157	murQ	N-acetylmuramic acid-6-phosphate etherase
+SAOUHSC_00158	murP	PTS system transporter
+SAOUHSC_00160	murR	hypothetical protein
+S53	-	RNA feature, 3'UTR of SAOUHSC_00160
+SAOUHSC_00161	-	hypothetical protein
+SAOUHSC_00162	hsdR	HsdR family type I site-specific deoxyribonuclease
+SAOUHSC_00163	-	hypothetical protein
+SAOUHSC_00164	-	hypothetical protein
+SAOUHSC_00166	-	hypothetical protein
+S54	-	RNA feature, 3'UTR of SAOUHSC_00167
+SAOUHSC_00167	gisA	peptide ABC transporter ATP-binding protein
+SAOUHSC_00168	gisB	hypothetical protein
+SAOUHSC_00169	gisC	peptide ABC transporter permease
+SAOUHSC_00170	gisD	RGD-containing lipoprotein
+SAOUHSC_00171	ggt	gamma-glutamyltranspeptidase
+S55	-	RNA feature, 3'UTR of SAOUHSC_00171
+SAOUHSC_00172	-	hypothetical protein
+SAOUHSC_00173	azoR	azoreductase
+SAOUHSC_00174	-	M23/M37 peptidase domain-containing protein
+SAOUHSC_00175	malK	multiple sugar-binding transport ATP-binding protein
+SAOUHSC_00176	malE	extracellular solute-binding protein
+SAOUHSC_00177	malF	maltose ABC transporter permease
+SAOUHSC_00178	-	maltose ABC transporter permease
+S56	-	RNA feature, intergenic transcript
+SAOUHSC_00179	-	hypothetical protein
+SAOUHSC_00180	-	hypothetical protein
+SAOUHSC_00181	-	hypothetical protein
+S57	-	RNA feature, 3'UTR of SAOUHSC_00181
+SAOUHSC_00182	-	hypothetical protein
+SAOUHSC_00183	uhpT	sugar phosphate antiporter
+S58	-	sRNA
+SAOUHSC_00184	hptR	response regulator receiver domain-containing protein
+SAOUHSC_00185	hptS	hypothetical protein
+SAOUHSC_00186	hptA	lipoprotein
+S59	-	RNA feature, 5'UTR of SAOUHSC_00187
+SAOUHSC_00187	pflB	formate acetyltransferase
+SAOUHSC_00188	pflA	pyruvate formate-lyase 1 activating enzyme
+SAOUHSC_00189	-	
+SAOUHSC_00190	-	hypothetical protein
+S60	-	RNA feature, 3'UTR of SAOUHSC_00191
+SAOUHSC_00191	-	hypothetical protein
+SAOUHSC_00192	coa	staphylocoagulase
+S61	-	RNA feature, 3'UTR of SAOUHSC_00193, antisense RNA
+S62	-	RNA feature, 3'UTR of SAOUHSC_00192
+SAOUHSC_00193	-	hypothetical protein
+SAOUHSC_00194	-	hypothetical protein
+S63	-	RNA feature, intergenic transcript
+SAOUHSC_00195	fadA	acetyl-CoA acetyltransferase
+SAOUHSC_00196	fadB	hypothetical protein
+S64	-	RNA feature, intergenic transcript
+SAOUHSC_00197	fadD	hypothetical protein
+S65	-	RNA feature, intergenic transcript
+SAOUHSC_00198	fadE	hypothetical protein
+SAOUHSC_00199	fadX	acyl CoA:acetate/3-ketoacid CoA transferase
+S66	-	RNA feature, 5'UTR of SAOUHSC_00200
+SAOUHSC_00200	prsS	hypothetical protein
+SAOUHSC_00201	nikA	hypothetical protein
+S67	-	RNA feature, 5'UTR of SAOUHSC_00201
+SAOUHSC_00202	-	hypothetical protein
+S68	-	RNA feature, intergenic transcript
+SAOUHSC_00203	-	hypothetical protein
+SAOUHSC_00204	hmp	globin domain-containing protein
+SAOUHSC_00205	-	hypothetical protein
+S69	-	RNA feature, 5'UTR of SAOUHSC_00206
+SAOUHSC_00206	ldh1	L-lactate dehydrogenase
+S70	-	RNA feature, intergenic transcript
+SAOUHSC_00208	-	hypothetical protein
+SAOUHSC_00209	glcC	PTS system glucose-specific transporter subunit IIBC
+S71	-	RNA feature, 3'UTR of SAOUHSC_00208, antisense RNA
+S72	-	RNA feature, 5'UTR of SAOUHSC_00211, antisense RNA
+SAOUHSC_00211	-	hypothetical protein
+SAOUHSC_00212	-	hypothetical protein
+SAOUHSC_00213	-	hypothetical protein
+SAOUHSC_00214	-	PTS system transporter subunit IIA
+SAOUHSC_00215	-	PTS system transporter
+SAOUHSC_00216	-	PTS system transporter
+SAOUHSC_00217	-	sorbitol dehydrogenase
+SAOUHSC_00218	-	hypothetical protein
+SAOUHSC_00219	-	hypothetical protein
+S73	-	RNA feature, 5'UTR of SAOUHSC_00220
+SAOUHSC_00220	tarI'	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+SAOUHSC_00221	tarJ'	alcohol dehydrogenase
+SAOUHSC_A00219	-	hypothetical protein
+S74	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_00222	tarL'	teichoic acid biosynthesis protein TagB
+S75	-	RNA feature, 3'UTR of SAOUHSC_00222
+S76	-	RNA feature, 5'UTR of SAOUHSC_00223
+SAOUHSC_00223	tarF	teichoic acid biosynthesis protein F
+S77	-	RNA feature, intergenic transcript
+S78	-	RNA feature, 5'UTR of SAOUHSC_00225
+SAOUHSC_00225	tarI	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+SAOUHSC_00226	tarJ	hypothetical protein
+SAOUHSC_00227	tarL	hypothetical protein
+SAOUHSC_00228	tarS	hypothetical protein
+SAOUHSC_00229	scdA	cell wall biosynthesis protein ScdA
+SAOUHSC_00230	lytS	two-component sensor histidine kinase
+SAOUHSC_00231	lytR	two-component response regulator
+SAOUHSC_00232	lrgA	murein hydrolase regulator LrgA
+SAOUHSC_00233	lrgB	antiholin-like protein LrgB
+SAOUHSC_00234	bglR	hypothetical protein
+SAOUHSC_00235	-	hypothetical protein
+SAOUHSC_00236	bglA	6-phospho-beta-glucosidase
+S79	-	RNA feature, 3'UTR of SAOUHSC_00236
+SAOUHSC_00237	-	hypothetical protein
+SAOUHSC_00238	-	hypothetical protein
+SAOUHSC_00239	rbsK	ribokinase
+SAOUHSC_00240	rbsD	D-ribose pyranase
+SAOUHSC_00241	rbsU	hypothetical protein
+SAOUHSC_00242	rbsR	hypothetical protein
+SAOUHSC_00243	-	NADH dehydrogenase subunit
+SAOUHSC_00244	-	hypothetical protein
+SAOUHSC_00245	-	putative transposase
+S80	-	RNA feature, 3'UTR of SAOUHSC_00246, antisense RNA
+SAOUHSC_00246	-	drug transporter
+S81	-	RNA feature, 5'UTR of SAOUHSC_00246
+S82	-	RNA feature, 5'UTR of SAOUHSC_00247
+SAOUHSC_00247	-	hypothetical protein
+S83	-	RNA feature, intergenic transcript
+SAOUHSC_00248	lytM	peptidoglycan hydrolase
+SAOUHSC_00249	-	hypothetical protein
+SAOUHSC_00250	-	hypothetical protein
+SAOUHSC_00251	-	hypothetical protein
+SAOUHSC_00253	-	hypothetical protein
+SAOUHSC_00254	-	hypothetical protein
+SAOUHSC_00255	-	hypothetical protein
+SAOUHSC_00256	essH	hypothetical protein
+S84	-	RNA feature, 5'UTR of SAOUHSC_00257
+SAOUHSC_00257	esxA	hypothetical protein
+SAOUHSC_00258	esaA	hypothetical protein
+SAOUHSC_00259	essA	hypothetical protein
+SAOUHSC_00260	esaB	hypothetical protein
+SAOUHSC_00261	essB	hypothetical protein
+SAOUHSC_00262	essC	hypothetical protein
+SAOUHSC_00264	esxC	hypothetical protein
+SAOUHSC_00265	esxB	hypothetical protein
+SAOUHSC_00266	esaE	hypothetical protein
+SAOUHSC_00267	esxD	hypothetical protein
+SAOUHSC_00268	esaD	hypothetical protein
+SAOUHSC_00269	esaG1	hypothetical protein
+SAOUHSC_00270	-	hypothetical protein
+SAOUHSC_00271	-	hypothetical protein
+S85	-	RNA feature, intergenic transcript
+SAOUHSC_00272	-	hypothetical protein
+SAOUHSC_00274	-	hypothetical protein
+SAOUHSC_00275	-	hypothetical protein
+SAOUHSC_00276	-	hypothetical protein
+SAOUHSC_00277	-	hypothetical protein
+SAOUHSC_00278	-	hypothetical protein
+S86	-	RNA feature, intergenic transcript
+SAOUHSC_00279	-	hypothetical protein
+S87	-	RNA feature, intergenic transcript
+SAOUHSC_00280	-	hypothetical protein
+S88	-	RNA feature, 3'UTR of SAOUHSC_00281, antisense RNA
+SAOUHSC_00281	-	hypothetical protein
+SAOUHSC_00282	brnQ2	branched-chain amino acid transport system II carrier protein
+S89	-	RNA feature, 5'UTR of SAOUHSC_00282
+SAOUHSC_00284	-	5'-nucleotidase
+SAOUHSC_A00283	-	hypothetical protein
+S90	-	RNA feature, 5'UTR of SAOUHSC_00285, antisense RNA
+SAOUHSC_00285	-	hypothetical protein
+SAOUHSC_00287	-	ABC transporter ATP-binding protein
+S91	-	RNA feature, 5'UTR of SAOUHSC_00290, antisense RNA
+SAOUHSC_00289	-	hypothetical protein
+SAOUHSC_00290	-	hypothetical protein
+SAOUHSC_00291	-	PfkB family carbohydrate kinase
+SAOUHSC_00292	psuG	hypothetical protein
+SAOUHSC_00293	-	hypothetical protein
+SAOUHSC_00294	nanT	hypothetical protein
+SAOUHSC_00295	nanA	N-acetylneuraminate lyase
+SAOUHSC_00296	nanK	ROK family protein
+SAOUHSC_00297	nanR	hypothetical protein
+SAOUHSC_00298	nanE	N-acetylmannosamine-6-phosphate 2-epimerase
+SAOUHSC_00299	-	hypothetical protein
+S92	-	RNA feature, 5'UTR of SAOUHSC_00300
+SAOUHSC_00300	gehB	lipase
+S93	-	RNA feature, 3'UTR of SAOUHSC_00300
+S94	-	RNA feature, 3'UTR of SAOUHSC_00301
+SAOUHSC_00301	-	hypothetical protein
+SAOUHSC_00302	-	hypothetical protein
+SAOUHSC_00303	-	hypothetical protein
+S95	-	RNA feature, 5'UTR of SAOUHSC_00304
+SAOUHSC_00304	-	hypothetical protein
+SAOUHSC_00305	gcvH-L	hypothetical protein
+SAOUHSC_00306	-	hypothetical protein
+SAOUHSC_00307	sirTM	hypothetical protein
+SAOUHSC_00308	lplA2	hypothetical protein
+S97	-	RNA feature, intergenic transcript
+S98	-	RNA feature, 5'UTR of SAOUHSC_00309
+SAOUHSC_00309	-	hypothetical protein
+SAOUHSC_00310	ulaA	PTS system ascorbate-specific transporter subunit IIC
+SAOUHSC_00311	-	hypothetical protein
+SAOUHSC_00312	-	hypothetical protein
+SAOUHSC_00313	-	hypothetical protein
+SAOUHSC_00314	mepR	hypothetical protein
+S99	-	RNA feature, intergenic transcript
+SAOUHSC_00315	mepA	hypothetical protein
+SAOUHSC_00316	mepB	hypothetical protein
+SAOUHSC_00317	glpT	glycerol-3-phosphate transporter
+SAOUHSC_00318	-	hypothetical protein
+SAOUHSC_00319	-	hypothetical protein
+SAOUHSC_00320	-	NADPH-dependent FMN reductase
+SAOUHSC_00322	-	hypothetical protein
+SAOUHSC_00323	-	hypothetical protein
+SAOUHSC_00324	-	50S ribosomal protein L7 serine acetyltransferase
+SAOUHSC_00325	fepA	hypothetical protein
+SAOUHSC_00326	fepB	hypothetical protein
+SAOUHSC_00327	fepC	hypothetical protein
+S100	-	RNA feature, 3'UTR of SAOUHSC_00328
+SAOUHSC_00328	tatC	hypothetical protein
+S101	-	RNA feature, intergenic transcript
+SAOUHSC_00329	tatA	mttA/Hcf106 family protein-like protein
+S102	-	RNA feature, intergenic transcript
+SAOUHSC_00330	-	hypothetical protein
+S103	-	RNA feature, 5'UTR of SAOUHSC_00330
+SAOUHSC_00331	-	hypothetical protein
+SAOUHSC_00332	-	hypothetical protein
+SAOUHSC_00333	-	ABC transporter ATP-binding protein
+SAOUHSC_00334	-	hypothetical protein
+SAOUHSC_00335	-	hypothetical protein
+S104	-	RNA feature, 5'UTR of SAOUHSC_00336, antisense RNA
+SAOUHSC_A00332	-	hypothetical protein
+SAOUHSC_00336	-	acetyl-CoA acyltransferase
+S105	-	RNA feature, 3'UTR of SAOUHSC_00337, antisense RNA
+SAOUHSC_00337	mdh	hypothetical protein
+SAOUHSC_00338	metE	5-methyltetrahydropteroyltriglutamate-- homocysteine S-methyltransferase
+SAOUHSC_00339	metF	bifunctional homocysteine S-methyltransferase/5,10-methylenetetrahydrofolate reductase
+SAOUHSC_00340	metC	trans-sulfuration enzyme family protein
+SAOUHSC_00341	metI	hypothetical protein
+S106	-	RNA feature, 5'UTR of SAOUHSC_00341, T-box(Met)
+SAOUHSC_00342	parB	ParB family chromosome partioning protein
+S107	-	RNA feature, 5'UTR of SAOUHSC_00344
+SAOUHSC_00344	-	hypothetical protein
+SAOUHSC_00345	-	hypothetical protein
+SAOUHSC_00346	ychF	GTP-dependent nucleic acid-binding protein EngD
+SAOUHSC_00347	-	hypothetical protein
+S108	-	RNA feature, 5'UTR of SAOUHSC_00348
+SAOUHSC_00348	rpsF	30S ribosomal protein S6
+SAOUHSC_00349	ssb	bacteriophage L54a single-stranded DNA binding protein
+SAOUHSC_00350	rpsR	30S ribosomal protein S18
+S109	-	RNA feature, independent transcript
+SAOUHSC_00351	-	hypothetical protein
+SAOUHSC_00352	-	integrase-like protein
+SAOUHSC_00353	-	hypothetical protein
+SAOUHSC_00354	selX	hypothetical protein
+SAOUHSC_00355	-	hypothetical protein
+S110	-	RNA feature, 5'UTR of SAOUHSC_00356
+SAOUHSC_00356	-	hypothetical protein
+S111	-	RNA feature, 3'UTR of SAOUHSC_00356
+S112	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_00357	-	hypothetical protein
+S113	-	RNA feature, 5'UTR of SAOUHSC_00357
+SAOUHSC_00358	-	hypothetical protein
+SAOUHSC_A00354	-	hypothetical protein
+SAOUHSC_00359	-	phosphoglycerate mutase family protein
+SAOUHSC_00360	-	hypothetical protein
+SAOUHSC_00362	-	hypothetical protein
+S114	-	RNA feature, intergenic transcript
+SAOUHSC_00363	-	hypothetical protein
+SAOUHSC_00364	ahpF	alkyl hydroperoxide reductase subunit F
+SAOUHSC_00365	ahpC	alkyl hydroperoxide reductase subunit C
+S115	-	RNA feature, 5'UTR of SAOUHSC_00365
+SAOUHSC_00366	nfrA	NAD(P)H-flavin oxidoreductase
+SAOUHSC_00367	tcyP	hypothetical protein
+S116	-	RNA feature, 5'UTR of SAOUHSC_00367, antisense RNA
+SAOUHSC_00368	-	hypothetical protein
+S117	-	RNA feature, 3'UTR of SAOUHSC_00369
+SAOUHSC_00369	-	hypothetical protein
+S118	-	RNA feature, intergenic transcript
+SAOUHSC_00370	-	hypothetical protein
+S119	-	RNA feature, intergenic transcript
+SAOUHSC_00371	-	hypothetical protein
+S120	-	RNA feature, 5'UTR of SAOUHSC_00372, G-box
+SAOUHSC_00372	xpt	xanthine phosphoribosyltransferase
+SAOUHSC_00373	pbuX	xanthine permease
+SAOUHSC_00374	guaB	inosine-5'-monophosphate dehydrogenase
+SAOUHSC_00375	guaA	GMP synthase
+S121	-	RNA feature, 3'UTR of SAOUHSC_00376
+SAOUHSC_00376	-	hypothetical protein
+S122	-	RNA feature, 5'UTR of SAOUHSC_00376
+SAOUHSC_00377	-	hypothetical protein
+SAOUHSC_00378	-	hypothetical protein
+SAOUHSC_00381a	-	hypothetical protein
+SAOUHSC_00381	-	hypothetical protein
+SAOUHSC_00382	-	hypothetical protein
+SAOUHSC_00383	ssl1	superantigen-like protein
+SAOUHSC_00384	ssl2	superantigen-like protein
+SAOUHSC_00386	ssl3	superantigen-like protein
+SAOUHSC_00387	-	hypothetical protein
+SAOUHSC_00389	ssl4	superantigen-like protein
+SAOUHSC_00390	ssl5	superantigen-like protein 5
+SAOUHSC_A00379	-	hypothetical protein
+SAOUHSC_00391	ssl6	superantigen-like protein
+SAOUHSC_00392	ssl7	superantigen-like protein 7
+SAOUHSC_00393	ssl8	superantigen-like protein
+SAOUHSC_00394	ssl9	superantigen-like protein
+SAOUHSC_00395	ssl10	superantigen-like protein
+SAOUHSC_00396	-	hypothetical protein
+SAOUHSC_00397	hsdM1	type I restriction-modification system subunit M
+SAOUHSC_00398	hsdS1	restriction modification system specificity subunit
+S123	-	RNA feature, 3'UTR of SAOUHSC_00398
+S124	-	RNA feature, 5'UTR of SAOUHSC_00399
+SAOUHSC_00399	ssl11	superantigen-like protein
+SAOUHSC_00400	-	hypothetical protein
+SAOUHSC_00401	spn	hypothetical protein
+SAOUHSC_00402	lpl3	hypothetical protein
+SAOUHSC_00404	lpl8	hypothetical protein
+S125	-	RNA feature, 5'UTR of SAOUHSC_00405
+SAOUHSC_00405	lpl9	hypothetical protein
+SAOUHSC_00406	-	hypothetical protein
+SAOUHSC_00407	-	hypothetical protein
+SAOUHSC_00408	-	hypothetical protein
+S126	-	RNA feature, 3'UTR of SAOUHSC_00409
+SAOUHSC_00409	-	hypothetical protein
+SAOUHSC_00410	zagA	hypothetical protein
+S127	-	RNA feature, 3'UTR of SAOUHSC_00411.1, antisense RNA
+S128	-	RNA feature, intergenic transcript
+SAOUHSC_00411	-	hypothetical protein
+S129	-	RNA feature, 3'UTR of SAOUHSC_00411.1
+SAOUHSC_00411.1	psmα4	Phenol-soluble modulin alpha 4 peptide
+SAOUHSC_00411.2	psmα3	Phenol-soluble modulin alpha 3 peptide
+SAOUHSC_00411.3	psmα2	Phenol-soluble modulin alpha 2 peptide
+SAOUHSC_00411.4	psmα1	Phenol-soluble modulin alpha 1 peptide
+S131	-	sRNA
+SAOUHSC_00412	mpsA	NADH dehydrogenase subunit 5
+SAOUHSC_00413	mpsB	hypothetical protein
+S132	-	RNA feature, intergenic transcript
+SAOUHSC_00414	mpsC	hypothetical protein
+S133	-	RNA feature, intergenic transcript, antisense RNA
+S134	-	RNA feature, 3'UTR of SAOUHSC_00415
+SAOUHSC_00415	-	hypothetical protein
+SAOUHSC_00416	-	hypothetical protein
+SAOUHSC_00417	-	hypothetical protein
+SAOUHSC_00418	-	hypothetical protein
+SAOUHSC_00420	-	hypothetical protein
+S135	-	RNA feature, 5'UTR of SAOUHSC_00421
+SAOUHSC_00421	mccA	hypothetical protein
+SAOUHSC_00422	mccB	trans-sulfuration enzyme family protein
+SAOUHSC_00423	metN2	hypothetical protein
+SAOUHSC_00424	metP2	ABC transporter permease
+SAOUHSC_00426	metQ2	ABC transporter substrate-binding protein
+S136	-	RNA feature, intergenic transcript
+S137	-	RNA feature, 5'UTR of SAOUHSC_00427
+S138	-	RNA feature, 5'UTR of SAOUHSC_00427
+SAOUHSC_00427	sle1	autolysin
+S139	-	RNA feature, 3'UTR of SAOUHSC_00427
+SAOUHSC_00428	-	hypothetical protein
+S140	-	RNA feature, 5'UTR of SAOUHSC_00428
+SAOUHSC_00429	-	MutT/nudix family protein
+SAOUHSC_00430	-	hypothetical protein
+SAOUHSC_00431	-	hypothetical protein
+SAOUHSC_00433	-	hypothetical protein
+SAOUHSC_00434	gltC	LysR family transcriptional regulator
+SAOUHSC_00435	gltB	glutamate synthase large subunit
+SAOUHSC_00436	gltD	glutamate synthase subunit beta
+S141	-	RNA feature, 3'UTR of SAOUHSC_00436
+SAOUHSC_T00048	-	tRNA-Ser
+SAOUHSC_00437	treP	hypothetical protein
+SAOUHSC_00438	treC	alpha amylase family protein
+SAOUHSC_00439	treR	hypothetical protein
+S142	ffs	signal recognition particle RNA
+SAOUHSC_00440	-	hypothetical protein
+S143	-	RNA feature, 5'UTR of SAOUHSC_00441
+SAOUHSC_00441	-	hypothetical protein
+S144	-	RNA feature, intergenic transcript
+SAOUHSC_00442	dnaX	DNA polymerase III subunits gamma and tau
+SAOUHSC_00444	-	hypothetical protein
+SAOUHSC_00445	recR	recombination protein RecR
+S145	-	RNA feature, intergenic transcript
+SAOUHSC_00446	-	hypothetical protein
+S146	-	RNA feature, 5'UTR of SAOUHSC_R0001
+S147	-	RNA feature, 5'UTR of SAOUHSC_R0001
+SAOUHSC_R0001	rrsA	16S Ribosomal RNA
+SAOUHSC_R0006	rrlA	23S Ribosomal RNA
+SAOUHSC_R00011	rrf	5S Ribosomal RNA
+SAOUHSC_00450	-	Orn/Lys/Arg decarboxylase
+SAOUHSC_00451	tmk	thymidylate kinase
+SAOUHSC_00452	darA	hypothetical protein
+S148	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_00453	-	hypothetical protein
+SAOUHSC_00454	holB	DNA polymerase III subunit delta'
+SAOUHSC_00455	ricT	hypothetical protein
+SAOUHSC_00456	-	DNA replication intiation control protein YabA
+S149	-	RNA feature, intergenic transcript
+SAOUHSC_00457	-	hypothetical protein
+SAOUHSC_00458	-	hypothetical protein
+SAOUHSC_00459	rsmI	hypothetical protein
+S150	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_00460	-	hypothetical protein
+SAOUHSC_00461	metS	methionyl-tRNA synthetase
+SAOUHSC_00462	-	hypothetical protein
+S151	-	RNA feature, intergenic transcript
+SAOUHSC_00463	rnmV	hypothetical protein
+SAOUHSC_00464	ksgA	dimethyladenosine transferase
+S152	-	RNA feature, intergenic transcript
+SAOUHSC_00465	veg	hypothetical protein
+S153	-	RNA feature, intergenic transcript
+SAOUHSC_00466	ipk	4-diphosphocytidyl-2C-methyl-D-erythritol kinase
+SAOUHSC_00467	purR	pur operon repressor
+SAOUHSC_00468	yabJ	hypothetical protein
+S154	-	RNA feature, intergenic transcript
+SAOUHSC_00469	spoVG	regulatory protein SpoVG
+S155	-	RNA feature, intergenic transcript
+SAOUHSC_00470	-	hypothetical protein
+SAOUHSC_00471	glmU	bifunctional N-acetylglucosamine-1-phosphate uridyltransferase/glucosamine-1-phosphate acetyltransferase
+S156	-	RNA feature, intergenic transcript
+SAOUHSC_00472	prs	ribose-phosphate pyrophosphokinase
+S157	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_00473	-	hypothetical protein
+SAOUHSC_00474	rplY	50S ribosomal protein L25/general stress protein Ctc
+S158	-	RNA feature, 5'UTR of SAOUHSC_00475
+SAOUHSC_00475	pth	peptidyl-tRNA hydrolase
+SAOUHSC_00477	mfd	transcription-repair coupling factor
+SAOUHSC_00479	-	hypothetical protein
+SAOUHSC_00480	-	hypothetical protein
+SAOUHSC_00481	-	hypothetical protein
+SAOUHSC_00482	divIC	hypothetical protein
+SAOUHSC_00483	-	hypothetical protein
+S159	-	RNA feature, 3'UTR of SAOUHSC_00483
+SAOUHSC_00484	tilS	hypothetical protein
+SAOUHSC_00485	hprT	hypoxanthine phosphoribosyltransferase
+S160	-	RNA feature, intergenic transcript
+S161	-	RNA feature, 5'UTR of SAOUHSC_00486
+SAOUHSC_00486	ftsH	hypothetical protein
+S162	-	RNA feature, 5'UTR of SAOUHSC_00487
+SAOUHSC_00487	hslO	Hsp33-like chaperonin
+S163	-	RNA feature, 5'UTR of SAOUHSC_00488
+SAOUHSC_00488	cysK	hypothetical protein
+SAOUHSC_00489	folP	dihydropteroate synthase
+SAOUHSC_00490	folB	dihydroneopterin aldolase
+SAOUHSC_00491	folK	2-amino-4-hydroxy-6- hydroxymethyldihydropteridine pyrophosphokinase
+S164	-	RNA feature, intergenic transcript
+SAOUHSC_00492	-	hypothetical protein
+SAOUHSC_00493	lysS	lysyl-tRNA synthetase
+S165	-	RNA feature, intergenic transcript
+S166	-	RNA feature, 5'UTR of SAOUHSC_R00016
+S167	-	RNA feature, 5'UTR of SAOUHSC_R00016
+SAOUHSC_R00016	rrf	5S Ribosomal RNA
+SAOUHSC_T00059	trnaV	tRNA-Val
+SAOUHSC_T00053	trnaT	tRNA-Thr
+SAOUHSC_T00035	trnaK	tRNA-Lys
+SAOUHSC_T00021	trnaG	tRNA-Gly
+SAOUHSC_T00030	trnaL	tRNA-Leu
+SAOUHSC_T0004	trnaR	tRNA-Arg
+SAOUHSC_T00044	trnaP	tRNA-Pro
+SAOUHSC_T0001	trnaA	tRNA-Ala
+SAOUHSC_R0002	rrsB	16S Ribosomal RNA
+SAOUHSC_R0007	rrlB	23S Ribosomal RNA
+SAOUHSC_R00012	rrf	5S Ribosomal RNA
+SAOUHSC_00497	pdxR	hypothetical protein
+SAOUHSC_00499	pdxS	pyridoxal biosynthesis lyase PdxS
+SAOUHSC_00500	pdxT	glutamine amidotransferase subunit PdxT
+SAOUHSC_00501	nupC	hypothetical protein
+S168	-	RNA feature, 5'UTR of SAOUHSC_00502
+SAOUHSC_00502	ctsR	hypothetical protein
+S169	-	RNA feature, intergenic transcript
+SAOUHSC_00503	mcsA	UvrB/UvrC motif-containing protein
+SAOUHSC_00504	mcsB	ATP:guanido phosphotransferase
+SAOUHSC_00505	clpC	endopeptidase
+SAOUHSC_00506	-	hypothetical protein
+S170	-	RNA feature, intergenic transcript
+S171	-	RNA feature, 5'UTR of SAOUHSC_00507
+S172	-	RNA feature, 5'UTR of SAOUHSC_00507
+SAOUHSC_00507	radA	DNA repair protein RadA
+SAOUHSC_00508	-	hypothetical protein
+S173	-	RNA feature, intergenic transcript
+S174	-	RNA feature, 5'UTR of SAOUHSC_00509
+SAOUHSC_00509	gltX	glutamyl-tRNA synthetase
+S175	-	RNA feature, 5'UTR of SAOUHSC_00510, T-box(Cys)
+S176	-	RNA feature, intergenic transcript
+SAOUHSC_00510	cysE	serine acetyltransferase
+SAOUHSC_00511	cysS	cysteinyl-tRNA synthetase
+SAOUHSC_00512	mrnC	hypothetical protein
+SAOUHSC_00513	-	23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB
+SAOUHSC_00514	-	hypothetical protein
+S177	-	RNA feature, intergenic transcript
+SAOUHSC_00515	sigH	hypothetical protein
+S178	-	RNA feature, intergenic transcript
+S179	-	RNA feature, 5'UTR of SAOUHSC_00516
+SAOUHSC_00516	secE	preprotein translocase subunit SecE
+SAOUHSC_00517	nusG	transcription antitermination protein
+S180	-	RNA feature, intergenic transcript
+SAOUHSC_00518	rplK	50S ribosomal protein L11
+S181	-	RNA feature, intergenic transcript
+SAOUHSC_00519	rplA	50S ribosomal protein L1
+S182	-	RNA feature, intergenic transcript
+S183	-	RNA feature, 5'UTR of SAOUHSC_00520, L10 leader
+SAOUHSC_00520	rplJ	50S ribosomal protein L10
+SAOUHSC_00521	rplL	50S ribosomal protein L7/L12
+S184	-	RNA feature, intergenic transcript
+SAOUHSC_00523	rsmC	hypothetical protein
+S185	-	RNA feature, 5'UTR of SAOUHSC_00524
+SAOUHSC_00524	rpoB	DNA-directed RNA polymerase subunit beta
+S186	-	RNA feature, intergenic transcript
+SAOUHSC_00525	rpoC	DNA-directed RNA polymerase subunit beta'
+SAOUHSC_00526	rplGB	50S ribosomal protein L7Ae-like protein
+S187	-	RNA feature, intergenic transcript
+SAOUHSC_00527	rpsL	30S ribosomal protein S12
+SAOUHSC_00528	rpsG	30S ribosomal protein S7
+S188	-	RNA feature, intergenic transcript
+SAOUHSC_00529	fusA	elongation factor G
+S189	-	RNA feature, intergenic transcript
+SAOUHSC_00530	tuf	elongation factor Tu
+S190	-	RNA feature, 3'UTR of SAOUHSC_00531
+SAOUHSC_00531	-	hypothetical protein
+SAOUHSC_00532	kbl	2-amino-3-ketobutyrate coenzyme A ligase
+SAOUHSC_00533	hchA	chaperone protein HchA
+SAOUHSC_00534	araB	ribulokinase
+S191	-	RNA feature, 5'UTR of SAOUHSC_00535
+SAOUHSC_00535	-	hypothetical protein
+S192	-	RNA feature, intergenic transcript
+S193	-	RNA feature, 5'UTR of SAOUHSC_00536
+SAOUHSC_00536	ilvE	branched-chain amino acid aminotransferase
+SAOUHSC_00537	-	hypothetical protein
+S194	-	RNA feature, intergenic transcript
+SAOUHSC_00538	-	haloacid dehalogenase-like hydrolase
+SAOUHSC_00539	dck	hypothetical protein
+SAOUHSC_00540	dgk	hypothetical protein
+S195	-	RNA feature, 5'UTR of SAOUHSC_00540, antisense RNA
+SAOUHSC_00541	tadA	hypothetical protein
+S196	-	RNA feature, 5'UTR of SAOUHSC_00542
+SAOUHSC_00542	-	hypothetical protein
+SAOUHSC_00543	azo1	hypothetical protein
+SAOUHSC_A00526	-	hypothetical protein
+SAOUHSC_00544	sdrC	fibrinogen-binding protein SdrC
+S197	-	RNA feature, 5'UTR of SAOUHSC_00545
+SAOUHSC_00545	sdrD	fibrinogen-binding protein SdrD
+SAOUHSC_00547	-	hypothetical protein
+SAOUHSC_00548	-	hypothetical protein
+SAOUHSC_00549	folE2	GTP cyclohydrolase
+SAOUHSC_00550	bshB2	hypothetical protein
+SAOUHSC_00551	-	hypothetical protein
+SAOUHSC_00552	nagB	hypothetical protein
+SAOUHSC_00553	hxlA	hypothetical protein
+SAOUHSC_00554	hxlB	6-phospho 3-hexuloisomerase
+SAOUHSC_00555	-	haloacid dehalogenase-like hydrolase
+S198	-	RNA feature, 3'UTR of SAOUHSC_00555
+S199	-	RNA feature, 3'UTR of RsaOI, antisense RNA
+S200	-	RNA feature, 5'UTR of SAOUHSC_00556
+SAOUHSC_00556	proP	proline/betaine transporter
+S201	-	sRNA
+SAOUHSC_00557	vraA	hypothetical protein
+SAOUHSC_00558	vraB	acetyl-CoA acetyltransferase
+S202	-	RNA feature, 3'UTR of SAOUHSC_00561, antisense RNA
+SAOUHSC_00559	vraC	hypothetical protein
+SAOUHSC_00560	-	hypothetical protein
+S203	-	RNA feature, 3'UTR of SAOUHSC_00561
+SAOUHSC_00561	vraX	hypothetical protein
+S204	-	RNA feature, independent transcript
+S205	-	RNA feature, 3'UTR of SAOUHSC_00562
+SAOUHSC_00562	pdxK	phosphomethylpyrimidine kinase
+SAOUHSC_00564	ung	uracil-DNA glycosylase
+SAOUHSC_00565	-	hypothetical protein
+S206	-	RNA feature, intergenic transcript
+SAOUHSC_00567	-	hypothetical protein
+S207	-	RNA feature, 3'UTR of SAOUHSC_00567
+SAOUHSC_00569	-	hypothetical protein
+S208	-	RNA feature, 3'UTR of SAOUHSC_00571
+SAOUHSC_00571	-	hypothetical protein
+SAOUHSC_00572	-	hypothetical protein
+S209	-	RNA feature, 5'UTR of SAOUHSC_00572
+S210	-	sRNA
+S211	-	RNA feature, independent transcript
+SAOUHSC_00573	hemQ	heme peroxidase
+SAOUHSC_00574	pta	phosphotransacetylase
+S212	-	RNA feature, intergenic transcript
+SAOUHSC_00575	lipL	hypothetical protein
+S213	-	RNA feature, 5'UTR of SAOUHSC_00577
+S214	-	RNA feature, 5'UTR of SAOUHSC_00577
+SAOUHSC_00577	mvaK1	mevalonate kinase
+SAOUHSC_00578	mvaD	mevalonate diphosphate decarboxylase
+SAOUHSC_00579	mvaK2	phosphomevalonate kinase
+S215	-	RNA feature, 5'UTR of SAOUHSC_00580
+SAOUHSC_00580	-	hypothetical protein
+SAOUHSC_00581	merA	hypothetical protein
+SAOUHSC_00582	hypR	hypothetical protein
+SAOUHSC_00583	-	hypothetical protein
+S216	-	RNA feature, 5'UTR of SAOUHSC_00584
+SAOUHSC_00584	tspA	hypothetical protein
+S217	-	RNA feature, intergenic transcript
+SAOUHSC_00585	tsaI1	hypothetical protein
+S218	-	RNA feature, intergenic transcript
+SAOUHSC_00586	-	hypothetical protein
+S219	-	RNA feature, intergenic transcript
+SAOUHSC_00587	-	hypothetical protein
+SAOUHSC_00588	-	hypothetical protein
+SAOUHSC_00589	-	hypothetical protein
+SAOUHSC_00591	-	hypothetical protein
+SAOUHSC_00592	-	hypothetical protein
+SAOUHSC_00593	-	
+SAOUHSC_00596	-	hypothetical protein
+SAOUHSC_00598	-	hypothetical protein
+SAOUHSC_00599	-	hypothetical protein
+SAOUHSC_00600	-	hypothetical protein
+SAOUHSC_00602	-	hypothetical protein
+SAOUHSC_00603	iolS	hypothetical protein
+S220	-	RNA feature, intergenic transcript
+SAOUHSC_00604	-	hypothetical protein
+SAOUHSC_00605	-	hypothetical protein
+SAOUHSC_00606	-	hypothetical protein
+SAOUHSC_00607	-	hypothetical protein
+S221	-	RNA feature, 5'UTR of SAOUHSC_00608
+SAOUHSC_00608	adh1	alcohol dehydrogenase
+SAOUHSC_00609	-	hypothetical protein
+S222	-	RNA feature, 5'UTR of SAOUHSC_00610
+SAOUHSC_00610	-	hypothetical protein
+SAOUHSC_00611	argS	arginyl-tRNA synthetase
+SAOUHSC_00612	-	endonuclease III
+S223	-	RNA feature, 5'UTR of SAOUHSC_00613
+SAOUHSC_00613	-	iron compound ABC transporter substrate-binding protein
+SAOUHSC_00614	-	hypothetical protein
+SAOUHSC_00615	-	haloacid dehalogenase-like hydrolase
+SAOUHSC_00616	-	hypothetical protein
+SAOUHSC_00617	-	hypothetical protein
+S224	-	RNA feature, 5'UTR of SAOUHSC_00618
+SAOUHSC_00618	-	hypothetical protein
+SAOUHSC_00619	-	hypothetical protein
+S225	-	RNA feature, 3'UTR of SAOUHSC_00619, antisense RNA
+S226	-	RNA feature, 3'UTR of SAOUHSC_00620
+SAOUHSC_00620	sarA	accessory regulator A
+S227	-	RNA feature, 5'UTR of SAOUHSC_00620
+S228	-	RNA feature, 5'UTR of SAOUHSC_00620
+S229	-	RNA feature, 5'UTR of SAOUHSC_00620
+SAOUHSC_00621	-	hypothetical protein
+SAOUHSC_00622	sroB	hypothetical protein
+S230	-	RNA feature, 5'UTR of SAOUHSC_00624
+SAOUHSC_00624	-	integrase/recombinase
+SAOUHSC_00625	mnhA2	monovalent cation/H+ antiporter subunit A
+SAOUHSC_00626	mnhB2	monovalent cation/H+ antiporter subunit B
+SAOUHSC_00627	mnhC2	monovalent cation/H+ antiporter subunit C
+SAOUHSC_00628	mnhD2	monovalent cation/H+ antiporter subunit D
+SAOUHSC_00629	mnhE2	monovalent cation/H+ antiporter subunit E
+SAOUHSC_00630.1	mnhF2	monovalent cation/H+ antiporter subunit F
+SAOUHSC_00632	mnhG2	monovalent cation/H+ antiporter subunit G
+S232	-	RNA feature, 5'UTR of SAOUHSC_00633
+SAOUHSC_00633	-	hypothetical protein
+S233	-	RNA feature, 3'UTR of RsaC
+S234	-	sRNA
+SAOUHSC_00634	mntC	ABC transporter substrate-binding protein
+SAOUHSC_00636	mntB	iron (chelated) ABC transporter permease
+SAOUHSC_00637	mntA	hypothetical protein
+SAOUHSC_00638	mntR	hypothetical protein
+S235	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_00639	-	hypothetical protein
+SAOUHSC_00640	tagA	teichoic acid biosynthesis protein
+SAOUHSC_00641	tagH	teichoic acids export protein ATP-binding subunit
+S236	-	RNA feature, 5'UTR of SAOUHSC_00641
+S237	-	RNA feature, 5'UTR of SAOUHSC_00642
+S238	-	RNA feature, 5'UTR of SAOUHSC_00642
+SAOUHSC_00642	tagG	teichoic acid biosynthesis protein
+SAOUHSC_00643	tagB	teichoic acid biosynthesis protein TagB
+SAOUHSC_00644	tagX	glycosyltransferase TagX
+SAOUHSC_00645	tagD	glycerol-3-phosphate cytidylyltransferase
+SAOUHSC_00646	pbp4	penicillin-binding protein 4
+S239	-	RNA feature, 5'UTR of SAOUHSC_00646
+S240	-	RNA feature, 5'UTR of SAOUHSC_00647
+SAOUHSC_00647	abcA	hypothetical protein
+S241	-	RNA feature, 3'UTR of SAOUHSC_00647
+S242	-	RNA feature, 5'UTR of SAOUHSC_00648
+SAOUHSC_00648	nupG	hypothetical protein
+S243	-	sRNA
+SAOUHSC_00650	-	hypothetical protein
+SAOUHSC_00651	-	hypothetical protein
+S244	-	RNA feature, 5'UTR of SAOUHSC_00652
+SAOUHSC_00652	fhuC	iron compound ABC transporter ATP-binding protein
+SAOUHSC_00653	fhuB	ferrichrome transport permease FhuB
+SAOUHSC_00654	fhuG	ferrichrome ABC transporter permease
+SAOUHSC_00655	dhaK	dihydroxyacetone kinase subunit DhaK
+SAOUHSC_00656	dhaL	hypothetical protein
+SAOUHSC_00658	dhaM	PTS system mannnose-specific family transporter subunit IIA
+SAOUHSC_00659	cxaR	hypothetical protein
+S245	-	RNA feature, intergenic transcript
+SAOUHSC_00660	proT	hypothetical protein
+S246	-	RNA feature, 5'UTR of SAOUHSC_00661
+SAOUHSC_00661	gehE	hypothetical protein
+S247	-	RNA feature, intergenic transcript
+SAOUHSC_A00635	-	hypothetical protein
+S248	-	RNA feature, 5'UTR of SAOUHSC_00662, antisense RNA
+SAOUHSC_00662	-	hypothetical protein
+S249	-	RNA feature, 3'UTR of SAOUHSC_00663
+S250	-	RNA feature, 5'UTR of SAOUHSC_00664, antisense RNA
+SAOUHSC_00663	-	hypothetical protein
+S251	-	RNA feature, 5'UTR of SAOUHSC_00664
+SAOUHSC_00664	graX	hypothetical protein
+SAOUHSC_00665	graR	hypothetical protein
+SAOUHSC_00666	graS	hypothetical protein
+S252	-	RNA feature, intergenic transcript
+SAOUHSC_00667	vraF	ABC transporter ATP-binding protein
+SAOUHSC_00668	vraG	ABC transporter permease
+S253	-	RNA feature, 5'UTR of SAOUHSC_00669
+SAOUHSC_00669	pitR	hypothetical protein
+SAOUHSC_00670	pitA	hypothetical protein
+S254	-	RNA feature, 5'UTR of SAOUHSC_00672, antisense RNA
+SAOUHSC_00671	cxcA	secretory antigen SsaA-like protein
+S255	-	RNA feature, 5'UTR of SAOUHSC_00671
+S256	-	RNA feature, 5'UTR of SAOUHSC_00672
+SAOUHSC_00672	-	hypothetical protein
+S257	-	RNA feature, intergenic transcript
+SAOUHSC_00673	rbf	hypothetical protein
+S258	-	RNA feature, intergenic transcript
+SAOUHSC_00674	sarX	hypothetical protein
+SAOUHSC_00675	-	hypothetical protein
+SAOUHSC_00676	-	hypothetical protein
+SAOUHSC_00677	-	hypothetical protein
+S259	-	RNA feature, 5'UTR of SAOUHSC_00678
+SAOUHSC_00678	-	hypothetical protein
+S260	-	RNA feature, intergenic transcript
+SAOUHSC_00679	ccpE	hypothetical protein
+SAOUHSC_00680	-	hypothetical protein
+SAOUHSC_00681	-	major facilitator superfamily protein superfamily
+SAOUHSC_00682	-	hypothetical protein
+SAOUHSC_00683	-	hypothetical protein
+S261	-	RNA feature, 5'UTR of SAOUHSC_00683
+SAOUHSC_00684	-	hypothetical protein
+SAOUHSC_00685	-	hypothetical protein
+S262	-	RNA feature, 5'UTR of SAOUHSC_00686
+SAOUHSC_00686	-	hypothetical protein
+S263	-	RNA feature, intergenic transcript
+SAOUHSC_00687	-	hypothetical protein
+SAOUHSC_00688	-	hypothetical protein
+SAOUHSC_00689	-	hypothetical protein
+SAOUHSC_00690	-	hypothetical protein
+SAOUHSC_00691	uppP	undecaprenyl pyrophosphate phosphatase
+SAOUHSC_00692	cydD	hypothetical protein
+SAOUHSC_00693	cydC	hypothetical protein
+S264	-	RNA feature, 3'UTR of SAOUHSC_00694
+S265	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_00694	mgrA	hypothetical protein
+S266	-	RNA feature, 5'UTR of SAOUHSC_00694
+SAOUHSC_00695	-	hypothetical protein
+S267	-	RNA feature, intergenic transcript
+SAOUHSC_00696	-	hypothetical protein
+SAOUHSC_00697	-	hypothetical protein
+SAOUHSC_00698	-	hypothetical protein
+S268	-	RNA feature, intergenic transcript
+SAOUHSC_00699	-	deoxyribodipyrimidine photolyase
+S269	-	RNA feature, 3'UTR of SAOUHSC_00699
+SAOUHSC_00700	-	hypothetical protein
+SAOUHSC_00701	-	hypothetical protein
+S270	-	RNA feature, intergenic transcript
+SAOUHSC_00702	-	hypothetical protein
+S271	-	RNA feature, 5'UTR of SAOUHSC_00703, antisense RNA
+SAOUHSC_00703	norA	quinolone resistance protein NorA
+S272	-	RNA feature, intergenic transcript
+SAOUHSC_00704	-	hypothetical protein
+SAOUHSC_00705	-	hypothetical protein
+SAOUHSC_00706	fruR	hypothetical protein
+SAOUHSC_00707	fruB	1-phosphofructokinase
+SAOUHSC_00708	fruA	fructose specific permease
+S273	-	RNA feature, 3'UTR of SAOUHSC_00708, antisense RNA
+SAOUHSC_00709	-	hypothetical protein
+SAOUHSC_00710	nagA	N-acetylglucosamine-6-phosphate deacetylase
+S274	-	RNA feature, intergenic transcript
+S275	-	RNA feature, 5'UTR of SAOUHSC_00711
+SAOUHSC_00711	mpfA	hypothetical protein
+SAOUHSC_00712	-	hypothetical protein
+S276	-	RNA feature, intergenic transcript
+SAOUHSC_00713	csbB	hypothetical protein
+SAOUHSC_00714	saeS	sensor histidine kinase SaeS
+SAOUHSC_00715	saeR	response regulator
+SAOUHSC_00716	saeQ	hypothetical protein
+S277	-	RNA feature, 5'UTR of SAOUHSC_00716
+S278	-	RNA feature, intergenic transcript
+SAOUHSC_00717	saeP	hypothetical protein
+SAOUHSC_00718	-	hypothetical protein
+SAOUHSC_00719	queE	7-cyano-7-deazaguanosine (preQ0) biosynthesis protein QueE
+SAOUHSC_00720	queD	6-pyruvoyl tetrahydropterin synthase
+SAOUHSC_00721	queC	7-cyano-7-deazaguanine synthase QueC
+S279	-	RNA feature, 5'UTR of SAOUHSC_00721, PreQ1 riboswitch
+SAOUHSC_00722	pabA	para-aminobenzoate synthase glutamine amidotransferase component II
+SAOUHSC_00723	pabB	hypothetical protein
+SAOUHSC_00724	pabC	chorismate binding protein
+SAOUHSC_00725	-	hypothetical protein
+S280	-	RNA feature, intergenic transcript
+SAOUHSC_00726	-	hypothetical protein
+SAOUHSC_00727	-	hypothetical protein
+S281	-	RNA feature, intergenic transcript
+S282	-	RNA feature, 5'UTR of SAOUHSC_00728
+SAOUHSC_00728	ltaS	hypothetical protein
+SAOUHSC_A00703	-	hypothetical protein
+SAOUHSC_00729	-	ABC transporter ATP-binding protein
+SAOUHSC_00730	recQ1	ATP-dependent DNA helicase RecQ
+SAOUHSC_00731	opuBA	ABC transporter
+SAOUHSC_00732	opuBB	amino acid ABC transporter permease
+SAOUHSC_00733	hisC	histidinol-phosphate aminotransferase
+S283	-	RNA feature, intergenic transcript
+SAOUHSC_00734	-	hypothetical protein
+S284	-	RNA feature, intergenic transcript
+SAOUHSC_00735	-	hypothetical protein
+S285	-	RNA feature, 3'UTR of SAOUHSC_00734
+S286	-	RNA feature, 3'UTR of SAOUHSC_00736
+S287	-	RNA feature, 3'UTR of SAOUHSC_00736
+SAOUHSC_00736	bmrU	hypothetical protein
+SAOUHSC_00737	-	hypothetical protein
+SAOUHSC_00738	dtpT	hypothetical protein
+S288	-	RNA feature, 5'UTR of SAOUHSC_00738
+SAOUHSC_00739	queF	7-cyano-7-deazaguanine reductase
+SAOUHSC_00740	-	hypothetical protein
+S289	-	RNA feature, 5'UTR of SAOUHSC_00740
+S290	-	RNA feature, 5'UTR of SAOUHSC_00741
+S291	-	RNA feature, 5'UTR of SAOUHSC_00741
+S292	-	RNA feature, 5'UTR of SAOUHSC_00741
+SAOUHSC_00741	nrdI	ribonucleotide reductase stimulatory protein
+SAOUHSC_00742	nrdE	ribonucleotide-diphosphate reductase subunit alpha
+S293	-	RNA feature, intergenic transcript
+SAOUHSC_00743	nrdF	ribonucleotide-diphosphate reductase subunit beta
+SAOUHSC_00744	-	hypothetical protein
+SAOUHSC_00745	-	hypothetical protein
+SAOUHSC_00746	sstA	hypothetical protein
+SAOUHSC_00747	sstB	hypothetical protein
+SAOUHSC_00748	sstC	hypothetical protein
+S294	-	RNA feature, intergenic transcript
+SAOUHSC_00749	sstD	hypothetical protein
+S295	-	RNA feature, 3'UTR of SAOUHSC_00751
+SAOUHSC_00751	-	hypothetical protein
+SAOUHSC_00752	murB	UDP-N-acetylenolpyruvoylglucosamine reductase
+S296	-	RNA feature, 5'UTR of SAOUHSC_00754, antisense RNA
+SAOUHSC_00753	-	hypothetical protein
+SAOUHSC_00754	-	hypothetical protein
+S297	-	RNA feature, intergenic transcript
+SAOUHSC_00755	brxC	hypothetical protein
+S298	-	RNA feature, intergenic transcript
+S299	-	RNA feature, 5'UTR of SAOUHSC_00756
+SAOUHSC_00756	-	hypothetical protein
+S300	-	RNA feature, 3'UTR of SAOUHSC_00756
+SAOUHSC_00757	pepT	peptidase T
+SAOUHSC_00758	-	hypothetical protein
+SAOUHSC_00759	-	hypothetical protein
+SAOUHSC_00760	gdpS	hypothetical protein
+S301	-	RNA feature, 5'UTR of SAOUHSC_00762
+SAOUHSC_00762	tagO	hypothetical protein
+SAOUHSC_00763	-	hypothetical protein
+SAOUHSC_00764	fakB1	hypothetical protein
+SAOUHSC_00765	comFA	hypothetical protein
+SAOUHSC_00766	comFC	hypothetical protein
+SAOUHSC_00767	saHPF	hypothetical protein
+S302	-	RNA feature, intergenic transcript
+S303	-	RNA feature, 5'UTR of SAOUHSC_00769
+SAOUHSC_00769	secA	preprotein translocase subunit SecA
+SAOUHSC_00770	-	hypothetical protein
+S304	-	RNA feature, 5'UTR of SAOUHSC_00771
+SAOUHSC_00771	prfB	peptide chain release factor 2
+SAOUHSC_00772	-	hypothetical protein
+SAOUHSC_00773	-	LysM domain-containing protein
+SAOUHSC_00774	-	hypothetical protein
+SAOUHSC_00775	csbA	hypothetical protein
+S305	-	RNA feature, 3'UTR of SAOUHSC_00775
+S306	-	RNA feature, 5'UTR of SAOUHSC_00776
+SAOUHSC_00776	uvrB	excinuclease ABC subunit B
+S307	-	RNA feature, 3'UTR of SAOUHSC_A00747, antisense RNA
+SAOUHSC_00778	-	hypothetical protein
+S308	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_A00747	-	hypothetical protein
+SAOUHSC_00779	uvrB2	excinuclease ABC subunit B
+SAOUHSC_00780	uvrA	excinuclease ABC subunit A
+SAOUHSC_00781	hprK	HPr kinase/phosphorylase
+SAOUHSC_00782	lgt	prolipoprotein diacylglyceryl transferase
+SAOUHSC_00783	-	hypothetical protein
+SAOUHSC_00784	-	hypothetical protein
+SAOUHSC_00785	trxB	thioredoxin reductase
+S309	-	RNA feature, 3'UTR of SAOUHSC_00785
+SAOUHSC_00786	-	hypothetical protein
+S310	-	RNA feature, 5'UTR of SAOUHSC_00787
+SAOUHSC_00787	-	hypothetical protein
+SAOUHSC_00788	-	hypothetical protein
+S311	-	RNA feature, intergenic transcript
+SAOUHSC_00789	whiA	hypothetical protein
+S312	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_T0005	trnaR	tRNA-Arg
+S313	-	RNA feature, 5'UTR of SAOUHSC_00790
+SAOUHSC_00790	clpP	ATP-dependent Clp protease proteolytic subunit
+S314	-	RNA feature, 3'UTR of SAOUHSC_00792, antisense RNA
+S315	-	RNA feature, 3'UTR of SAOUHSC_00792
+SAOUHSC_00792	-	hypothetical protein
+S316	-	RNA feature, 5'UTR of SAOUHSC_00792
+S317	-	sRNA
+S318	-	RNA feature, 5'UTR of SAOUHSC_00792
+S319	-	RNA feature, 5'UTR of SAOUHSC_00793
+SAOUHSC_00793	-	hypothetical protein
+S320	-	RNA feature, intergenic transcript
+S321	-	RNA feature, 5'UTR of SAOUHSC_00794
+S322	-	RNA feature, 5'UTR of SAOUHSC_00794
+SAOUHSC_00794	gapR	glycolytic operon regulator
+SAOUHSC_00795	gapA	glyceraldehyde-3-phosphate dehydrogenase
+S323	-	RNA feature, intergenic transcript
+SAOUHSC_00796	pgk	phosphoglycerate kinase
+S324	-	RNA feature, intergenic transcript
+SAOUHSC_00797	tpiA	triosephosphate isomerase
+SAOUHSC_00798	pgm	2,3-bisphosphoglycerate-independent phosphoglycerate mutase
+S325	-	RNA feature, intergenic transcript
+SAOUHSC_00799	eno	phosphopyruvate hydratase
+S326	-	RNA feature, 3'UTR of SAOUHSC_00799
+S327	-	RNA feature, 5'UTR of SAOUHSC_00800
+SAOUHSC_00800	-	hypothetical protein
+SAOUHSC_00801	secG	preprotein translocase subunit SecG
+S328	-	RNA feature, intergenic transcript
+SAOUHSC_00802	est	carboxylesterase
+SAOUHSC_00803	rnr	ribonuclease R
+SAOUHSC_00804	smpB	SsrA-binding protein
+S329	ssrA	transfer-messenger RNA
+SAOUHSC_00805	-	hypothetical protein
+SAOUHSC_00806	-	hypothetical protein
+SAOUHSC_00807	-	hypothetical protein
+S330	-	RNA feature, intergenic transcript
+SAOUHSC_00808	-	hypothetical protein
+S331	-	RNA feature, 5'UTR of SAOUHSC_00808
+SAOUHSC_00809	-	hypothetical protein
+SAOUHSC_00810	-	hypothetical protein
+S332	-	RNA feature, intergenic transcript
+SAOUHSC_00811	-	hypothetical protein
+S333	-	RNA feature, intergenic transcript
+SAOUHSC_00812	clfA	clumping factor
+SAOUHSC_00813	-	truncated secreted von Willebrand factor-binding protein
+SAOUHSC_00814	vwb	truncated secreted von Willebrand factor-binding protein (coagulase) VWbp
+S334	-	RNA feature, 3'UTR of SAOUHSC_00814
+SAOUHSC_00816	emp	extracellular matrix and plasma binding protein
+S335	-	RNA feature, 5'UTR of SAOUHSC_00817
+SAOUHSC_00817	-	hypothetical protein
+S336	-	RNA feature, 3'UTR of SAOUHSC_00817
+SAOUHSC_00818	nuc	thermonuclease
+S337	-	RNA feature, 5'UTR of SAOUHSC_00819
+SAOUHSC_00819	cspC	hypothetical protein
+S338	-	RNA feature, 3'UTR of SAOUHSC_00820
+S339	-	RNA feature, 3'UTR of SAOUHSC_00820
+SAOUHSC_00820	-	hypothetical protein
+SAOUHSC_00821	-	hypothetical protein
+SAOUHSC_00822	lnsA	hypothetical protein
+S340	-	RNA feature, 5'UTR of SAOUHSC_00822
+SAOUHSC_00823	-	hypothetical protein
+SAOUHSC_00824	-	hypothetical protein
+S341	-	RNA feature, intergenic transcript
+S342	-	RNA feature, 3'UTR of SAOUHSC_00826, antisense RNA
+SAOUHSC_00825	-	hypothetical protein
+SAOUHSC_00826	-	hypothetical protein
+S343	-	RNA feature, intergenic transcript, antisense RNA
+S344	-	RNA feature, 5'UTR of SAOUHSC_00827
+SAOUHSC_00827	-	hypothetical protein
+SAOUHSC_00828	-	hypothetical protein
+SAOUHSC_00830	-	hypothetical protein
+S345	-	RNA feature, intergenic transcript
+SAOUHSC_00831	ohr	hypothetical protein
+SAOUHSC_00832	aroD	3-dehydroquinase
+SAOUHSC_00833	ntrA	hypothetical protein
+SAOUHSC_00834	trxP	thioredoxin
+SAOUHSC_00835	-	hypothetical protein
+S346	-	RNA feature, intergenic transcript
+SAOUHSC_00836	gcvH	glycine cleavage system protein H
+SAOUHSC_00837	-	hypothetical protein
+SAOUHSC_00838	-	hypothetical protein
+S347	-	RNA feature, intergenic transcript
+SAOUHSC_00839	-	hypothetical protein
+S348	-	RNA feature, intergenic transcript
+SAOUHSC_00840	-	hypothetical protein
+SAOUHSC_00841	trxQ	hypothetical protein
+S349	-	RNA feature, 5'UTR of SAOUHSC_00842, S-box
+SAOUHSC_00842	metN1	ABC transporter ATP-binding protein
+SAOUHSC_00843	metP1	hypothetical protein
+SAOUHSC_00844	metQ1	hypothetical protein
+S350	-	RNA feature, intergenic transcript
+SAOUHSC_00845	-	hypothetical protein
+S351	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_00846	-	hypothetical protein
+S352	-	RNA feature, 5'UTR of SAOUHSC_00846
+S353	-	RNA feature, 5'UTR of SAOUHSC_00847
+SAOUHSC_00847	sufC	ABC transporter ATP-binding protein
+S354	-	RNA feature, intergenic transcript
+SAOUHSC_00848	sufD	hypothetical protein
+S355	-	RNA feature, intergenic transcript
+SAOUHSC_00849	sufS	aminotransferase
+SAOUHSC_00850	sufU	hypothetical protein
+S356	-	RNA feature, intergenic transcript
+SAOUHSC_00851	sufB	hypothetical protein
+S357	-	RNA feature, 3'UTR of SAOUHSC_00851
+SAOUHSC_00852	-	hypothetical protein
+SAOUHSC_00853	-	hypothetical protein
+SAOUHSC_00854	mpfB	hypothetical protein
+SAOUHSC_00855	-	hypothetical protein
+SAOUHSC_00857	-	hypothetical protein
+SAOUHSC_00858	-	hypothetical protein
+SAOUHSC_00859	-	hypothetical protein
+SAOUHSC_00860	-	5-nucleotidase family protein
+SAOUHSC_00861	lipA	lipoyl synthase
+S358	-	RNA feature, intergenic transcript
+SAOUHSC_00862	-	hypothetical protein
+SAOUHSC_00863	-	hypothetical protein
+SAOUHSC_00864	-	hypothetical protein
+SAOUHSC_00865	nagD	hypothetical protein
+S359	-	RNA feature, intergenic transcript
+SAOUHSC_00866	-	D-isomer specific 2-hydroxyacid dehydrogenase NAD binding domain-containing protein
+S360	-	RNA feature, intergenic transcript
+SAOUHSC_00867	-	hypothetical protein
+SAOUHSC_00868	dltX	hypothetical protein
+SAOUHSC_00869	dltA	D-alanine--poly(phosphoribitol) ligase subunit 1
+SAOUHSC_00870	dltB	D-alanine transfer protein DltB
+SAOUHSC_00871	dltC	D-alanine--poly(phosphoribitol) ligase subunit 2
+SAOUHSC_00872	dltD	extramembranal protein
+SAOUHSC_00873	nfu	hypothetical protein
+SAOUHSC_00874	-	hypothetical protein
+SAOUHSC_00875	ndh2b	hypothetical protein
+S361	-	RNA feature, 5'UTR of SAOUHSC_00875
+SAOUHSC_00876	-	hypothetical protein
+SAOUHSC_00877	sufA	hypothetical protein
+S362	-	RNA feature, 3'UTR of SAOUHSC_00877
+S363	-	RNA feature, 5'UTR of SAOUHSC_00878
+SAOUHSC_00878	ndh2a	hypothetical protein
+SAOUHSC_00879	pepZ	cytosol aminopeptidase
+SAOUHSC_00880	-	hypothetical protein
+SAOUHSC_00881	-	hypothetical protein
+SAOUHSC_00882	-	hypothetical protein
+SAOUHSC_00883	mnhG1	monovalent cation/H+ antiporter subunit G
+SAOUHSC_00884	mnhF1	monovalent cation/H+ antiporter subunit F
+SAOUHSC_00885	mnhE1	monovalent cation/H+ antiporter subunit E
+SAOUHSC_00886	mnhD1	monovalent cation/H+ antiporter subunit D
+SAOUHSC_00887	mnhC1	monovalent cation/H+ antiporter subunit C
+SAOUHSC_00888	mnhB1	monovalent cation/H+ antiporter subunit B
+SAOUHSC_00889	mnhA1	monovalent cation/H+ antiporter subunit A
+S364	-	RNA feature, intergenic transcript
+SAOUHSC_00890	kapB	hypothetical protein
+SAOUHSC_00891	ppiB	cyclophilin-type peptidyl-prolyl cis-trans isomerase
+S365	-	RNA feature, 3'UTR of SAOUHSC_00891
+S366	-	RNA feature, 5'UTR of SAOUHSC_00892
+SAOUHSC_00892	-	hypothetical protein
+S367	-	RNA feature, 3'UTR of SAOUHSC_00892
+SAOUHSC_00893	-	FMN oxidoreductase
+S368	-	RNA feature, 5'UTR of SAOUHSC_00894
+SAOUHSC_00894	rocD	ornithine--oxo-acid transaminase
+S369	-	RNA feature, intergenic transcript
+SAOUHSC_00895	gudB	glutamate dehydrogenase
+SAOUHSC_00896	-	hypothetical protein
+SAOUHSC_00897	glpQ	hypothetical protein
+SAOUHSC_00898	argH	argininosuccinate lyase
+SAOUHSC_00899	argG	argininosuccinate synthase
+SAOUHSC_00900	pgi	glucose-6-phosphate isomerase
+S370	-	RNA feature, 3'UTR of SAOUHSC_00900
+S371	-	RNA feature, 5'UTR of SAOUHSC_00901
+SAOUHSC_00901	-	hypothetical protein
+SAOUHSC_00902	spsA	signal peptidase IA
+S372	-	RNA feature, intergenic transcript
+SAOUHSC_00903	spsB	signal peptidase IB
+SAOUHSC_00904	addB	exonuclease RexB
+SAOUHSC_00905	addA	ATP-dependent nuclease subunit A
+S373	-	RNA feature, intergenic transcript
+SAOUHSC_00906	-	hypothetical protein
+S374	-	RNA feature, 5'UTR of SAOUHSC_00907
+SAOUHSC_00907	-	hypothetical protein
+SAOUHSC_00908	cdr	coenzyme A disulfide reductase
+SAOUHSC_00909	-	hypothetical protein
+S375	-	RNA feature, 5'UTR of SAOUHSC_00910, antisense RNA
+S376	-	RNA feature, 5'UTR of SAOUHSC_00910
+SAOUHSC_00910	sufT	hypothetical protein
+S377	-	RNA feature, 3'UTR of SAOUHSC_00910
+SAOUHSC_00911	-	hypothetical protein
+S378	-	RNA feature, 5'UTR of SAOUHSC_00912
+S379	-	RNA feature, 5'UTR of SAOUHSC_00912
+SAOUHSC_00912	clpB	ATP-dependent Clp protease ATP-binding subunit ClpB
+S380	-	RNA feature, 3'UTR of SAOUHSC_00912, antisense RNA
+SAOUHSC_00913	-	hypothetical protein
+SAOUHSC_00914	-	2-isopropylmalate synthase
+SAOUHSC_00915	-	hypothetical protein
+SAOUHSC_00916	-	hypothetical protein
+SAOUHSC_00917	-	hypothetical protein
+S381	-	RNA feature, intergenic transcript
+SAOUHSC_00918	eapH2	truncated MHC class II analog protein
+SAOUHSC_00919	-	hypothetical protein
+SAOUHSC_00920	fabH	3-oxoacyl-ACP synthase III
+SAOUHSC_00921	fabF	3-oxoacyl- synthase
+SAOUHSC_00922	-	hypothetical protein
+S382	-	RNA feature, 5'UTR of SAOUHSC_00923
+SAOUHSC_00923	opp3B	hypothetical protein
+SAOUHSC_00924	opp3C	hypothetical protein
+SAOUHSC_00925	opp3D	hypothetical protein
+SAOUHSC_00926	opp3F	oligopeptide ABC transporter ATP-binding protein
+SAOUHSC_00927	opp3A	oligopeptide ABC transporter substrate-binding protein
+SAOUHSC_00928	opp4A	oligopeptide ABC transporter substrate-binding protein
+SAOUHSC_00929	opp4D	oligopeptide ABC transporter ATP-binding protein
+SAOUHSC_00930	opp4F	oligopeptide ABC transporter ATP-binding protein
+SAOUHSC_00931	opp4B	oligopeptide ABC transporter permease
+SAOUHSC_00932	opp4C	oligopeptide ABC transporter permease
+SAOUHSC_00933	trpS	tryptophanyl-tRNA synthetase
+S383	-	RNA feature, 5'UTR of SAOUHSC_00934
+S384	-	RNA feature, 5'UTR of SAOUHSC_00934
+SAOUHSC_00934	spxA	transcriptional regulator Spx
+S385	-	RNA feature, intergenic transcript
+S386	-	RNA feature, 5'UTR of SAOUHSC_00935
+S387	-	RNA feature, 5'UTR of SAOUHSC_00935
+SAOUHSC_00935	trfA	adaptor protein MecA
+SAOUHSC_00936	trfB	hypothetical protein
+SAOUHSC_00937	pepF	oligoendopeptidase F
+S388	-	RNA feature, intergenic transcript
+S389	-	sRNA
+S390	-	RNA feature, 3'UTR of RsaE
+SAOUHSC_00938	yjbH	hypothetical protein
+SAOUHSC_00939	yjbI	hypothetical protein
+S391	-	RNA feature, 5'UTR of SAOUHSC_00939
+SAOUHSC_00940	-	hypothetical protein
+SAOUHSC_00941	-	hypothetical protein
+SAOUHSC_00942	relQ	GTP pyrophosphokinase
+SAOUHSC_00943	ppnK	inorganic polyphosphate/ATP-NAD kinase
+SAOUHSC_00944	-	hypothetical protein
+SAOUHSC_00945	mgtE	magnesium transporter
+SAOUHSC_00946	cpaA	hypothetical protein
+S392	-	RNA feature, intergenic transcript
+S393	-	RNA feature, 5'UTR of SAOUHSC_00947
+SAOUHSC_00947	fabI	enoyl-(acyl carrier protein) reductase
+SAOUHSC_00948	cozEa	hypothetical protein
+SAOUHSC_00949	-	hypothetical protein
+S394	-	RNA feature, intergenic transcript
+SAOUHSC_00950	-	hypothetical protein
+SAOUHSC_00951	-	hypothetical protein
+S395	-	RNA feature, 3'UTR of SAOUHSC_00951
+SAOUHSC_00952	ltaA	hypothetical protein
+SAOUHSC_00953	ugtP	diacylglycerol glucosyltransferase
+S396	-	RNA feature, 5'UTR of SAOUHSC_00953
+S397	-	RNA feature, 5'UTR of SAOUHSC_00954
+SAOUHSC_00954	murE	UDP-N-acetylmuramoylalanyl-D-glutamate--L-lysine ligase
+SAOUHSC_00955	-	hypothetical protein
+SAOUHSC_00956	prfC	peptide chain release factor 3
+S398	-	RNA feature, intergenic transcript
+S399	-	RNA feature, 5'UTR of SAOUHSC_00957, yybP-ykoY motif
+SAOUHSC_00957	-	hypothetical protein
+SAOUHSC_00958	htrA2	serine protease HtrA
+SAOUHSC_00959	ktrD	hypothetical protein
+SAOUHSC_00960	-	hypothetical protein
+SAOUHSC_T00049	trnaS	tRNA-Ser
+SAOUHSC_T0008	trnaN	tRNA-Asn
+SAOUHSC_00961	comK1	hypothetical protein
+S400	-	RNA feature, 5'UTR of SAOUHSC_00961
+SAOUHSC_00962	-	hypothetical protein
+SAOUHSC_00963	lplA1	lipoyltransferase and lipoate-protein ligase
+SAOUHSC_00964	-	hypothetical protein
+SAOUHSC_00965	spbR	hypothetical protein
+S401	-	RNA feature, independent transcript, antisense RNA
+S402	-	RNA feature, 5'UTR of SAOUHSC_00966
+SAOUHSC_00966	-	hypothetical protein
+SAOUHSC_00967	-	hypothetical protein
+S403	-	RNA feature, intergenic transcript
+SAOUHSC_00968	-	hypothetical protein
+SAOUHSC_00969	-	hypothetical protein
+SAOUHSC_00970	-	ABC transporter ATP-binding protein
+SAOUHSC_00971	-	hypothetical protein
+SAOUHSC_00972	-	hypothetical protein
+SAOUHSC_00973	tarM	
+SAOUHSC_00975	-	hypothetical protein
+SAOUHSC_00976	-	hypothetical protein
+SAOUHSC_00977	-	hypothetical protein
+SAOUHSC_00978	-	hypothetical protein
+SAOUHSC_00979	-	hypothetical protein
+SAOUHSC_00980	menA	1,4-dihydroxy-2-naphthoate octaprenyltransferase
+S404	-	RNA feature, 5'UTR of SAOUHSC_00981
+SAOUHSC_00981	-	hypothetical protein
+S405	-	RNA feature, intergenic transcript
+SAOUHSC_00982	menF	hypothetical protein
+SAOUHSC_00983	menD	2-succinyl-6-hydroxy-2, 4-cyclohexadiene-1-carboxylic acid synthase/2-oxoglutarate decarboxylase
+SAOUHSC_00984	menH	2-succinyl-6-hydroxy-2, 4-cyclohexadiene-1-carboxylate synthase
+SAOUHSC_00985	menB	1,4-dihydroxy-2-naphthoyl-CoA synthase
+SAOUHSC_00986	sspC	cysteine protease
+SAOUHSC_00987	sspB	cysteine protease
+SAOUHSC_00988	sspA	glutamyl endopeptidase
+SAOUHSC_00989	patA	hypothetical protein
+SAOUHSC_00991	-	hypothetical protein
+SAOUHSC_00992	-	MarR family transcriptional regulator
+SAOUHSC_00993	-	hypothetical protein
+SAOUHSC_00994	atl	bifunctional autolysin
+S406	-	RNA feature, intergenic transcript
+SAOUHSC_00995	-	hypothetical protein
+SAOUHSC_00996	-	hypothetical protein
+SAOUHSC_00997	lcpB	hypothetical protein
+S407	-	RNA feature, 5'UTR of SAOUHSC_00997
+S408	-	RNA feature, 5'UTR of SAOUHSC_00998
+SAOUHSC_00998	fmtA	methicillin resistance protein FmtA
+SAOUHSC_00999	qoxD	quinol oxidase subunit IV
+SAOUHSC_01000	qoxC	cytochrome c oxidase subunit III
+SAOUHSC_01001	qoxB	quinol oxidase subunit I
+SAOUHSC_01002	qoxA	quinol oxidase AA3 subunit II
+SAOUHSC_01003	-	hypothetical protein
+SAOUHSC_01005	-	hypothetical protein
+S409	-	RNA feature, 5'UTR of SAOUHSC_01005
+S410	-	RNA feature, intergenic transcript
+S411	-	RNA feature, 3'UTR of SAOUHSC_01007
+SAOUHSC_01007	folD	bifunctional 5,10-methylene-tetrahydrofolate dehydrogenase/ 5,10-methylene-tetrahydrofolate cyclohydrolase
+S412	-	RNA feature, 5'UTR of SAOUHSC_01007
+S413	-	RNA feature, 5'UTR of SAOUHSC_01008
+SAOUHSC_01008	purE	5-(carboxyamino)imidazole ribonucleotide mutase
+SAOUHSC_01009	purK	5-(carboxyamino)imidazole ribonucleotide synthase
+SAOUHSC_01010	purC	phosphoribosylaminoimidazole-succinocarboxamide synthase
+SAOUHSC_01011	purS	phosphoribosylformylglycinamidine synthase PurS
+SAOUHSC_01012	purQ	phosphoribosylformylglycinamidine synthase I
+SAOUHSC_01013	purL	phosphoribosylformylglycinamidine synthase II
+SAOUHSC_01014	purF	amidophosphoribosyltransferase
+SAOUHSC_01015	purM	phosphoribosylaminoimidazole synthetase
+SAOUHSC_01016	purN	phosphoribosylglycinamide formyltransferase
+SAOUHSC_01017	purH	bifunctional phosphoribosylaminoimidazolecarboxamide formyltransferase/IMP cyclohydrolase
+SAOUHSC_01018	purD	phosphoribosylamine--glycine ligase
+S414	-	RNA feature, independent transcript
+S415	-	RNA feature, 3'UTR of SAOUHSC_01019
+SAOUHSC_01019	thiX	hypothetical protein
+SAOUHSC_01021	thiW	hypothetical protein
+SAOUHSC_01022	thiV	hypothetical protein
+S416	-	RNA feature, 5'UTR of SAOUHSC_01022, THI-box
+SAOUHSC_01023	-	hypothetical protein
+SAOUHSC_01024	graF	hypothetical protein
+S417	-	RNA feature, 5'UTR of SAOUHSC_01025
+SAOUHSC_01025	-	hypothetical protein
+S418	-	RNA feature, intergenic transcript
+SAOUHSC_01026	rlmQ	hypothetical protein
+SAOUHSC_01027	-	hypothetical protein
+S419	-	RNA feature, 5'UTR of SAOUHSC_01028
+SAOUHSC_01028	ptsH	phosphocarrier protein HPr
+SAOUHSC_01029	ptsI	phosphoenolpyruvate-protein phosphotransferase
+S420	-	RNA feature, 3'UTR of SAOUHSC_01030
+SAOUHSC_01030	-	hypothetical protein
+SAOUHSC_01031	cydA	cytochrome d ubiquinol oxidase subunit I
+SAOUHSC_01032	cydB	cytochrome d ubiquinol oxidase subunit II
+S421	-	RNA feature, intergenic transcript
+SAOUHSC_01034	ktrA	hypothetical protein
+SAOUHSC_A00992	-	hypothetical protein
+S422	-	RNA feature, 3'UTR of SAOUHSC_01034
+SAOUHSC_01035	rnjA	hypothetical protein
+SAOUHSC_01036	rpoY	hypothetical protein
+SAOUHSC_01037	-	hypothetical protein
+SAOUHSC_01038	def	peptide deformylase
+S423	-	RNA feature, 5'UTR of SAOUHSC_01038
+S424	-	RNA feature, 5'UTR of SAOUHSC_01039
+SAOUHSC_01039	-	hypothetical protein
+S425	-	RNA feature, intergenic transcript
+SAOUHSC_01040	pdhA	pyruvate dehydrogenase complex, E1 component subunit alpha
+SAOUHSC_01041	pdhB	pyruvate dehydrogenase complex, E1 component subunit beta
+S426	-	RNA feature, intergenic transcript
+SAOUHSC_01042	pdhC	branched-chain alpha-keto acid dehydrogenase subunit E2
+SAOUHSC_01043	pdhD	dihydrolipoamide dehydrogenase
+S427	-	RNA feature, intergenic transcript
+SAOUHSC_01044	-	hypothetical protein
+S428	-	RNA feature, intergenic transcript
+SAOUHSC_01045	-	hypothetical protein
+SAOUHSC_01046	potA	ABC transporter
+SAOUHSC_01047	potB	spermidine/putrescine ABC transporter permease
+SAOUHSC_01048	potC	spermidine/putrescine ABC transporter permease
+SAOUHSC_01049	potD	spermidine/putrescine ABC transporter substrate-binding protein
+SAOUHSC_01050	-	hypothetical protein
+S429	-	RNA feature, 5'UTR of SAOUHSC_01051
+SAOUHSC_01051	-	hypothetical protein
+S430	-	RNA feature, independent transcript, antisense RNA
+SAOUHSC_01053	mntH	manganese transport protein MntH
+SAOUHSC_01054	-	hypothetical protein
+SAOUHSC_01055	imp	inositol monophosphatase family protein
+SAOUHSC_01055a	-	membrane protein
+SAOUHSC_01058	typA	GTP-binding protein TypA
+S432	-	RNA feature, 3'UTR of SAOUHSC_01060
+SAOUHSC_01060	-	hypothetical protein
+SAOUHSC_01061	-	hypothetical protein
+SAOUHSC_01062	fpa	hypothetical protein
+S433	-	RNA feature, 3'UTR of SAOUHSC_01062
+S434	-	RNA feature, intergenic transcript
+SAOUHSC_01063	ftsW	hypothetical protein
+S435	-	RNA feature, 3'UTR of SAOUHSC_01063
+S436	-	RNA feature, 5'UTR of SAOUHSC_01064
+SAOUHSC_01064	pycA	pyruvate carboxylase
+SAOUHSC_01065	ctaA	heme A synthase
+S437	-	RNA feature, 5'UTR of SAOUHSC_01065
+S438	-	RNA feature, 5'UTR of SAOUHSC_01065
+SAOUHSC_01066	ctaB	protoheme IX farnesyltransferase
+SAOUHSC_01067	ctaM	hypothetical protein
+S439	-	RNA feature, 3'UTR of SAOUHSC_01067
+SAOUHSC_01068	-	hypothetical protein
+SAOUHSC_01069	-	hypothetical protein
+SAOUHSC_01070	ricF	hypothetical protein
+SAOUHSC_01071	-	glycerophosphoryl diester phosphodiesterase
+S441	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01072	-	hypothetical protein
+S442	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01073	-	hypothetical protein
+SAOUHSC_01074	rsmD	hypothetical protein
+SAOUHSC_01075	coaD	phosphopantetheine adenylyltransferase
+S443	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01076	-	hypothetical protein
+SAOUHSC_01077	-	hypothetical protein
+SAOUHSC_A01041	-	hypothetical protein
+S444	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01078	rpmF	
+SAOUHSC_01079	isdB	neurofilament protein
+SAOUHSC_01081	isdA	hypothetical protein
+S446	-	RNA feature, 5'UTR of SAOUHSC_01081
+SAOUHSC_01082	isdC	hypothetical protein
+SAOUHSC_01084	isdD	hypothetical protein
+SAOUHSC_01085	isdE	hypothetical protein
+SAOUHSC_01086	isdF	iron compound ABC transporter permease
+SAOUHSC_01087	-	iron compound ABC transporter permease
+S447	-	RNA feature, intergenic transcript
+SAOUHSC_01088	srtB	hypothetical protein
+SAOUHSC_01089	isdG	heme-degrading monooxygenase IsdG
+SAOUHSC_01090	-	hypothetical protein
+S448	-	RNA feature, intergenic transcript
+S449	-	RNA feature, 5'UTR of SAOUHSC_01091
+SAOUHSC_01091	-	hypothetical protein
+S450	-	RNA feature, 5'UTR of SAOUHSC_01092, T-box(Phe)
+S451	-	RNA feature, intergenic transcript
+SAOUHSC_01092	pheS	phenylalanyl-tRNA synthetase subunit alpha
+SAOUHSC_01093	pheT	phenylalanyl-tRNA synthetase subunit beta
+SAOUHSC_01095	rnhC	ribonuclease HIII
+S452	-	RNA feature, 5'UTR of SAOUHSC_01096
+SAOUHSC_01096	zapA	hypothetical protein
+SAOUHSC_01097	-	hypothetical protein
+SAOUHSC_01098	polX	hypothetical protein
+SAOUHSC_01099	mutS2	recombination and DNA strand exchange inhibitor protein
+S453	-	RNA feature, 5'UTR of SAOUHSC_01100
+SAOUHSC_01100	trxA	thioredoxin
+S454	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01101	-	hypothetical protein
+SAOUHSC_01102	uvrC	excinuclease ABC subunit C
+S455	-	RNA feature, 5'UTR of SAOUHSC_01103
+SAOUHSC_01103	sdhC	succinate dehydrogenase cytochrome b-558 subunit
+SAOUHSC_01104	sdhA	succinate dehydrogenase flavoprotein subunit
+SAOUHSC_01105	sdhB	succinate dehydrogenase iron-sulfur subunit
+S456	-	RNA feature, intergenic transcript
+SAOUHSC_01106	murI	glutamate racemase
+SAOUHSC_01107	-	nucleoside-triphosphatase
+SAOUHSC_01108	-	hypothetical protein
+SAOUHSC_01109	-	hypothetical protein
+SAOUHSC_01110	ecb	fibrinogen-binding protein-like protein
+S457	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01111	-	hypothetical protein
+SAOUHSC_01112	flr	formyl peptide receptor-like 1 inhibitory protein
+S458	-	RNA feature, 5'UTR of SAOUHSC_01113
+SAOUHSC_01113	-	hypothetical protein
+SAOUHSC_01114	efb	fibrinogen-binding protein
+S459	-	RNA feature, intergenic transcript
+SAOUHSC_01115	scc	hypothetical protein
+S460	-	RNA feature, 3'UTR of SAOUHSC_01119, antisense RNA
+SAOUHSC_01118	-	hypothetical protein
+SAOUHSC_A01079	-	hypothetical protein
+SAOUHSC_01119	-	hypothetical protein
+S461	-	RNA feature, intergenic transcript
+SAOUHSC_A01081	-	hypothetical protein
+S462	-	RNA feature, intergenic transcript
+SAOUHSC_01120	-	hypothetical protein
+S463	-	RNA feature, 5'UTR of SAOUHSC_01120
+SAOUHSC_01121	hla	alpha-hemolysin
+S464	-	RNA feature, 5'UTR of SAOUHSC_01121
+S465	-	RNA feature, 5'UTR of SAOUHSC_01122
+SAOUHSC_01122	-	hypothetical protein
+SAOUHSC_01123	-	hypothetical protein
+SAOUHSC_01124	ssl12	superantigen-like protein
+SAOUHSC_01125	ssl13	superantigen-like protein
+SAOUHSC_01127	ssl14	superantigen-like protein
+SAOUHSC_01128	argF	ornithine carbamoyltransferase
+SAOUHSC_01129	arcC1	carbamate kinase
+SAOUHSC_01130	-	hypothetical protein
+S466	-	RNA feature, 5'UTR of SAOUHSC_01131
+SAOUHSC_01131	-	hypothetical protein
+S467	-	RNA feature, 3'UTR of SAOUHSC_01131
+S468	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01133	-	hypothetical protein
+SAOUHSC_01134	-	hypothetical protein
+S469	-	RNA feature, 3'UTR of SAOUHSC_T0006
+SAOUHSC_T0006	trnaR	tRNA-Arg
+S470	-	RNA feature, 5'UTR of SAOUHSC_01135
+SAOUHSC_01135	psmβ1	hypothetical protein
+SAOUHSC_01136	psmβ2	hypothetical protein
+SAOUHSC_01137	-	hypothetical protein
+SAOUHSC_01138	-	hypothetical protein
+SAOUHSC_01139/SAOUHSC_01141	bshC	Putative cysteine ligase BshC
+SAOUHSC_01142	mraZ	cell division protein MraZ
+SAOUHSC_01143	mraW	16S rRNA (cytosine(1402)-N(4))-methyltransferase
+SAOUHSC_01144	ftsL	cell division protein
+SAOUHSC_01145	pbp1	penicillin-binding protein 1
+S472	-	RNA feature, intergenic transcript
+SAOUHSC_01146	mraY	phospho-N-acetylmuramoyl-pentapeptide- transferase
+SAOUHSC_01147	murD	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate synthetase
+SAOUHSC_01148	divIB	cell division protein
+SAOUHSC_01149	ftsA	cell division protein
+SAOUHSC_01150	ftsZ	cell division protein FtsZ
+S473	-	RNA feature, intergenic transcript
+S474	-	RNA feature, 5'UTR of SAOUHSC_01152
+SAOUHSC_01152	-	hypothetical protein
+SAOUHSC_01153	-	hypothetical protein
+SAOUHSC_01154	sepF	hypothetical protein
+SAOUHSC_01155	-	hypothetical protein
+S475	-	RNA feature, intergenic transcript
+SAOUHSC_01156	-	hypothetical protein
+SAOUHSC_01158	divIVA	hypothetical protein
+S476	-	RNA feature, 5'UTR of SAOUHSC_01159, T-box(Ile)
+S477	-	RNA feature, 5'UTR of SAOUHSC_01159, T-box(Ile)
+SAOUHSC_01159	ileS	isoleucyl-tRNA synthetase
+S478	-	RNA feature, intergenic transcript
+SAOUHSC_01160	-	hypothetical protein
+S479	-	RNA feature, 3'UTR of SAOUHSC_01160
+SAOUHSC_01161	-	putative transposase
+SAOUHSC_01162	lspA	lipoprotein signal peptidase
+SAOUHSC_01163	-	hypothetical protein
+S480	-	RNA feature, intergenic transcript
+S481	-	RNA feature, 5'UTR of SAOUHSC_01164, pyrR leader
+SAOUHSC_01164	pyrR	bifunctional pyrimidine regulatory protein PyrR/uracil phosphoribosyltransferase
+S482	-	RNA feature, intergenic transcript
+SAOUHSC_01165	pyrP	uracil permease
+SAOUHSC_01166	pyrB	aspartate carbamoyltransferase catalytic subunit
+SAOUHSC_01168	pyrC	dihydroorotase
+SAOUHSC_01169	carA	carbamoyl phosphate synthase small subunit
+SAOUHSC_01170	carB	carbamoyl phosphate synthase large subunit
+S483	-	RNA feature, intergenic transcript
+SAOUHSC_01171	pyrF	orotidine 5'-phosphate decarboxylase
+SAOUHSC_01172	pyrE	orotate phosphoribosyltransferase
+SAOUHSC_01173	-	hypothetical protein
+S484	-	RNA feature, intergenic transcript
+SAOUHSC_01174	-	hypothetical protein
+S485	-	RNA feature, 3'UTR of SAOUHSC_01174
+SAOUHSC_01175	rqcH	fibrinogen-binding protein A-like protein
+SAOUHSC_01176	gmk	guanylate kinase
+SAOUHSC_01177	rpoZ	DNA-directed RNA polymerase subunit omega
+S486	-	RNA feature, 3'UTR of SAOUHSC_01177
+S487	-	RNA feature, 5'UTR of SAOUHSC_01178
+SAOUHSC_01178	coaBC	bifunctional phosphopantothenoylcysteine decarboxylase/phosphopantothenate--cysteine ligase
+SAOUHSC_01179	priA	primosomal protein N
+SAOUHSC_01180	-	hypothetical protein
+S488	-	RNA feature, 3'UTR of SAOUHSC_01181
+SAOUHSC_01181	-	hypothetical protein
+SAOUHSC_01182	def2	peptide deformylase
+SAOUHSC_01183	fmt	methionyl-tRNA formyltransferase
+SAOUHSC_01184	sun	16S rRNA (cytosine(967)-C(5))-methyltransferase
+SAOUHSC_01185	rlmN	23S rRNA (adenine(2503)-C(2))-methyltransferase RlmN
+SAOUHSC_01186	stp1	hypothetical protein
+SAOUHSC_01187	pknB	hypothetical protein
+SAOUHSC_01188	rsgA	hypothetical protein
+SAOUHSC_01189	cfxE	ribulose-phosphate 3-epimerase
+SAOUHSC_01190	thiN	hypothetical protein
+S490	-	RNA feature, 3'UTR of SAOUHSC_01190
+S491	-	RNA feature, 3'UTR of SAOUHSC_01191
+SAOUHSC_01191	rpmB	50S ribosomal protein L28
+S492	-	RNA feature, 5'UTR of SAOUHSC_01192
+SAOUHSC_01192	-	hypothetical protein
+SAOUHSC_01193	fakA	hypothetical protein
+SAOUHSC_01194	recG	ATP-dependent DNA helicase RecG
+S493	-	RNA feature, intergenic transcript
+SAOUHSC_01196	fapR	fatty acid biosynthesis transcriptional regulator
+SAOUHSC_01197	plsX	glycerol-3-phosphate acyltransferase PlsX
+SAOUHSC_01198	fabD	malonyl CoA-acyl carrier protein transacylase
+SAOUHSC_01199	fabG	3-oxoacyl-(acyl-carrier-protein) reductase
+S494	-	RNA feature, intergenic transcript
+SAOUHSC_01200	-	hypothetical protein
+S495	-	RNA feature, 5'UTR of SAOUHSC_01201, antisense RNA
+SAOUHSC_01201	acpP	acyl carrier protein
+S496	-	RNA feature, intergenic transcript
+SAOUHSC_01203	rnc	ribonuclease III
+S497	-	RNA feature, intergenic transcript
+SAOUHSC_01204	smc	SMC domain-containing protein
+SAOUHSC_01205	ftsY	signal recognition particle-docking protein FtsY
+SAOUHSC_01206	-	DNA-binding protein
+SAOUHSC_01207	ffh	signal recognition particle protein
+S498	-	RNA feature, intergenic transcript
+SAOUHSC_01208	rpsP	30S ribosomal protein S16
+S499	-	RNA feature, 3'UTR of SAOUHSC_01208
+SAOUHSC_01209	rimM	16S rRNA-processing protein RimM
+SAOUHSC_01210	trmD	tRNA (guanine-N(1)-)-methyltransferase
+S500	-	RNA feature, 5'UTR of SAOUHSC_01211, L19 leader
+SAOUHSC_01211	rplS	50S ribosomal protein L19
+S501	-	RNA feature, 3'UTR of SAOUHSC_01211
+SAOUHSC_01212	-	hypothetical protein
+SAOUHSC_01213	-	hypothetical protein
+S502	-	RNA feature, 5'UTR of SAOUHSC_01214
+SAOUHSC_01214	rbgA	ribosomal biogenesis GTPase
+SAOUHSC_01215	rnhB	ribonuclease HII
+SAOUHSC_01216	sucC	succinyl-CoA synthetase subunit beta
+SAOUHSC_01218	sucD	succinyl-CoA synthetase subunit alpha
+SAOUHSC_01219	lytN	cell wall hydrolase
+SAOUHSC_01220	fmhC	hypothetical protein
+SAOUHSC_01221	dprA	hypothetical protein
+S503	-	RNA feature, 5'UTR of SAOUHSC_01222
+SAOUHSC_01222	topA	DNA topoisomerase I
+S504	-	RNA feature, intergenic transcript
+SAOUHSC_01223	gid	tRNA (uracil-5-)-methyltransferase Gid
+S505	-	RNA feature, intergenic transcript
+SAOUHSC_01224	xerC	site-specific recombinase
+SAOUHSC_01225	hslV	ATP-dependent protease peptidase subunit
+SAOUHSC_01226	hslU	ATP-dependent protease ATP-binding subunit HslU
+SAOUHSC_01228	codY	transcriptional repressor CodY
+S506	-	RNA feature, intergenic transcript
+SAOUHSC_01230	-	hypothetical protein
+S507	-	RNA feature, intergenic transcript
+S508	-	RNA feature, 5'UTR of SAOUHSC_01232
+SAOUHSC_01232	rpsB	30S ribosomal protein S2
+SAOUHSC_01233	-	hypothetical protein
+SAOUHSC_01234	tsf	elongation factor Ts
+S509	-	RNA feature, intergenic transcript
+SAOUHSC_01235	pyrH	uridylate kinase
+SAOUHSC_01236	frr	ribosome recycling factor
+S510	-	RNA feature, intergenic transcript
+S511	-	RNA feature, 5'UTR of SAOUHSC_01237
+SAOUHSC_01237	uppS	undecaprenyl pyrophosphate synthase
+SAOUHSC_01238	cdsA	phosphatidate cytidylyltransferase
+S512	-	RNA feature, intergenic transcript
+SAOUHSC_01239	rseP	hypothetical protein
+SAOUHSC_01240	proS	prolyl-tRNA synthetase
+S513	-	RNA feature, 5'UTR of SAOUHSC_01241
+SAOUHSC_01241	polC	DNA polymerase III PolC
+S514	-	RNA feature, intergenic transcript
+S515	-	RNA feature, 5'UTR of SAOUHSC_01242
+SAOUHSC_01242	rimP	hypothetical protein
+SAOUHSC_01243	nusA	transcription elongation factor NusA
+SAOUHSC_01244	rnpM	hypothetical protein
+SAOUHSC_01245	rplGA	hypothetical protein
+SAOUHSC_01246	infB	translation initiation factor IF-2
+S516	-	RNA feature, 5'UTR of SAOUHSC_01247
+S517	-	RNA feature, 5'UTR of SAOUHSC_01247
+SAOUHSC_01247	rbfA	ribosome-binding factor A
+S518	-	RNA feature, 5'UTR of SAOUHSC_01248
+SAOUHSC_01248	truB	tRNA pseudouridine synthase B
+SAOUHSC_01249	ribC	riboflavin biosynthesis protein RibF
+S519	-	RNA feature, intergenic transcript
+SAOUHSC_01250	rpsO	30S ribosomal protein S15
+S520	-	RNA feature, intergenic transcript
+SAOUHSC_01251	pnpA	polynucleotide phosphorylase/polyadenylase
+S521	-	RNA feature, 5'UTR of SAOUHSC_01252
+SAOUHSC_01252	rnjB	hypothetical protein
+S522	-	RNA feature, intergenic transcript
+SAOUHSC_01253	spoIIIE	hypothetical protein
+SAOUHSC_01254	-	hypothetical protein
+SAOUHSC_01255	-	hypothetical protein
+SAOUHSC_01256	-	hypothetical protein
+SAOUHSC_01257	-	hypothetical protein
+S523	-	RNA feature, intergenic transcript
+SAOUHSC_01258	-	hypothetical protein
+SAOUHSC_01259	rodZ	hypothetical protein
+SAOUHSC_01260	pgsA	CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase
+S524	-	RNA feature, 5'UTR of SAOUHSC_01261
+SAOUHSC_01261	cinA	competence-damage inducible protein cinA
+S525	-	RNA feature, intergenic transcript
+S526	-	RNA feature, 5'UTR of SAOUHSC_01262
+SAOUHSC_01262	recA	recombinase A
+S527	-	RNA feature, intergenic transcript
+S528	-	RNA feature, 5'UTR of SAOUHSC_01263
+SAOUHSC_01263	rny	phosphodiesterase
+SAOUHSC_01264	-	hypothetical protein
+SAOUHSC_01265	-	hypothetical protein
+SAOUHSC_01266	-	hypothetical protein
+SAOUHSC_01267	-	2-oxoglutarate ferredoxin oxidoreductase subunit beta
+S529	-	RNA feature, intergenic transcript
+SAOUHSC_01268	-	hypothetical protein
+S530	-	RNA feature, intergenic transcript
+SAOUHSC_01269	miaB	(dimethylallyl)adenosine tRNA methylthiotransferase
+SAOUHSC_01270	ricA	hypothetical protein
+SAOUHSC_01271	-	hypothetical protein
+S531	-	RNA feature, intergenic transcript
+SAOUHSC_01272	mutS	DNA mismatch repair protein MutS
+SAOUHSC_01273	mutL	DNA mismatch repair protein
+SAOUHSC_01274	glpP	glycerol uptake operon antiterminator regulatory protein
+S532	-	RNA feature, 3'UTR of SAOUHSC_01274
+S533	-	RNA feature, 5'UTR of SAOUHSC_01275
+SAOUHSC_01275	glpF	hypothetical protein
+S534	-	RNA feature, intergenic transcript
+SAOUHSC_01276	glpK	glycerol kinase
+S535	-	RNA feature, 5'UTR of SAOUHSC_01278
+SAOUHSC_01278	glpD	aerobic glycerol-3-phosphate dehydrogenase
+SAOUHSC_01279	-	hydrolase alpha/beta fold domain-containing protein
+SAOUHSC_01280	miaA	tRNA delta(2)-isopentenylpyrophosphate transferase
+SAOUHSC_01281	hfq	host factor 1 protein
+S536	-	RNA feature, 3'UTR of SAOUHSC_01281
+SAOUHSC_01282	bsaA	glutathione peroxidase
+SAOUHSC_01283	hflX	hypothetical protein
+SAOUHSC_01284	-	hypothetical protein
+SAOUHSC_01285	glnR	glutamine synthetase repressor
+SAOUHSC_01287	glnA	glutamine synthetase
+S537	-	RNA feature, intergenic transcript
+SAOUHSC_01288	-	hypothetical protein
+S538	-	RNA feature, 3'UTR of SAOUHSC_01288
+SAOUHSC_01289	-	hypothetical protein
+SAOUHSC_01290	-	hypothetical protein
+S539	-	RNA feature, intergenic transcript
+SAOUHSC_01291	-	hypothetical protein
+SAOUHSC_01292	-	hypothetical protein
+S540	-	RNA feature, 3'UTR of SAOUHSC_01292
+SAOUHSC_01293	-	hypothetical protein
+SAOUHSC_01294	-	hypothetical protein
+SAOUHSC_01295	-	hypothetical protein
+SAOUHSC_01296	-	hypothetical protein
+S541	-	RNA feature, 5'UTR of SAOUHSC_01297
+SAOUHSC_01297	-	hypothetical protein
+SAOUHSC_01298	-	hypothetical protein
+SAOUHSC_01299	-	hypothetical protein
+SAOUHSC_01300	-	hypothetical protein
+SAOUHSC_01301	-	hypothetical protein
+S542	-	RNA feature, intergenic transcript
+SAOUHSC_01303	-	
+SAOUHSC_01304	-	hypothetical protein
+SAOUHSC_01305	-	hypothetical protein
+SAOUHSC_01306	-	hypothetical protein
+SAOUHSC_01307	-	hypothetical protein
+SAOUHSC_1307a	-	hypothetical protein
+SAOUHSC_01310	cls1	cardiolipin synthetase
+SAOUHSC_01311	-	ABC transporter ATP-binding protein
+SAOUHSC_01312	-	hypothetical protein
+SAOUHSC_01313	-	histidine kinase
+SAOUHSC_01314	-	hypothetical protein
+SAOUHSC_01315	-	hypothetical protein
+SAOUHSC_01316	nuc2	thermonuclease
+SAOUHSC_01317	-	hypothetical protein
+S545	-	RNA feature, 5'UTR of SAOUHSC_01318
+S546	-	RNA feature, 5'UTR of SAOUHSC_01317
+S547	-	RNA feature, 5'UTR of SAOUHSC_01318
+SAOUHSC_01318	-	hypothetical protein
+SAOUHSC_01319	thrD	aspartate kinase
+S548	-	RNA feature, 5'UTR of SAOUHSC_01319
+S549	-	RNA feature, 5'UTR of SAOUHSC_01320
+SAOUHSC_01320	hom	homoserine dehydrogenase
+SAOUHSC_01321	thrC	threonine synthase
+SAOUHSC_01322	thrB	homoserine kinase
+SAOUHSC_01323	-	hypothetical protein
+SAOUHSC_01324	-	hypothetical protein
+SAOUHSC_01325	-	hypothetical protein
+SAOUHSC_01326	-	hypothetical protein
+S550	-	RNA feature, 5'UTR of SAOUHSC_01327
+SAOUHSC_01327	katA	catalase
+S551	-	RNA feature, intergenic transcript
+SAOUHSC_01328	rpmG2	50S ribosomal protein L33
+S552	-	RNA feature, intergenic transcript
+SAOUHSC_01329	rpsN2	30S ribosomal protein S14
+S553	-	RNA feature, 3'UTR of SAOUHSC_01329
+SAOUHSC_01330	guaC	guanosine 5'-monophosphate oxidoreductase
+SAOUHSC_01331	-	hypothetical protein
+S554	-	RNA feature, intergenic transcript, antisense RNA
+S555	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01332	-	hypothetical protein
+S556	-	RNA feature, 3'UTR of SAOUHSC_01332
+SAOUHSC_01333	lexA	LexA repressor
+SAOUHSC_01334	sosA	hypothetical protein
+S557	-	RNA feature, intergenic transcript
+SAOUHSC_01336	-	hypothetical protein
+S558	-	RNA feature, 5'UTR of SAOUHSC_01337
+SAOUHSC_01337	tkt	transketolase
+S559	-	RNA feature, intergenic transcript
+SAOUHSC_01338	-	hypothetical protein
+SAOUHSC_01339	-	hypothetical protein
+S560	-	RNA feature, 5'UTR of SAOUHSC_01340
+SAOUHSC_01340	-	hypothetical protein
+SAOUHSC_01341	sbcD	hypothetical protein
+SAOUHSC_01343	sbcC	
+SAOUHSC_1342a	-	large-conductance mechanosensitive channel
+S562	-	RNA feature, 5'UTR of SAOUHSC_01346
+SAOUHSC_01346	opuD1	glycine betaine transporter
+SAOUHSC_01347	citB	aconitate hydratase
+S563	-	RNA feature, intergenic transcript
+SAOUHSC_01348	-	hypothetical protein
+S564	-	RNA feature, 3'UTR of SAOUHSC_01348
+SAOUHSC_01349	-	hypothetical protein
+S565	-	RNA feature, 5'UTR of SAOUHSC_01349
+S566	-	RNA feature, intergenic transcript
+SAOUHSC_01350	plsY	hypothetical protein
+S567	-	RNA feature, 5'UTR of SAOUHSC_01351
+SAOUHSC_01351	parE	DNA topoisomerase IV subunit B
+SAOUHSC_01352	parC	DNA topoisomerase IV subunit A
+S568	-	RNA feature, 5'UTR of SAOUHSC_01354, antisense RNA
+SAOUHSC_01353	-	hypothetical protein
+SAOUHSC_01354	alsT	sodium:alanine symporter family protein
+S569	-	RNA feature, 5'UTR of SAOUHSC_01356
+SAOUHSC_01356	glcT	transcription antiterminator
+SAOUHSC_01357	-	hypothetical protein
+SAOUHSC_01358	cozEb	hypothetical protein
+S570	-	RNA feature, 5'UTR of SAOUHSC_01359
+SAOUHSC_01359	mprF	hypothetical protein
+S571	-	RNA feature, 3'UTR of SAOUHSC_01360
+SAOUHSC_01360	msrA2	methionine sulfoxide reductase A
+S572	-	RNA feature, 5'UTR of SAOUHSC_01360
+S573	-	RNA feature, 5'UTR of SAOUHSC_01361
+SAOUHSC_01361	msrR	transcriptional regulator
+S574	-	RNA feature, 3'UTR of SAOUHSC_01362
+SAOUHSC_01362	dmpI	4-oxalocrotonate tautomerase
+SAOUHSC_01363	umuC	hypothetical protein
+S575	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01364	tyrA	prephenate dehydrogenase
+SAOUHSC_01365	-	hypothetical protein
+S576	-	RNA feature, 5'UTR of SAOUHSC_01366, T-box(Trp)
+S577	-	RNA feature, 5'UTR of SAOUHSC_01366, T-box(Trp)
+SAOUHSC_01366	trpE	anthranilate synthase component I
+SAOUHSC_01367	trpG	anthranilate synthase component II
+SAOUHSC_01368	trpD	anthranilate phosphoribosyltransferase
+SAOUHSC_01369	trpC	indole-3-glycerol-phosphate synthase
+SAOUHSC_01370	trpF	N-(5'-phosphoribosyl)anthranilate isomerase
+SAOUHSC_01371	trpB	tryptophan synthase subunit beta
+SAOUHSC_01372	trpA	tryptophan synthase subunit alpha
+S578	-	RNA feature, 5'UTR of SAOUHSC_01373
+S579	-	RNA feature, 5'UTR of SAOUHSC_01373
+SAOUHSC_01373	femA	methicillin resistance factor FemA
+SAOUHSC_01374	femB	methicillin resistance factor
+SAOUHSC_01375	-	hypothetical protein
+SAOUHSC_01376	-	hypothetical protein
+S580	-	RNA feature, 5'UTR of SAOUHSC_01376
+SAOUHSC_01377	nikE	oligopeptide ABC transporter ATP-binding protein
+SAOUHSC_01378	nikD	peptide ABC transporter ATP-binding protein
+SAOUHSC_01379	nikC	oligopeptide transporter permease
+SAOUHSC_01380	nikB	oligopeptide transporter permease
+SAOUHSC_01381	-	hypothetical protein
+SAOUHSC_01382	-	hypothetical protein
+S581	-	RNA feature, 5'UTR of SAOUHSC_01382
+SAOUHSC_01383	-	hypothetical protein
+S582	-	RNA feature, 3'UTR of SAOUHSC_01384
+SAOUHSC_01384	phoU	PhoU family transcriptional regulator
+SAOUHSC_01385	pstB	phosphate transporter ATP-binding protein
+SAOUHSC_01386	pstA	phosphate ABC transporter permease
+SAOUHSC_01387	pstC	hypothetical protein
+SAOUHSC_01388	-	hypothetical protein
+SAOUHSC_01389	pstS	phosphate ABC transporter substrate-binding protein
+SAOUHSC_A01332	-	hypothetical protein
+SAOUHSC_01390	-	putative transposase
+SAOUHSC_01391	cvfB	hypothetical protein
+SAOUHSC_01392	-	ABC transporter ATP-binding protein
+S583	-	RNA feature, 3'UTR of SAOUHSC_01392
+S584	-	RNA feature, 5'UTR of SAOUHSC_01394, L-box
+SAOUHSC_01394	lysC	aspartate kinase
+SAOUHSC_01395	asd	aspartate semialdehyde dehydrogenase
+SAOUHSC_01396	dapA	4-hydroxy-tetrahydrodipicolinate synthase
+SAOUHSC_01397	dapB	4-hydroxy-tetrahydrodipicolinate reductase
+SAOUHSC_01398	dapD	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+S585	-	RNA feature, intergenic transcript
+SAOUHSC_01399	dapI	hypothetical protein
+SAOUHSC_01400	alr2	alanine racemase
+SAOUHSC_01401	lysA	diaminopimelate decarboxylase
+S586	-	RNA feature, 3'UTR of SAOUHSC_01402
+SAOUHSC_01402	msaC	hypothetical protein
+S587	-	RNA feature, 3'UTR of SAOUHSC_01403
+SAOUHSC_01403	msaB	cold shock protein
+S588	-	RNA feature, 5'UTR of SAOUHSC_01403, antisense RNA
+SAOUHSC_01404	-	hypothetical protein
+SAOUHSC_01405	msaA	hypothetical protein
+SAOUHSC_01406	acyP	acylphosphatase
+SAOUHSC_01407	xpaC	hypothetical protein
+SAOUHSC_01408	-	hypothetical protein
+S589	-	RNA feature, 3'UTR of SAOUHSC_01408
+SAOUHSC_01409	tnp1	
+SAOUHSC_01411	brnQ3	branched-chain amino acid transport system II carrier protein
+S590	-	RNA feature, intergenic transcript
+SAOUHSC_01412	-	hypothetical protein
+SAOUHSC_01413	-	hypothetical protein
+S591	-	RNA feature, 3'UTR of SAOUHSC_01414
+SAOUHSC_01414	-	hypothetical protein
+SAOUHSC_01415	-	hypothetical protein
+S592	-	RNA feature, intergenic transcript
+S593	-	RNA feature, 3'UTR of SAOUHSC_01416
+SAOUHSC_01416	sucB	dihydrolipoamide succinyltransferase
+SAOUHSC_01418	sucA	2-oxoglutarate dehydrogenase E1 component
+S594	-	RNA feature, 3'UTR of SAOUHSC_01419
+SAOUHSC_01419	arlS	hypothetical protein
+SAOUHSC_01420	arlR	DNA-binding response regulator
+S595	-	RNA feature, intergenic transcript
+SAOUHSC_01421	-	hypothetical protein
+SAOUHSC_01422	-	hypothetical protein
+S596	-	sRNA
+S597	-	RNA feature, 3'UTR of S596, antisense RNA
+SAOUHSC_01423	pgpB	hypothetical protein
+SAOUHSC_01424	murG	undecaprenyldiphospho-muramoylpentapeptide beta-N- acetylglucosaminyltransferase
+SAOUHSC_01425	-	hypothetical protein
+S598	-	RNA feature, 5'UTR of SAOUHSC_01425
+SAOUHSC_01427	ctpA	hypothetical protein
+SAOUHSC_01428	-	hypothetical protein
+S599	-	RNA feature, 5'UTR of SAOUHSC_01427, antisense RNA
+SAOUHSC_01429	-	hypothetical protein
+SAOUHSC_01430	crr	PTS system transporter subunit IIA
+SAOUHSC_01431	msrB	methionine sulfoxide reductase B
+SAOUHSC_01432	msrA1	methionine sulfoxide reductase A
+SAOUHSC_01433	fakB2	hypothetical protein
+SAOUHSC_01434	dfrA	dihydrofolate reductase
+S600	-	RNA feature, intergenic transcript
+SAOUHSC_01435	thyA	thymidylate synthase
+S601	-	RNA feature, intergenic transcript
+SAOUHSC_01436	brxA	hypothetical protein
+SAOUHSC_01437	cvfC	hypothetical protein
+SAOUHSC_01438	-	hypothetical protein
+SAOUHSC_01439	-	hypothetical protein
+S602	-	RNA feature, 5'UTR of SAOUHSC_01440, PreQ1 riboswitch
+SAOUHSC_01440	-	hypothetical protein
+S603	-	RNA feature, 3'UTR of SAOUHSC_01440
+SAOUHSC_01441	-	hypothetical protein
+SAOUHSC_01442	-	hypothetical protein
+SAOUHSC_01443	rnhA	hypothetical protein
+SAOUHSC_01447	ebh	hypothetical protein
+S604	-	RNA feature, 3'UTR of SAOUHSC_01448
+SAOUHSC_01448	norB	hypothetical protein
+S605	-	RNA feature, intergenic transcript
+SAOUHSC_01450	-	hypothetical protein
+SAOUHSC_01451	ilvA1	threonine dehydratase
+S606	-	RNA feature, intergenic transcript
+SAOUHSC_01452	ald1	alanine dehydrogenase
+SAOUHSC_01454	-	hypothetical protein
+SAOUHSC_01455	dynA	hypothetical protein
+S607	-	RNA feature, 5'UTR of SAOUHSC_01455
+SAOUHSC_01456	-	hypothetical protein
+S608	-	RNA feature, intergenic transcript
+SAOUHSC_01458	-	hypothetical protein
+SAOUHSC_01459	-	hypothetical protein
+S609	-	RNA feature, intergenic transcript
+SAOUHSC_01460	-	hypothetical protein
+S610	-	RNA feature, intergenic transcript
+S611	RnpB	RNA component of RNase P
+SAOUHSC_01462	gpsB	hypothetical protein
+SAOUHSC_01463	-	hypothetical protein
+SAOUHSC_01464	-	hypothetical protein
+SAOUHSC_01465	-	hypothetical protein
+S612	-	RNA feature, 5'UTR of SAOUHSC_01466
+SAOUHSC_01466	recU	Holliday junction-specific endonuclease
+SAOUHSC_01467	pbp2	penicillin-binding protein 2
+SAOUHSC_01468	-	hypothetical protein
+SAOUHSC_01469	nth	endonuclease III
+SAOUHSC_01470	dnaD	hypothetical protein
+SAOUHSC_01471	asnC	asparaginyl-tRNA synthetase
+SAOUHSC_01472	dinG	DnaQ family exonuclease/DinG family helicase
+SAOUHSC_01473	birA	bifunctional biotin operon repressor/biotin--[acetyl-CoA-carboxylase] synthetase BirA
+SAOUHSC_01474	papS	tRNA CCA-pyrophosphorylase
+SAOUHSC_01475	bshA	hypothetical protein
+S614	-	RNA feature, intergenic transcript
+SAOUHSC_01476	-	hypothetical protein
+SAOUHSC_01477	-	hypothetical protein
+SAOUHSC_01478	-	hypothetical protein
+SAOUHSC_01479	-	hypothetical protein
+SAOUHSC_01480	-	hypothetical protein
+S615	-	RNA feature, intergenic transcript
+SAOUHSC_01481	aroA	3-phosphoshikimate 1-carboxyvinyltransferase
+SAOUHSC_01482	aroB	3-dehydroquinate synthase
+SAOUHSC_01483	aroC	chorismate synthase
+SAOUHSC_01484	-	hypothetical protein
+SAOUHSC_01485	ndk	nucleoside diphosphate kinase
+S616	-	RNA feature, intergenic transcript
+SAOUHSC_01486	hepT	heptaprenyl diphosphate syntase component II
+SAOUHSC_01487	ubiE	ubiquinone/menaquinone biosynthesis methyltransferase
+S617	-	RNA feature, intergenic transcript
+SAOUHSC_01488	-	hypothetical protein
+SAOUHSC_01489	-	hypothetical protein
+SAOUHSC_01490	hup	DNA-binding protein HU
+S618	-	RNA feature, intergenic transcript
+SAOUHSC_01491	gpsA	NAD(P)H-dependent glycerol-3-phosphate dehydrogenase
+SAOUHSC_01492	engA	GTP-binding protein EngA
+S619	-	RNA feature, intergenic transcript
+SAOUHSC_01493	rpsA	30S ribosomal protein S1
+S620	-	RNA feature, intergenic transcript
+SAOUHSC_A01436	-	hypothetical protein
+SAOUHSC_01494	-	hypothetical protein
+SAOUHSC_01495	-	hypothetical protein
+SAOUHSC_01496	cmk	cytidylate kinase
+SAOUHSC_01497	ansA	L-asparaginase
+SAOUHSC_01499	bdr	hypothetical protein
+SAOUHSC_01500	-	hypothetical protein
+SAOUHSC_01501	ebpS	elastin binding protein
+S622	-	RNA feature, 5'UTR of SAOUHSC_01501
+SAOUHSC_01502	recQ2	ATP-dependent DNA helicase RecQ
+SAOUHSC_01503	-	hypothetical protein
+S623	-	RNA feature, 5'UTR of SAOUHSC_01504, antisense RNA
+S624	-	RNA feature, 5'UTR of SAOUHSC_01504, antisense RNA
+S625	-	RNA feature, 5'UTR of SAOUHSC_01503
+SAOUHSC_01504	fer	ferredoxin
+SAOUHSC_01505	ribU	hypothetical protein
+S626	-	RNA feature, 5'UTR of SAOUHSC_01505, FMN-box
+SAOUHSC_01507	-	hypothetical protein
+SAOUHSC_01508	-	hypothetical protein
+SAOUHSC_01510	-	hypothetical protein
+SAOUHSC_01511	-	hypothetical protein
+SAOUHSC_01512	-	hypothetical protein
+SAOUHSC_01513	-	hypothetical protein
+S627	-	RNA feature, independent transcript
+SAOUHSC_01514	-	hypothetical protein
+S628	-	RNA feature, 3'UTR of SAOUHSC_A01455
+SAOUHSC_A01455	-	hypothetical protein
+S629	-	sRNA
+SAOUHSC_01515	-	petidoglycan hydrolase
+SAOUHSC_01516	-	holin protein
+SAOUHSC_01517	-	hypothetical protein
+SAOUHSC_01518	-	hypothetical protein
+SAOUHSC_01519	-	SLT orf 129-like protein
+SAOUHSC_01520	-	SLT orf 488-like protein
+SAOUHSC_01521	-	SLT orf 636-like protein
+SAOUHSC_01522	-	hypothetical protein
+SAOUHSC_01523	-	SLT orf 527-like protein
+SAOUHSC_01524	-	holin-like protein
+SAOUHSC_01525	-	phage tail tape meausure protein
+SAOUHSC_01526	-	hypothetical protein
+SAOUHSC_01527	-	hypothetical protein
+SAOUHSC_01528	-	bacteriophage L54aIg-like domain-containing protein
+S630	-	RNA feature, intergenic transcript
+SAOUHSC_01529	-	major tail protein
+SAOUHSC_01530	-	hypothetical protein
+SAOUHSC_01531	-	SLT orf 123-like protein
+SAOUHSC_01532	-	SLT orf 110-like protein
+SAOUHSC_01533	-	hypothetical protein
+S631	-	RNA feature, intergenic transcript
+SAOUHSC_01535	-	hypothetical protein
+SAOUHSC_01536	-	scaffolding protease
+SAOUHSC_01537	-	HK97 family phage portal protein
+SAOUHSC_01538	-	phage terminase large subunit
+SAOUHSC_01539	-	terminase small subunit
+SAOUHSC_01540	-	bacteriophage L54a HNH endonuclease family protein
+SAOUHSC_01541	-	hypothetical protein
+SAOUHSC_01542	-	SNF2 family protein
+SAOUHSC_01543	-	phi-like protein
+SAOUHSC_01544	-	hypothetical protein
+SAOUHSC_01545	-	hypothetical protein
+SAOUHSC_01546	-	hypothetical protein
+SAOUHSC_01547	-	hypothetical protein
+SAOUHSC_01548	-	hypothetical protein
+SAOUHSC_01549	-	transcriptional activator rinB-like protein
+SAOUHSC_01550	-	hypothetical protein
+SAOUHSC_01551	-	hypothetical protein
+SAOUHSC_01552	dut	bacteriophage L54a deoxyuridine 5-triphosphate nucleotidohydrolase
+SAOUHSC_01553	-	PVL orf 52-like protein
+SAOUHSC_01554	-	PV83 orf 27-like protein
+SAOUHSC_01555	-	hypothetical protein
+SAOUHSC_01556	-	PVL orf 52-like protein
+SAOUHSC_01557	-	hypothetical protein
+SAOUHSC_01558	-	PVL orf 51-like protein
+SAOUHSC_01559	-	hypothetical protein
+SAOUHSC_01560	-	hypothetical protein
+SAOUHSC_01561	-	PVL orf 50-like protein
+SAOUHSC_01562	-	hypothetical protein
+SAOUHSC_01563	-	phage encoded DNA polymerase I
+SAOUHSC_01565	-	hypothetical protein
+SAOUHSC_01566	-	phi APSE P51-like protein
+SAOUHSC_01567	-	hypothetical protein
+SAOUHSC_01568	-	hypothetical protein
+S632	-	RNA feature, intergenic transcript
+SAOUHSC_01569	-	hypothetical protein
+SAOUHSC_01570	-	PVL orf 37-like protein
+SAOUHSC_01571	-	SLT orf 71-like protein
+S633	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01572	-	hypothetical protein
+SAOUHSC_01573	-	hypothetical protein
+SAOUHSC_01574	-	helix-turn-helix domain-containing protein
+SAOUHSC_A01514	-	hypothetical protein
+SAOUHSC_01575	-	helix-turn-helix domain-containing protein
+SAOUHSC_01576	-	exonuclease family protein
+SAOUHSC_01577	-	hypothetical protein
+S634	-	RNA feature, intergenic transcript
+SAOUHSC_01578	-	hypothetical protein
+SAOUHSC_01579	-	hypothetical protein
+SAOUHSC_01580	-	phi PVL ORF 30-like protein
+S635	-	RNA feature, 5'UTR of SAOUHSC_01582
+SAOUHSC_01582	int1	bacteriophage integrase
+S636	-	RNA feature, 3'UTR of SAOUHSC_01583, antisense RNA
+SAOUHSC_01583	-	hypothetical protein
+SAOUHSC_01584	-	hypothetical protein
+S637	-	RNA feature, 5'UTR of SAOUHSC_01584
+SAOUHSC_01585	srrB	respiratory response protein SrrB
+SAOUHSC_01586	srrA	DNA-binding response regulator
+S638	-	RNA feature, intergenic transcript
+SAOUHSC_01587	rluB	ribosomal large subunit pseudouridine synthase B
+SAOUHSC_01588	scpB	hypothetical protein
+SAOUHSC_01589	scpA	hypothetical protein
+SAOUHSC_01590	-	hypothetical protein
+SAOUHSC_01591	xerD	integrase/recombinase XerD
+SAOUHSC_01592	fur	transcriptional regulator Fur
+SAOUHSC_01593	nudF	NUDIX domain-containing protein
+SAOUHSC_01594	-	hypothetical protein
+SAOUHSC_01595	-	hypothetical protein
+SAOUHSC_01596	-	hypothetical protein
+S639	-	RNA feature, 5'UTR of SAOUHSC_01597
+SAOUHSC_01597	proC	pyrroline-5-carboxylate reductase
+SAOUHSC_01598	rnz	AtsA/ElaC family protein
+S640	-	RNA feature, 5'UTR of SAOUHSC_01599
+SAOUHSC_01599	zwf	glucose-6-phosphate 1-dehydrogenase
+S641	-	RNA feature, intergenic transcript
+SAOUHSC_01600	-	hypothetical protein
+SAOUHSC_01601	malA	alpha-D-1,4-glucosidase
+SAOUHSC_01602	malR	maltose operon transcriptional repressor
+SAOUHSC_01603	-	hypothetical protein
+SAOUHSC_01604	-	hypothetical protein
+S642	-	RNA feature, intergenic transcript
+SAOUHSC_01605	gnd	6-phosphogluconate dehydrogenase
+SAOUHSC_01606	-	peptidase T
+S643	-	RNA feature, 5'UTR of SAOUHSC_01606
+S644	-	RNA feature, 5'UTR of SAOUHSC_01607
+SAOUHSC_01607	-	hypothetical protein
+SAOUHSC_01608	-	hypothetical protein
+SAOUHSC_01609	-	hypothetical protein
+SAOUHSC_01610	brxB	hypothetical protein
+S645	-	RNA feature, intergenic transcript
+SAOUHSC_01611	bfmBB	2-oxoisovalerate dehydrogenase, E2 component, dihydrolipoamide acetyltransferase
+SAOUHSC_01612	bfmBAB	2-oxoisovalerate dehydrogenase, E1 component subunit beta
+SAOUHSC_01613	bfmBAA	2-oxoisovalerate dehydrogenase, E1 component subunit alpha
+SAOUHSC_01614	lpdA	dihydrolipoamide dehydrogenase
+S646	-	RNA feature, intergenic transcript
+SAOUHSC_01615	recN	DNA repair protein RecN
+SAOUHSC_01617	argR	arginine repressor
+S647	-	RNA feature, intergenic transcript
+SAOUHSC_01618	ispA	geranyltranstransferase
+SAOUHSC_01619	xseB	exodeoxyribonuclease VII small subunit
+SAOUHSC_01620	xseA	exodeoxyribonuclease VII large subunit
+SAOUHSC_01621	nusB	transcription antitermination protein NusB
+SAOUHSC_01622	-	hypothetical protein
+SAOUHSC_01623	accC	acetyl-CoA carboxylase biotin carboxylase subunit
+SAOUHSC_01624	accB	acetyl-CoA carboxylase biotin carboxyl carrier protein subunit
+S648	-	RNA feature, intergenic transcript
+SAOUHSC_01625	efp	elongation factor P
+SAOUHSC_01626	pepQ2	proline dipeptidase
+SAOUHSC_01627	-	hypothetical protein
+SAOUHSC_01628	-	hypothetical protein
+SAOUHSC_01629	lipM	hypothetical protein
+S649	-	RNA feature, 5'UTR of SAOUHSC_01629
+SAOUHSC_01630	-	hypothetical protein
+S650	-	RNA feature, 3'UTR of SAOUHSC_01630
+S651	-	RNA feature, 3'UTR of SAOUHSC_01632
+SAOUHSC_01632	gcvPB	glycine dehydrogenase subunit 2
+SAOUHSC_01633	gcvPA	glycine dehydrogenase subunit 1
+SAOUHSC_01634	gcvT	glycine cleavage system aminomethyltransferase T
+S652	-	RNA feature, 5'UTR of SAOUHSC_01634, Gly-box
+SAOUHSC_01635	aroK	shikimate kinase
+SAOUHSC_01636	-	hypothetical protein
+SAOUHSC_01637	comGF	competence protein ComGF
+SAOUHSC_01638	comGE	hypothetical protein
+SAOUHSC_01639	comGD	hypothetical protein
+SAOUHSC_01640	comGC	hypothetical protein
+SAOUHSC_01641	comGB	hypothetical protein
+SAOUHSC_01643	comGA	hypothetical protein
+SAOUHSC_01644	-	hypothetical protein
+SAOUHSC_01645	-	hypothetical protein
+SAOUHSC_01646	glk	glucokinase
+SAOUHSC_01647	glcJ	hypothetical protein
+SAOUHSC_01649	-	
+SAOUHSC_01650	-	5-formyltetrahydrofolate cyclo-ligase
+SAOUHSC_01651	rpmG	50S ribosomal protein L33
+SAOUHSC_01652	pbp3	penicillin-binding protein 3
+SAOUHSC_01653	sodA	superoxide dismutase
+S653	-	RNA feature, 5'UTR of SAOUHSC_01653
+SAOUHSC_01655	zur	hypothetical protein
+SAOUHSC_01656	znuB	hypothetical protein
+SAOUHSC_01657	znuC	ABC transporter
+S654	-	RNA feature, intergenic transcript
+SAOUHSC_01658	nfo	endonuclease IV
+SAOUHSC_01659	cshB	hypothetical protein
+S655	-	RNA feature, intergenic transcript
+SAOUHSC_01660	-	hypothetical protein
+SAOUHSC_01661	trmK	hypothetical protein
+SAOUHSC_01662	sigA	RNA polymerase sigma factor RpoD
+S656	-	RNA feature, intergenic transcript
+SAOUHSC_01663	dnaG	DNA primase
+SAOUHSC_01664	-	hypothetical protein
+SAOUHSC_01665	ccpN	CBS domain-containing protein
+S657	-	RNA feature, 5'UTR of SAOUHSC_01665
+S658	-	RNA feature, 5'UTR of SAOUHSC_01666, T-box(Gly)
+S659	-	RNA feature, 5'UTR of SAOUHSC_01666, T-box(Gly)
+SAOUHSC_01666	glyS	glycyl-tRNA synthetase
+SAOUHSC_01667	recO	hypothetical protein
+SAOUHSC_01668	era	GTP-binding protein Era
+SAOUHSC_01669	-	hypothetical protein
+SAOUHSC_01670	cdd	cytidine deaminase
+SAOUHSC_01671	dgkA	diacylglycerol kinase
+SAOUHSC_01672	ybeY	hypothetical protein
+SAOUHSC_01673	phoH	hypothetical protein
+S661	-	RNA feature, 5'UTR of SAOUHSC_01673
+SAOUHSC_01675	-	hypothetical protein
+SAOUHSC_01676	floA	hypothetical protein
+SAOUHSC_01677	-	hypothetical protein
+S662	-	RNA feature, 5'UTR of SAOUHSC_01677
+S663	-	RNA feature, 3'UTR of SAOUHSC_01678
+SAOUHSC_01678	rpsU	30S ribosomal protein S21
+S664	-	RNA feature, 5'UTR of SAOUHSC_01678
+S665	-	RNA feature, intergenic transcript
+SAOUHSC_01679	mtaB	hypothetical protein
+SAOUHSC_01680	rsmE	16S rRNA (uracil(1498)-N(3))-methyltransferase
+SAOUHSC_01681	prmA	ribosomal protein L11 methyltransferase
+SAOUHSC_01682	dnaJ	chaperone protein DnaJ
+S666	-	RNA feature, intergenic transcript
+SAOUHSC_01683	dnaK	molecular chaperone DnaK
+SAOUHSC_01684	grpE	heat shock protein GrpE
+SAOUHSC_01685	hrcA	heat-inducible transcription repressor HrcA
+SAOUHSC_01686	hemN	coproporphyrinogen III oxidase
+S667	-	RNA feature, intergenic transcript
+SAOUHSC_01687	-	hypothetical protein
+S668	-	RNA feature, intergenic transcript
+SAOUHSC_01688	lepA	GTP-binding protein LepA
+S669	-	RNA feature, 5'UTR of SAOUHSC_01688
+S670	-	RNA feature, 5'UTR of SAOUHSC_01689
+SAOUHSC_01689	rpsT	30S ribosomal protein S20
+SAOUHSC_01690	holA	DNA polymerase III subunit delta
+SAOUHSC_01691	comEC	DNA internalization-related competence protein ComEC/Rec2
+SAOUHSC_01692	comEB	hypothetical protein
+S671	-	RNA feature, 5'UTR of SAOUHSC_01692
+SAOUHSC_01693	comEA	hypothetical protein
+SAOUHSC_01694	-	hypothetical protein
+SAOUHSC_01695	rsfS	hypothetical protein
+SAOUHSC_01696	-	hypothetical protein
+SAOUHSC_01697	nadD	nicotinate (nicotinamide) nucleotide adenylyltransferase
+SAOUHSC_01698	-	hypothetical protein
+SAOUHSC_01699	aroE	shikimate 5-dehydrogenase
+SAOUHSC_01700	-	GTP-binding protein YqeH
+SAOUHSC_01701	pgpP	hypothetical protein
+SAOUHSC_01702	mtnN	5'-methylthioadenosine/S-adenosylhomocysteine nucleosidase
+SAOUHSC_01703	-	hypothetical protein
+SAOUHSC_01704	-	hypothetical protein
+SAOUHSC_01705	-	enterotoxin family protein
+SAOUHSC_01706	-	hypothetical protein
+S672	-	RNA feature, 5'UTR of SAOUHSC_01706
+S673	-	RNA feature, 3'UTR of SAOUHSC_01707
+SAOUHSC_01707	-	hypothetical protein
+SAOUHSC_01708	pxpA	LamB/YcsF family protein
+SAOUHSC_01709	-	acetyl-CoA carboxylase biotin carboxylase
+SAOUHSC_01710	-	acetyl-CoA carboxylase biotin carboxyl carrier protein subunit
+SAOUHSC_01711	-	hypothetical protein
+S674	-	RNA feature, intergenic transcript
+SAOUHSC_01712	-	hypothetical protein
+S675	-	RNA feature, 5'UTR of SAOUHSC_01712
+SAOUHSC_01714	greA	transcription elongation factor GreA
+SAOUHSC_01715	udk	uridine kinase
+SAOUHSC_01716	-	hypothetical protein
+SAOUHSC_01717	-	hypothetical protein
+SAOUHSC_01718	-	hypothetical protein
+S676	-	RNA feature, 5'UTR of SAOUHSC_01718
+SAOUHSC_01719	-	hypothetical protein
+SAOUHSC_01720	-	Holliday junction resolvase-like protein
+SAOUHSC_01721	-	hypothetical protein
+SAOUHSC_01722	alaS	alanyl-tRNA synthetase
+S677	-	RNA feature, intergenic transcript
+S678	-	RNA feature, 5'UTR of SAOUHSC_01722, T-box(Ala)
+SAOUHSC_01723	recD2	hypothetical protein
+SAOUHSC_01724	-	hypothetical protein
+S679	-	RNA feature, intergenic transcript
+SAOUHSC_01726	mnmA	
+SAOUHSC_01727	iscS	hypothetical protein
+S680	-	RNA feature, 5'UTR of SAOUHSC_01727
+S681	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01728	-	hypothetical protein
+SAOUHSC_01729	-	hypothetical protein
+SAOUHSC_01730	csbD	hypothetical protein
+SAOUHSC_01732	cymR	
+SAOUHSC_01733	-	hypothetical protein
+SAOUHSC_01734	rarA	recombination factor protein RarA
+S683	-	RNA feature, 3'UTR of SAOUHSC_01734
+S684	-	RNA feature, 3'UTR of SAOUHSC_01735
+SAOUHSC_01735	tcdA	hypothetical protein
+SAOUHSC_01736	-	hypothetical protein
+S685	ssrS	sRNA
+SAOUHSC_01737	aspS	aspartyl-tRNA synthetase
+SAOUHSC_01738	hisS	histidyl-tRNA synthetase
+S686	-	RNA feature, intergenic transcript
+S687	-	RNA feature, 5'UTR of SAOUHSC_01738, T-box(Asn)
+SAOUHSC_01739	lytH	hypothetical protein
+SAOUHSC_01741	dtd	D-tyrosyl-tRNA(Tyr) deacylase
+SAOUHSC_01742	relA	GTP pyrophosphokinase
+S688	-	RNA feature, 5'UTR of SAOUHSC_01742
+S689	-	RNA feature, 5'UTR of SAOUHSC_01742
+SAOUHSC_01743	apt	adenine phosphoribosyltransferase
+SAOUHSC_01744	recJ	hypothetical protein
+S690	-	RNA feature, 5'UTR of SAOUHSC_01744
+SAOUHSC_01746	secDF	bifunctional preprotein translocase subunit SecD/SecF
+S692	-	RNA feature, intergenic transcript
+SAOUHSC_01747	yajC	preprotein translocase subunit YajC
+SAOUHSC_01748	tgt	queuine tRNA-ribosyltransferase
+SAOUHSC_01749	queA	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+SAOUHSC_01750	ruvB	Holliday junction DNA helicase RuvB
+SAOUHSC_01751	ruvA	Holliday junction DNA helicase RuvA
+SAOUHSC_01752	thrR	hypothetical protein
+SAOUHSC_01753	obgE	GTPase ObgE
+S693	-	RNA feature, intergenic transcript
+SAOUHSC_01755	rpmA	50S ribosomal protein L27
+SAOUHSC_01756	-	hypothetical protein
+SAOUHSC_01757	rplU	50S ribosomal protein L21
+S694	-	RNA feature, 5'UTR of SAOUHSC_01757, L21 leader
+SAOUHSC_01758	mreD	hypothetical protein
+SAOUHSC_01759	mreC	rod shape-determining protein MreC
+SAOUHSC_01760	-	hypothetical protein
+SAOUHSC_01761	-	hypothetical protein
+SAOUHSC_01761a	-	membrane protein
+S696	-	RNA feature, 3'UTR of SAOUHSC_01762
+SAOUHSC_01762	-	hypothetical protein
+SAOUHSC_01763	radC	hypothetical protein
+SAOUHSC_01764	comC	hypothetical protein
+SAOUHSC_01765	-	hypothetical protein
+SAOUHSC_01766	folC	folylpolyglutamate synthase/dihydrofolate synthase
+SAOUHSC_01767	valS	valyl-tRNA synthetase
+S697	-	RNA feature, 5'UTR of SAOUHSC_01767, T-box(Val)
+S698	-	RNA feature, 5'UTR of SAOUHSC_01767, T-box(Val)
+S699	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01768	tag	hypothetical protein
+S700	-	RNA feature, 3'UTR of SAOUHSC_01769
+SAOUHSC_01769	-	hypothetical protein
+SAOUHSC_01770	-	hypothetical protein
+SAOUHSC_01771	hemL	glutamate-1-semialdehyde aminotransferase
+SAOUHSC_01772	hemB	delta-aminolevulinic acid dehydratase
+SAOUHSC_01773	hemD	uroporphyrinogen III synthase
+SAOUHSC_01774	hemC	porphobilinogen deaminase
+SAOUHSC_01775	hemX	hypothetical protein
+SAOUHSC_01776	hemA	glutamyl-tRNA reductase
+S701	-	RNA feature, intergenic transcript
+SAOUHSC_01777	engB	ribosome biogenesis GTP-binding protein YsxC
+S702	-	RNA feature, 5'UTR of SAOUHSC_01777
+SAOUHSC_01778	clpX	ATP-dependent protease ATP-binding subunit ClpX
+S703	-	RNA feature, intergenic transcript
+SAOUHSC_01779	tig	trigger factor
+SAOUHSC_01780	-	hypothetical protein
+SAOUHSC_01781	-	hypothetical protein
+SAOUHSC_01782	-	hypothetical protein
+SAOUHSC_01783	-	hypothetical protein
+SAOUHSC_01784	rplT	50S ribosomal protein L20
+SAOUHSC_01785	rpmI	50S ribosomal protein L35
+SAOUHSC_01786	infC	translation initiation factor IF-3
+S704	-	RNA feature, 5'UTR of SAOUHSC_01786, L20 leader
+S705	-	RNA feature, 5'UTR of SAOUHSC_01786, L20 leader
+SAOUHSC_01787	lysP	hypothetical protein
+S706	-	RNA feature, 5'UTR of SAOUHSC_01787, L-box
+S707	-	RNA feature, intergenic transcript
+SAOUHSC_01788	thrS	threonyl-tRNA synthetase
+S708	-	RNA feature, intergenic transcript
+SAOUHSC_01789	-	hypothetical protein
+S709	-	RNA feature, 5'UTR of SAOUHSC_01788, T-box(Thr)
+SAOUHSC_01791	dnaI	primosomal protein DnaI
+SAOUHSC_01792	dnaB	hypothetical protein
+SAOUHSC_01793	nrdR	transcriptional regulator NrdR
+SAOUHSC_01794	gapB	glyceraldehyde 3-phosphate dehydrogenase 2
+SAOUHSC_01795	coaE	dephospho-CoA kinase
+SAOUHSC_01796	mutM	formamidopyrimidine-DNA glycosylase
+SAOUHSC_01797	polA	DNA polymerase I
+SAOUHSC_01798	-	hypothetical protein
+S710	-	RNA feature, 5'UTR of SAOUHSC_01798
+SAOUHSC_01799	phoR	histidine kinase
+SAOUHSC_01800	phoP	alkaline phosphatase synthesis transcriptional regulatory protein
+SAOUHSC_A01723	-	hypothetical protein
+S711	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01801	citC	isocitrate dehydrogenase
+SAOUHSC_01802	citZ	hypothetical protein
+S712	-	RNA feature, 5'UTR of SAOUHSC_01802
+SAOUHSC_01803	aapA	hypothetical protein
+SAOUHSC_01805	-	
+S713	-	RNA feature, 3'UTR of SAOUHSC_01806
+SAOUHSC_01806	pykA	pyruvate kinase
+SAOUHSC_01807	pfkA	6-phosphofructokinase
+S714	-	RNA feature, 5'UTR of SAOUHSC_01807
+S715	-	RNA feature, intergenic transcript
+S716	-	RNA feature, 3'UTR of SAOUHSC_01808
+SAOUHSC_01808	accA	acetyl-CoA carboxylase carboxyltransferase subunit alpha
+SAOUHSC_01809	accD	acetyl-CoA carboxylase carboxyltransferase subunit beta
+S717	-	RNA feature, intergenic transcript
+SAOUHSC_01810	-	NADP-dependent malic enzyme
+S718	-	RNA feature, 5'UTR of SAOUHSC_01810
+SAOUHSC_01811	dnaE	DNA polymerase III subunit alpha superfamily protein
+SAOUHSC_01812	pde2	hypothetical protein
+S719	-	RNA feature, intergenic transcript
+SAOUHSC_01813	-	hypothetical protein
+SAOUHSC_01814	uspA2	hypothetical protein
+SAOUHSC_01815	-	metal-dependent hydrolase
+SAOUHSC_01816	pepQ	hypothetical protein
+S720	-	RNA feature, 3'UTR of SAOUHSC_01816, antisense RNA
+SAOUHSC_01817	-	hypothetical protein
+S721	-	RNA feature, 3'UTR of SAOUHSC_01818
+SAOUHSC_01818	ald2	alanine dehydrogenase
+SAOUHSC_01819	uspA1	hypothetical protein
+SAOUHSC_01820	ackA	acetate kinase
+SAOUHSC_01821	-	hypothetical protein
+S722	-	RNA feature, intergenic transcript
+SAOUHSC_01822	tpx	2-Cys peroxiredoxin
+SAOUHSC_01823	-	hypothetical protein
+SAOUHSC_01824	thiI	thiamine biosynthesis protein ThiI
+SAOUHSC_01825	nifZ	hypothetical protein
+SAOUHSC_01826	-	hypothetical protein
+S723	-	RNA feature, 3'UTR of SAOUHSC_01827
+SAOUHSC_01827	ezrA	septation ring formation regulator EzrA
+SAOUHSC_01828	-	GAF domain-containing protein
+S724	-	RNA feature, 5'UTR of SAOUHSC_01829
+SAOUHSC_01829	rpsD	30S ribosomal protein S4
+SAOUHSC_A01754	-	hypothetical protein
+SAOUHSC_01830	-	hypothetical protein
+SAOUHSC_01831	-	hypothetical protein
+SAOUHSC_01832	-	hypothetical protein
+SAOUHSC_01833	serA	D-3-phosphoglycerate dehydrogenase
+S725	-	RNA feature, 3'UTR of SAOUHSC_01835, antisense RNA
+SAOUHSC_01834	-	hypothetical protein
+SAOUHSC_01835	-	hypothetical protein
+SAOUHSC_01836	ptaA	hypothetical protein
+S726	-	RNA feature, intergenic transcript
+SAOUHSC_01837	plsC	1-acyl-sn-glycerol-3-phosphate acyltransferase domain-containing protein
+SAOUHSC_01838	htrA1	hypothetical protein
+SAOUHSC_01839	tyrS	tyrosyl-tRNA synthetase
+S727	-	RNA feature, intergenic transcript
+S728	-	RNA feature, 5'UTR of SAOUHSC_01839, T-box(Tyr)
+SAOUHSC_01840	sgtA	transglycosylase domain-containing protein
+SAOUHSC_01841	-	hypothetical protein
+SAOUHSC_01843	isdH	hypothetical protein
+SAOUHSC_01844	-	hypothetical protein
+SAOUHSC_01845	fhs	formate--tetrahydrofolate ligase
+S729	-	RNA feature, 5'UTR of SAOUHSC_01845
+S730	-	RNA feature, intergenic transcript
+SAOUHSC_01846	acsA	acetate--CoA ligase
+SAOUHSC_01847	acuA	hypothetical protein
+SAOUHSC_01849	acuC	acetoin utilization protein AcuC
+SAOUHSC_01850	ccpA	catabolite control protein A
+SAOUHSC_01851	-	hypothetical protein
+S731	-	RNA feature, 3'UTR of SAOUHSC_01852
+SAOUHSC_01852	aroA2	bifunctional 3-deoxy-7-phosphoheptulonate synthase/chorismate mutase
+S732	-	RNA feature, 5'UTR of SAOUHSC_01852
+SAOUHSC_01853	-	hypothetical protein
+S733	-	RNA feature, 3'UTR of SAOUHSC_01854
+SAOUHSC_01854	-	hypothetical protein
+SAOUHSC_01855	facZ	hypothetical protein
+SAOUHSC_01856	murC	UDP-N-acetylmuramate--L-alanine ligase
+SAOUHSC_01857	ftsK	hypothetical protein
+SAOUHSC_01858	-	hypothetical protein
+SAOUHSC_01859	-	hypothetical protein
+SAOUHSC_01860	-	hypothetical protein
+SAOUHSC_01861	-	hypothetical protein
+SAOUHSC_01863	-	hypothetical protein
+S734	-	RNA feature, 3'UTR of SAOUHSC_01863
+SAOUHSC_01864	-	hypothetical protein
+SAOUHSC_01865	trmB	tRNA (guanine-N(7)-)-methyltransferase
+SAOUHSC_01866	ccrZ	hypothetical protein
+S735	-	RNA feature, intergenic transcript
+S736	-	RNA feature, independent transcript
+SAOUHSC_01867	dat	D-alanine aminotransferase
+SAOUHSC_01868	-	dipeptidase PepV
+S737	-	RNA feature, 3'UTR of SAOUHSC_01869
+SAOUHSC_01869	-	hypothetical protein
+SAOUHSC_01870	-	16S rRNA pseudouridine(516) synthase
+SAOUHSC_01871	-	polysaccharide biosynthesis protein
+S738	-	RNA feature, 5'UTR of SAOUHSC_01871
+S739	-	RNA feature, 5'UTR of SAOUHSC_01871
+SAOUHSC_01872	-	hypothetical protein
+SAOUHSC_01873	sasC	hypothetical protein
+SAOUHSC_01874	-	hypothetical protein
+SAOUHSC_01875	leuS	leucyl-tRNA synthetase
+S740	-	RNA feature, 5'UTR of SAOUHSC_01875, T-box(Leu)
+SAOUHSC_01876	-	hypothetical protein
+SAOUHSC_01877	-	hypothetical protein
+SAOUHSC_01878	-	hypothetical protein
+S741	-	RNA feature, 3'UTR of SAOUHSC_01878
+SAOUHSC_01879	rot	virulence factor regulator protein
+S742	-	RNA feature, 5'UTR of SAOUHSC_01879
+SAOUHSC_01880	-	
+SAOUHSC_01882	-	hypothetical protein
+SAOUHSC_01883	-	hypothetical protein
+SAOUHSC_01884	putA	hypothetical protein
+SAOUHSC_01886	ribH	6,7-dimethyl-8-ribityllumazine synthase
+SAOUHSC_01887	ribA	riboflavin biosynthesis protein
+SAOUHSC_01888	ribB	riboflavin synthase subunit alpha
+SAOUHSC_01889	ribD	riboflavin biosynthesis protein RibD
+S743	-	RNA feature, 5'UTR of SAOUHSC_01889, FMN-box
+SAOUHSC_01890	-	hypothetical protein
+S744	-	RNA feature, independent transcript, antisense RNA
+SAOUHSC_01891	arsR	arsenate operon regulator
+SAOUHSC_01893	arsB	Ars family arsenical pump
+SAOUHSC_01894	arsC	arsenate reductase
+S745	-	RNA feature, 3'UTR of SAOUHSC_01894
+S746	-	RNA feature, 3'UTR of SAOUHSC_01895
+SAOUHSC_01895	sagB	hypothetical protein
+S747	-	RNA feature, 5'UTR of SAOUHSC_01895
+S748	-	RNA feature, intergenic transcript
+SAOUHSC_01896	-	hypothetical protein
+S749	-	RNA feature, 5'UTR of SAOUHSC_01896
+S750	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01897	sigS	hypothetical protein
+S751	-	RNA feature, intergenic transcript
+SAOUHSC_01898	comK2	hypothetical protein
+S752	-	RNA feature, 3'UTR of SAOUHSC_01899, antisense RNA
+SAOUHSC_01899	-	hypothetical protein
+S753	-	RNA feature, intergenic transcript, antisense RNA
+S754	-	RNA feature, 5'UTR of SAOUHSC_01899
+SAOUHSC_01900	spdA	hypothetical protein
+SAOUHSC_01901	tal	putative translaldolase
+S755	-	RNA feature, 5'UTR of SAOUHSC_01901
+SAOUHSC_01902	-	hypothetical protein
+S756	-	RNA feature, 3'UTR of SAOUHSC_01902
+S757	-	RNA feature, intergenic transcript
+SAOUHSC_01903	crcB1	camphor resistance protein CrcB
+SAOUHSC_01904	crcB2	hypothetical protein
+SAOUHSC_01905	-	
+SAOUHSC_01907	-	hypothetical protein
+SAOUHSC_01908	smdA	hypothetical protein
+SAOUHSC_01909	metK	S-adenosylmethionine synthetase
+S758	-	RNA feature, 5'UTR of SAOUHSC_01909, S-box
+SAOUHSC_01910	pckA	phosphoenolpyruvate carboxykinase
+SAOUHSC_01911	tnp2	IS200 family transposase
+SAOUHSC_01912	-	hypothetical protein
+SAOUHSC_01913	rppH	hypothetical protein
+S759	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01914	-	hypothetical protein
+SAOUHSC_01915	menC	hypothetical protein
+SAOUHSC_01916	menE	2-succinylbenzoate-CoA ligase
+SAOUHSC_01917	-	hypothetical protein
+S760	-	RNA feature, 5'UTR of SAOUHSC_01918
+SAOUHSC_01918	-	hypothetical protein
+S761	-	RNA feature, intergenic transcript
+SAOUHSC_01919	-	hypothetical protein
+SAOUHSC_01920	-	hypothetical protein
+SAOUHSC_01921	-	hypothetical protein
+SAOUHSC_01922	-	hypothetical protein
+SAOUHSC_01923	-	hypothetical protein
+SAOUHSC_01924	-	hypothetical protein
+SAOUHSC_01925	-	hypothetical protein
+SAOUHSC_01926	-	hypothetical protein
+S762	-	RNA feature, intergenic transcript
+SAOUHSC_01927	-	IS3 family transposase
+S763	-	RNA feature, intergenic transcript
+SAOUHSC_01928	-	transposase family protein
+S764	-	RNA feature, independent transcript
+S765	-	RNA feature, 3'UTR of SAOUHSC_01930, antisense RNA
+SAOUHSC_01929	-	hypothetical protein
+SAOUHSC_01930	-	hypothetical protein
+S766	-	RNA feature, intergenic transcript
+SAOUHSC_01931	-	hypothetical protein
+SAOUHSC_01932	hsdS2	type I restriction-modification system subunit S
+SAOUHSC_01933	hsdM2	type I restriction-modification system subunit M
+SAOUHSC_01934	-	hypothetical protein
+SAOUHSC_01935	splF	serine protease SplF
+SAOUHSC_01936	splE	serine protease SplE
+SAOUHSC_01937	-	hypothetical protein
+SAOUHSC_01938	splD	serine protease SplD
+S767	-	RNA feature, intergenic transcript
+SAOUHSC_01939	splC	serine protease SplC
+SAOUHSC_01941	splB	serine protease SplB
+S768	-	RNA feature, intergenic transcript
+SAOUHSC_01942	splA	serine protease SplA
+SAOUHSC_01943	-	hypothetical protein
+SAOUHSC_01944	-	hypothetical protein
+S769	-	RNA feature, 3'UTR of SAOUHSC_01945
+S770	-	RNA feature, 3'UTR of SAOUHSC_01945
+SAOUHSC_01945	epiG	hypothetical protein
+SAOUHSC_01947	epiE	hypothetical protein
+SAOUHSC_01948	epiF	ABC transporter
+SAOUHSC_01949	epiP	intracellular serine protease
+SAOUHSC_01950	epiD	flavoprotein EpiD
+SAOUHSC_01951	epiC	epidermin biosynthesis protein EpiC
+SAOUHSC_01952	epiB	lantibiotic epidermin biosynthesis protein EpiB
+SAOUHSC_01953	epiA	gallidermin superfamily epiA protein
+SAOUHSC_01954	lukD	leukotoxin LukD
+SAOUHSC_01955	lukE	leukotoxin LukE
+S771	-	sRNA
+SAOUHSC_01956	-	hypothetical protein
+SAOUHSC_01957	-	hypothetical protein
+S772	-	RNA feature, 3'UTR of S774, antisense RNA
+S773	-	RNA feature, 3'UTR of SAOUHSC_01957
+S774	-	RNA feature, independent transcript
+S775	-	RNA feature, intergenic transcript
+SAOUHSC_T00050	trnaS	tRNA-Ser
+SAOUHSC_T00019	trnaE	tRNA-Glu
+SAOUHSC_T0009	trnaN	tRNA-Asn
+SAOUHSC_T00022	trnaG	tRNA-Gly
+SAOUHSC_T00026	trnaH	tRNA-His
+SAOUHSC_T00042	trnaF	tRNA-Phe
+SAOUHSC_T00012	trnaD	tRNA-Asp
+SAOUHSC_T00038	trnaM	tRNA-Met
+S776	-	RNA feature, 5'UTR of SAOUHSC_T00050
+S777	-	RNA feature, 3'UTR of SAOUHSC_01958
+SAOUHSC_01958	-	hypothetical protein
+S778	-	RNA feature, 5'UTR of SAOUHSC_01958
+SAOUHSC_01959	-	hypothetical protein
+S779	-	RNA feature, 3'UTR of SAOUHSC_01960, antisense RNA
+SAOUHSC_01960	hemY	protoporphyrinogen oxidase
+SAOUHSC_01961	hemH	ferrochelatase
+SAOUHSC_01962	hemE	uroporphyrinogen decarboxylase
+SAOUHSC_01963	-	hypothetical protein
+S780	-	RNA feature, 5'UTR of SAOUHSC_01964
+SAOUHSC_01964	traP	hypothetical protein
+SAOUHSC_01966	-	hypothetical protein
+SAOUHSC_01967	ecsA	ABC transporter ATP-binding protein
+SAOUHSC_01968	hit	hypothetical protein
+S781	-	RNA feature, 5'UTR of SAOUHSC_01969
+SAOUHSC_01969	-	hypothetical protein
+S782	-	RNA feature, 3'UTR of SAOUHSC_01969
+S783	-	RNA feature, intergenic transcript
+SAOUHSC_01971	-	hypothetical protein
+S784	-	RNA feature, 5'UTR of SAOUHSC_01972
+SAOUHSC_01972	prsA	protein export protein PrsA
+SAOUHSC_01973	yhaM	3'-5' exoribonuclease YhaM
+SAOUHSC_01974	-	hypothetical protein
+SAOUHSC_01975	-	hypothetical protein
+S785	-	RNA feature, 5'UTR of SAOUHSC_01975
+SAOUHSC_01976	-	hypothetical protein
+SAOUHSC_01977	-	hypothetical protein
+SAOUHSC_01978	-	hypothetical protein
+SAOUHSC_01979	-	hypothetical protein
+S786	-	RNA feature, intergenic transcript
+S787	-	RNA feature, independent transcript, antisense RNA
+SAOUHSC_01980	airR	DNA-binding response regulator
+SAOUHSC_01981	airS	sensor histidine kinase
+SAOUHSC_01982	-	ribosomal large subunit pseudouridine synthase D
+S788	-	RNA feature, 3'UTR of SAOUHSC_01982
+SAOUHSC_01983	fumC	fumarate hydratase
+SAOUHSC_01984	-	hypothetical protein
+S789	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_01985	-	hypothetical protein
+S790	-	RNA feature, 3'UTR of SAOUHSC_01986
+SAOUHSC_01986	-	hypothetical protein
+SAOUHSC_01987	-	hypothetical protein
+S791	-	RNA feature, intergenic transcript
+SAOUHSC_01988	cspR	hypothetical protein
+SAOUHSC_01989	queG	hypothetical protein
+SAOUHSC_01990	glnQ	amino acid ABC transporter ATP-binding protein
+SAOUHSC_01991	glnP	ABC transporter permease
+SAOUHSC_01992	-	PTS system transporter subunit IIC domain-containing protein
+SAOUHSC_01993	tnp3	
+S792	-	RNA feature, 3'UTR of SAOUHSC_T00031
+SAOUHSC_T00031	trnaL	tRNA-Leu
+SAOUHSC_T00046	-	tRNA-OTHER
+SAOUHSC_T00047	-	tRNA-OTHER
+SAOUHSC_T00023	trnaG	tRNA-Gly
+SAOUHSC_T00015	trnaC	tRNA-Cys
+SAOUHSC_T00016	trnaQ	tRNA-Gln
+SAOUHSC_T00027	trnaH	tRNA-His
+SAOUHSC_T00056	trnaW	tRNA-Trp
+SAOUHSC_T00057	trnaY	tRNA-Tyr
+SAOUHSC_T00054	trnaT	tRNA-Thr
+SAOUHSC_T00043	trnaL	tRNA-Phe
+SAOUHSC_A01909	-	hypothetical protein
+SAOUHSC_T00013	trnaD	tRNA-Asp
+SAOUHSC_T00039	trnaM	tRNA-Met
+SAOUHSC_T00051	trnaS	tRNA-Ser
+SAOUHSC_T00014	trnaD	tRNA-Asp
+SAOUHSC_T00052	trnaS	tRNA-Ser
+SAOUHSC_T00040	trnaM	tRNA-Met
+SAOUHSC_T00041	trnaM	tRNA-Met
+SAOUHSC_T0002	trnaA	tRNA-Ala
+SAOUHSC_T00045	trnaP	tRNA-Pro
+SAOUHSC_T0007	trnaR	tRNA-Arg
+SAOUHSC_T00032	trnaL	tRNA-Leu
+SAOUHSC_T00024	trnaG	tRNA-Gly
+SAOUHSC_T00033	trnaL	tRNA-Leu
+SAOUHSC_T00036	trnaK	tRNA-Lys
+SAOUHSC_T00055	trnaT	tRNA-Thr
+SAOUHSC_T00060	trnaV	tRNA-Val
+SAOUHSC_R00013	rrf	5S Ribosomal RNA
+SAOUHSC_R0008	rrlD	23S Ribosomal RNA
+SAOUHSC_T0003	-	tRNA-Ala
+SAOUHSC_A01912	-	hypothetical protein
+SAOUHSC_T00028	-	tRNA-Ile
+SAOUHSC_R0003	rrsD	16S Ribosomal RNA
+S793	-	RNA feature, 5'UTR of SAOUHSC_T00033
+S794	-	RNA feature, 5'UTR of SAOUHSC_T00033
+S795	-	RNA feature, 3'UTR of SAOUHSC_01997
+SAOUHSC_01997	perR	ferric uptake regulator-like protein
+S796	-	RNA feature, intergenic transcript
+SAOUHSC_01998	-	hypothetical protein
+SAOUHSC_01999	bcp	hypothetical protein
+SAOUHSC_02000	gsaB	glutamate-1-semialdehyde aminotransferase
+S798	-	RNA feature, 5'UTR of SAOUHSC_02001
+SAOUHSC_02001	-	hypothetical protein
+SAOUHSC_02002	-	hypothetical protein
+SAOUHSC_02003	-	ABC transporter ATP-binding/permease
+S799	-	RNA feature, intergenic transcript
+S800	-	RNA feature, 3'UTR of SAOUHSC_02004
+SAOUHSC_02004	-	hypothetical protein
+S801	-	RNA feature, intergenic transcript
+SAOUHSC_02005	mutY	A/G-specific adenine glycosylase
+SAOUHSC_02006	-	hypothetical protein
+S802	-	RNA feature, 3'UTR of SAOUHSC_02006
+SAOUHSC_02007	-	hypothetical protein
+S803	-	RNA feature, 3'UTR of SAOUHSC_02008, antisense RNA
+SAOUHSC_02008	-	hypothetical protein
+SAOUHSC_02009	-	hypothetical protein
+SAOUHSC_02010	-	hypothetical protein
+SAOUHSC_02011	recX	recombination regulator RecX
+SAOUHSC_02012	sgtB	glycosyltransferase
+S804	-	RNA feature, intergenic transcript
+S805	-	RNA feature, 3'UTR of SAOUHSC_02013
+SAOUHSC_02013	-	hypothetical protein
+S806	-	RNA feature, intergenic transcript
+SAOUHSC_02014	-	hypothetical protein
+S807	-	RNA feature, 5'UTR of SAOUHSC_02015
+SAOUHSC_02015	-	hypothetical protein
+S808	-	RNA feature, independent transcript
+SAOUHSC_02016	-	hypothetical protein
+SAOUHSC_02017	-	hypothetical protein
+S809	-	RNA feature, independent transcript, antisense RNA
+SAOUHSC_02018	-	hypothetical protein
+S810	-	RNA feature, 3'UTR of SAOUHSC_02019
+SAOUHSC_02019	-	autolysin
+SAOUHSC_02020	-	holin
+SAOUHSC_02021	-	phi ETA orf 63-like protein
+SAOUHSC_02022	-	phage tail fiber protein
+SAOUHSC_02023	-	bifunctional autolysin
+SAOUHSC_02025	-	phi SLT orf 99-like protein
+SAOUHSC_02026	-	phi ETA orf 58-like protein
+SAOUHSC_02027	-	SLT orf 129-like protein
+SAOUHSC_02028	-	phiETA ORF57-like protein
+SAOUHSC_02029	-	phi ETA orf 56-like protein
+SAOUHSC_02030	-	phi ETA orf 55-like protein
+SAOUHSC_02031	-	hypothetical protein
+SAOUHSC_02033	-	phage tape measure protein
+SAOUHSC_02034	-	hypothetical protein
+SAOUHSC_02035	-	hypothetical protein
+SAOUHSC_02036	-	phage structural protein
+SAOUHSC_02037	-	hypothetical protein
+SAOUHSC_02038	-	HK97 family phage protein
+SAOUHSC_02040	-	hypothetical protein
+SAOUHSC_02041	-	phi Mu50B-like protein
+SAOUHSC_02042	-	phi Mu50B-like protein
+SAOUHSC_02043	-	phage head protein
+SAOUHSC_02044	-	hypothetical protein
+S811	-	RNA feature, intergenic transcript
+SAOUHSC_02046	-	hypothetical protein
+SAOUHSC_02047	-	phage head morphogenesis protein
+SAOUHSC_02048	-	SPP1 family phage portal protein
+SAOUHSC_02049	-	PBSX family phage terminase large subunit
+SAOUHSC_02050	-	terminase small subunit
+S812	-	RNA feature, 3'UTR of SAOUHSC_02051
+SAOUHSC_02051	rinA	int gene activator RinA
+SAOUHSC_02052	-	hypothetical protein
+SAOUHSC_02053	-	transcriptional activator rinb-like protein
+SAOUHSC_02054	-	hypothetical protein
+SAOUHSC_02055	-	hypothetical protein
+SAOUHSC_02056	-	hypothetical protein
+SAOUHSC_02057	-	dUTP pyrophosphatase
+SAOUHSC_02058	-	hypothetical protein
+SAOUHSC_02059	-	phi PVL orf 52-like protein
+SAOUHSC_02060	-	phi PVL orf 51-like protein
+SAOUHSC_02061	-	phi PVL orf 50-like protein
+SAOUHSC_02062	-	helix-turn-helix DNA binding protein
+SAOUHSC_02063	-	PV83 orf 23-like protein
+SAOUHSC_02064	-	phi ETA orf 25-like protein
+SAOUHSC_02065	-	hypothetical protein
+SAOUHSC_02066	-	hypothetical protein
+SAOUHSC_02067	-	bacteriophage L54a DnaB-like helicase family protein
+SAOUHSC_02068	-	hypothetical protein
+SAOUHSC_02069	-	phi PV83 orf 20-like protein
+SAOUHSC_02070	-	phi PV83 orf 19-like protein
+SAOUHSC_02071	-	single-strand DNA-binding protein
+S813	-	RNA feature, intergenic transcript
+SAOUHSC_02072	-	hypothetical protein
+SAOUHSC_02073	-	hypothetical protein
+SAOUHSC_02074	-	phi PVL orf 39-like protein
+SAOUHSC_02075	-	
+S814	-	RNA feature, independent transcript, antisense RNA
+SAOUHSC_02076	-	phi PVL orf 38-like protein
+SAOUHSC_02077	-	hypothetical protein
+S815	-	RNA feature, 3'UTR of S814, antisense RNA
+SAOUHSC_02078	-	phi PV83 orf 10-like protein
+SAOUHSC_02079	-	hypothetical protein
+SAOUHSC_02080	-	bacteriophage L54a antirepressor
+S816	-	RNA feature, intergenic transcript
+SAOUHSC_02081	-	hypothetical protein
+SAOUHSC_02083	-	bacteriophage L54a Cro-like protein
+SAOUHSC_02084	-	phage repressor protein
+S817	-	RNA feature, intergenic transcript
+SAOUHSC_02085	-	hypothetical protein
+S818	-	RNA feature, 3'UTR of SAOUHSC_02088, antisense RNA
+S819	-	RNA feature, intergenic transcript
+SAOUHSC_02086	-	PV83 orf 4-like protein
+SAOUHSC_02087	-	hypothetical protein
+SAOUHSC_02088	-	excisionase-like protein
+S820	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02089	int2	phage family integrase
+SAOUHSC_02090	-	hypothetical protein
+SAOUHSC_02091	-	acyl-CoA thioesterase
+S821	-	RNA feature, intergenic transcript
+SAOUHSC_02092	ampS	aminopeptidase PepS
+SAOUHSC_02093	-	hypothetical protein
+SAOUHSC_02095	ptpA	hypothetical protein
+SAOUHSC_02096	-	hypothetical protein
+S822	-	RNA feature, intergenic transcript
+SAOUHSC_02097	-	hypothetical protein
+S823	-	RNA feature, 3'UTR of SAOUHSC_02098
+SAOUHSC_02098	vraR	DNA-binding response regulator VraR
+SAOUHSC_02099	vraS	histidine kinase
+SAOUHSC_02100	vraT	hypothetical protein
+SAOUHSC_02101	vraU	hypothetical protein
+S824	-	RNA feature, intergenic transcript
+SAOUHSC_02102	map	methionine aminopeptidase
+S825	-	RNA feature, 5'UTR of SAOUHSC_02103, antisense RNA
+SAOUHSC_A02013	-	hypothetical protein
+S826	-	RNA feature, 5'UTR of SAOUHSC_A02013
+SAOUHSC_02103	-	hypothetical protein
+S827	-	RNA feature, 3'UTR of SAOUHSC_02103
+SAOUHSC_02104	-	hypothetical protein
+SAOUHSC_02105	-	hypothetical protein
+SAOUHSC_02106	gatD	hypothetical protein
+SAOUHSC_02107	murT	UDP-N-acetylmuramyl tripeptide synthetase
+SAOUHSC_02108	ftnA	ferritin
+S828	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02109	-	hypothetical protein
+S829	-	RNA feature, 5'UTR of SAOUHSC_02110
+SAOUHSC_02110	-	hypothetical protein
+SAOUHSC_02111	dinB	DNA polymerase IV
+S830	-	RNA feature, 5'UTR of SAOUHSC_02111
+S831	-	RNA feature, 3'UTR of SAOUHSC_02112
+SAOUHSC_02112	-	hypothetical protein
+S832	-	RNA feature, intergenic transcript
+SAOUHSC_02113	rumA	RNA methyltransferase
+SAOUHSC_02114	dgkB	lipid kinase
+S833	-	RNA feature, 5'UTR of SAOUHSC_02114
+SAOUHSC_02115	-	hypothetical protein
+SAOUHSC_02116	gatB	aspartyl/glutamyl-tRNA amidotransferase subunit B
+SAOUHSC_02117	gatA	aspartyl/glutamyl-tRNA amidotransferase subunit A
+SAOUHSC_02118	gatC	aspartyl/glutamyl-tRNA amidotransferase subunit C
+SAOUHSC_02119	putP	high affinity proline permease
+SAOUHSC_02121	camS	hypothetical protein
+SAOUHSC_02122	ligA	NAD-dependent DNA ligase
+SAOUHSC_02123	pcrA	ATP-dependent DNA helicase PcrA
+SAOUHSC_02124	pcrB	geranylgeranylglyceryl phosphate synthase-like protein
+SAOUHSC_02125	hisR	hypothetical protein
+S834	-	RNA feature, intergenic transcript
+SAOUHSC_02126	purB	adenylosuccinate lyase
+S835	-	RNA feature, 5'UTR of SAOUHSC_02126
+SAOUHSC_02127	scpA	staphopain thiol proteinase
+SAOUHSC_02129	scpB	hypothetical protein
+S836	-	RNA feature, 3'UTR of SAOUHSC_02129
+SAOUHSC_02130	-	hypothetical protein
+SAOUHSC_02131	-	hypothetical protein
+S837	-	RNA feature, intergenic transcript
+SAOUHSC_02132	nadE	NAD synthetase
+SAOUHSC_02133	pncB	nicotinate phosphoribosyltransferase
+SAOUHSC_02134	nos	nitric oxide synthase oxygenase subunit
+SAOUHSC_02135	pheA	hypothetical protein
+SAOUHSC_02136	-	hypothetical protein
+S839	-	RNA feature, 3'UTR of SAOUHSC_02137, antisense RNA
+SAOUHSC_02137	sdcS	sodium-dependent transporter
+S840	-	RNA feature, intergenic transcript
+SAOUHSC_02138	-	hypothetical protein
+S841	-	RNA feature, 5'UTR of SAOUHSC_02139
+SAOUHSC_02139	pncA	pyrazinamidase/nicotinamidase
+SAOUHSC_02140	ppaC	manganese-dependent inorganic pyrophosphatase
+SAOUHSC_02141	-	hypothetical protein
+S842	-	RNA feature, 5'UTR of SAOUHSC_02142, antisense RNA
+SAOUHSC_02142	aldH	aldehyde dehydrogenase
+SAOUHSC_02143	-	hypothetical protein
+S843	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02144	-	hypothetical protein
+SAOUHSC_02145	-	hypothetical protein
+S844	-	RNA feature, 5'UTR of SAOUHSC_02145
+S845	-	RNA feature, 5'UTR of SAOUHSC_02145
+SAOUHSC_02146	-	hypothetical protein
+SAOUHSC_02147	-	hypothetical protein
+SAOUHSC_02148	-	hypothetical protein
+S846	-	RNA feature, intergenic transcript
+SAOUHSC_02149	-	hypothetical protein
+SAOUHSC_02150	-	hypothetical protein
+SAOUHSC_02151	pmtD	hypothetical protein
+SAOUHSC_02152	pmtC	ABC transporter ATP-binding protein
+SAOUHSC_02153	pmtB	hypothetical protein
+SAOUHSC_02154	pmtA	ABC transporter ATP-binding protein
+SAOUHSC_02155	pmtR	hypothetical protein
+SAOUHSC_02156	-	hypothetical protein
+SAOUHSC_02157	-	hypothetical protein
+S847	-	RNA feature, 5'UTR of SAOUHSC_02157
+SAOUHSC_02158	aspB	hypothetical protein
+SAOUHSC_02160	map_2	hypothetical protein
+SAOUHSC_02161	eap/map	MHC class II analog protein
+SAOUHSC_02163	hlb-1	hypothetical protein
+S848	-	RNA feature, 3'UTR of SAOUHSC_02163
+S849	-	RNA feature, intergenic transcript
+S850	-	RNA feature, 5'UTR of SAOUHSC_02164
+SAOUHSC_02164	-	hypothetical protein
+S851	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02165	-	hypothetical protein
+SAOUHSC_02166	-	hypothetical protein
+SAOUHSC_02167	scn	hypothetical protein
+S852	-	RNA feature, 5'UTR of SAOUHSC_02167
+S853	-	sRNA
+SAOUHSC_02169	chp	chemotaxis-inhibiting protein CHIPS
+SAOUHSC_02170	-	peptidoglycan hydrolase
+S854	-	sRNA
+SAOUHSC_02171	sak	staphylokinase
+S855	-	RNA feature, 5'UTR of SAOUHSC_02171
+SAOUHSC_02173	ami	amidase
+SAOUHSC_02174	-	phage phi LC3 family holin
+SAOUHSC_02175	-	hypothetical protein
+S856	-	RNA feature, 3'UTR of SAOUHSC_02176, antisense RNA
+S857	-	RNA feature, 3'UTR of SAOUHSC_02175, antisense RNA
+SAOUHSC_02176	-	hypothetical protein
+SAOUHSC_02177	-	hypothetical protein
+SAOUHSC_02178	-	phi PVL orf 22-like protein
+SAOUHSC_02179	-	hypothetical protein
+SAOUHSC_02180	-	phage minor structural protein
+SAOUHSC_02181	-	phi PVL orfs 18-19-like protein
+SAOUHSC_02182	-	tail length tape measure protein
+SAOUHSC_02183	-	hypothetical protein
+SAOUHSC_02184	-	phi PVL orf 14-like protein
+SAOUHSC_02185	-	phi PVL orf 13-like protein
+SAOUHSC_02186	-	phi PVL orf 12-like protein
+SAOUHSC_02187	-	HK97 family phage protein
+SAOUHSC_02188	-	phage head-tail adaptor
+SAOUHSC_02189	-	hypothetical protein
+SAOUHSC_02190	-	hypothetical protein
+SAOUHSC_02191	-	HK97 family phage major capsid protein
+SAOUHSC_02193	-	prohead protease
+SAOUHSC_02194	-	HK97 family phage portal protein
+SAOUHSC_02195	-	phi PVL orf 3-like protein
+SAOUHSC_02196	-	phage terminase large subunit
+SAOUHSC_02197	-	phage terminase small subunit
+SAOUHSC_02198	-	hypothetical protein
+SAOUHSC_02199	-	phi PVL orf 62-like protein
+SAOUHSC_02200	-	hypothetical protein
+SAOUHSC_A02094	-	hypothetical protein
+SAOUHSC_02202	-	hypothetical protein
+SAOUHSC_02203	-	hypothetical protein
+SAOUHSC_02204	-	hypothetical protein
+SAOUHSC_02205	-	hypothetical protein
+SAOUHSC_02206	-	hypothetical protein
+SAOUHSC_02207	-	phi PVL/orf 52-like protein
+SAOUHSC_02208	-	PV83 orf 27-like protein
+SAOUHSC_02209	-	hypothetical protein
+SAOUHSC_02210	-	phi PVL orf 51-like protein
+SAOUHSC_02211	-	phi PVL orf 50-like protein
+SAOUHSC_02212	-	hypothetical protein
+SAOUHSC_02213	-	phi ETA orf 25-like protein
+SAOUHSC_02214	-	hypothetical protein
+SAOUHSC_02215	-	hypothetical protein
+SAOUHSC_02216	-	phage DnaC-like protein
+SAOUHSC_02217	-	phi ETA orf 22-like protein
+SAOUHSC_02218	-	hypothetical protein
+S858	-	RNA feature, 3'UTR of SAOUHSC_02218
+SAOUHSC_02219	-	phi ETA orf 20-like protein
+SAOUHSC_02220	-	phi ETA orf 18-like protein
+SAOUHSC_02221	-	hypothetical protein
+SAOUHSC_02222	-	hypothetical protein
+SAOUHSC_02223	-	phi PVL orf 39-like protein
+SAOUHSC_02224	-	phi PVL orf 38-like protein
+SAOUHSC_02225	-	hypothetical protein
+S859	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02226	-	hypothetical protein
+SAOUHSC_02227	-	hypothetical protein
+SAOUHSC_02228	-	hypothetical protein
+SAOUHSC_02229	-	
+S861	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02232	-	phi PVL orf 33-like protein
+SAOUHSC_02233	-	phi PVL orf 32-like protein
+SAOUHSC_02234	-	repressor-like protein
+SAOUHSC_02235	-	repressor
+S862	-	RNA feature, intergenic transcript
+SAOUHSC_02236	-	hypothetical protein
+SAOUHSC_02237	-	hypothetical protein
+SAOUHSC_02238	-	phi PVL ORF 30-like protein
+SAOUHSC_02239	int3	integrase
+S863	-	RNA feature, intergenic transcript
+SAOUHSC_02240	hlb-2	truncated beta-hemolysin
+SAOUHSC_02241	lukG	hypothetical protein
+SAOUHSC_02243	lukH	hypothetical protein
+S864	-	RNA feature, 5'UTR of SAOUHSC_02243
+SAOUHSC_02244	-	succinyl-diaminopimelate desuccinylase
+SAOUHSC_02245	-	hypothetical protein
+SAOUHSC_02246	fhuD1	hypothetical protein
+SAOUHSC_02247	ktrB	cation transport protein
+S865	-	RNA feature, 3'UTR of SAOUHSC_02248
+S866	-	RNA feature, 3'UTR of SAOUHSC_02248
+SAOUHSC_02248	-	hypothetical protein
+S867	-	RNA feature, intergenic transcript
+SAOUHSC_02249	-	hypothetical protein
+S868	-	RNA feature, 5'UTR of SAOUHSC_02249
+SAOUHSC_02250	-	phage terminase small subunit
+SAOUHSC_02251	-	hypothetical protein
+SAOUHSC_02252	-	hypothetical protein
+SAOUHSC_02254	groEL	chaperonin GroEL
+S869	-	RNA feature, intergenic transcript
+SAOUHSC_02255	groES	co-chaperonin GroES
+SAOUHSC_02256	mroQ	hypothetical protein
+SAOUHSC_02257	sdrH	hypothetical protein
+S870	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02258	-	hypothetical protein
+SAOUHSC_02259	-	hypothetical protein
+S871	-	sRNA
+SAOUHSC_02260	hld	delta-hemolysin
+SAOUHSC_02261	agrB	accessory gene regulator protein B
+SAOUHSC_02262	agrD	hypothetical protein
+S872	-	RNA feature, intergenic transcript
+SAOUHSC_02264	agrC	accessory gene regulator protein C
+S873	-	RNA feature, intergenic transcript
+SAOUHSC_02265	agrA	accessory gene regulator protein A
+S874	-	RNA feature, independent transcript, antisense RNA
+SAOUHSC_02266	-	hypothetical protein
+S875	-	RNA feature, 3'UTR of SAOUHSC_02266
+S876	-	RNA feature, 3'UTR of SAOUHSC_02266, antisense RNA
+SAOUHSC_02267	fruC	fructokinase
+SAOUHSC_02268	scrB	sucrose-6-phosphate hydrolase
+S877	-	RNA feature, intergenic transcript
+SAOUHSC_02269	scrR	sucrose operon repressor
+SAOUHSC_02270	nrgA	ammonium transporter
+SAOUHSC_02271	-	hypothetical protein
+SAOUHSC_02272	-	hypothetical protein
+S878	-	RNA feature, 5'UTR of SAOUHSC_02272
+S879	-	RNA feature, 3'UTR of SAOUHSC_02273
+SAOUHSC_02273	rex	redox-sensing transcriptional repressor Rex
+S880	-	RNA feature, 5'UTR of SAOUHSC_02273
+S881	-	RNA feature, 5'UTR of SAOUHSC_02273
+SAOUHSC_02274	vga	ABC transporter ATP-binding protein
+SAOUHSC_02275	-	hypothetical protein
+SAOUHSC_02276	-	MutS domain-containing protein
+SAOUHSC_02277	gcp	DNA-binding/iron metalloprotein/AP endonuclease
+SAOUHSC_02278	rimI	ribosomal-protein-alanine acetyltransferase
+SAOUHSC_02279	tsaB	hypothetical protein
+SAOUHSC_02280	tsaE	hypothetical protein
+S882	-	RNA feature, 5'UTR of SAOUHSC_02280
+SAOUHSC_A02169	-	hypothetical protein
+S883	-	RNA feature, independent transcript
+S884	-	RNA feature, intergenic transcript
+SAOUHSC_02281	ilvD	dihydroxy-acid dehydratase
+SAOUHSC_02282	ilvB	acetolactate synthase large subunit
+SAOUHSC_02283	ilvH	acetolactate synthase 1 regulatory subunit
+S885	-	RNA feature, intergenic transcript
+SAOUHSC_02284	ilvC	ketol-acid reductoisomerase
+SAOUHSC_02285	leuA	2-isopropylmalate synthase
+SAOUHSC_02286	leuB	3-isopropylmalate dehydrogenase
+SAOUHSC_02287	leuC	isopropylmalate isomerase large subunit
+SAOUHSC_02288	leuD	3-isopropylmalate dehydratase small subunit
+SAOUHSC_02289	ilvA	threonine dehydratase
+SAOUHSC_02290	-	hypothetical protein
+SAOUHSC_R00014	rrf	5S Ribosomal RNA
+SAOUHSC_R0009	rrlE	23S Ribosomal RNA
+S886	-	RNA feature, 3'UTR of SAOUHSC_T00034
+SAOUHSC_R0004	rrsE	16S Ribosomal RNA
+SAOUHSC_T00025	trnaG	tRNA-Gly
+SAOUHSC_T00034	trnaL	tRNA-Leu
+SAOUHSC_02294	-	hypothetical protein
+S887	-	RNA feature, 5'UTR of SAOUHSC_02294
+S888	-	RNA feature, 3'UTR of SAOUHSC_02296
+SAOUHSC_02296	-	hypothetical protein
+SAOUHSC_02297	-	S1 RNA-binding domain-containing protein
+S889	-	RNA feature, intergenic transcript
+SAOUHSC_02298	sigB	RNA polymerase sigma factor SigB
+SAOUHSC_02299	rsbW	serine-protein kinase RsbW
+SAOUHSC_02300	rsbV	STAS domain-containing protein
+S890	-	RNA feature, intergenic transcript
+SAOUHSC_02301	rsbU	
+S891	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_A02189	-	hypothetical protein
+SAOUHSC_02303	mazF	hypothetical protein
+SAOUHSC_02304	mazE	hypothetical protein
+SAOUHSC_02305	alr	alanine racemase
+SAOUHSC_02306	acpS	4'-phosphopantetheinyl transferase
+SAOUHSC_02307	-	hypothetical protein
+SAOUHSC_02308	-	hypothetical protein
+SAOUHSC_02309	-	hypothetical protein
+S892	-	RNA feature, 5'UTR of SAOUHSC_02309
+SAOUHSC_02310	kdpC	potassium-transporting ATPase subunit C
+SAOUHSC_02311	kdpB	potassium-transporting ATPase subunit B
+S893	-	RNA feature, intergenic transcript
+SAOUHSC_02312	kdpA	potassium-transporting ATPase subunit A
+SAOUHSC_02313	kdpF	hypothetical protein
+SAOUHSC_02314	kdpD	sensor protein KdpD
+SAOUHSC_02315	kdpE	DNA-binding response regulator
+SAOUHSC_02316	cshA	DEAD-box ATP dependent DNA helicase
+S894	-	RNA feature, 5'UTR of SAOUHSC_02316
+S895	-	RNA feature, intergenic transcript
+S896	-	RNA feature, 3'UTR of SAOUHSC_02317
+SAOUHSC_02317	murF	UDP-N-acetylmuramoylalanyl-D-glutamyl-2, 6-diaminopimelate--D-alanyl-D-alanyl ligase
+SAOUHSC_02318	ddl	D-alanyl-alanine synthetase A
+S897	-	RNA feature, 5'UTR of SAOUHSC_02318
+SAOUHSC_02319	rodA	hypothetical protein
+S898	-	RNA feature, 3'UTR of SAOUHSC_02319
+SAOUHSC_02320	-	hypothetical protein
+SAOUHSC_02321	-	hypothetical protein
+SAOUHSC_02322	-	hypothetical protein
+SAOUHSC_02323	cls2	cardiolipin synthetase
+SAOUHSC_02324	-	hypothetical protein
+S899	-	RNA feature, 3'UTR of SAOUHSC_02324
+SAOUHSC_02325	-	hypothetical protein
+SAOUHSC_02326	-	hypothetical protein
+SAOUHSC_02327	yidC	hypothetical protein
+SAOUHSC_02328	thiE	thiamine-phosphate pyrophosphorylase
+SAOUHSC_02329	thiM	hydroxyethylthiazole kinase
+SAOUHSC_02330	thiD	phosphomethylpyrimidine kinase
+SAOUHSC_02331	tenA	hypothetical protein
+S900	-	RNA feature, 3'UTR of SAOUHSC_02332
+SAOUHSC_02332	-	hypothetical protein
+SAOUHSC_02333	sceD	transglycosylase SceD
+S901	-	RNA feature, 3'UTR of SAOUHSC_02334
+SAOUHSC_02334	ssbB	bacteriophage L54a single-stranded DNA binding protein
+SAOUHSC_02335	ywpF	hypothetical protein
+SAOUHSC_02336	fabZ	(3R)-hydroxymyristoyl-ACP dehydratase
+SAOUHSC_02337	murA1	UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+S902	-	RNA feature, intergenic transcript
+SAOUHSC_02338	-	hypothetical protein
+SAOUHSC_02339	-	hypothetical protein
+SAOUHSC_02340	atpC	F0F1 ATP synthase subunit epsilon
+SAOUHSC_02341	atpD	F0F1 ATP synthase subunit beta
+SAOUHSC_02343	atpG	F0F1 ATP synthase subunit gamma
+SAOUHSC_02345	atpA	F0F1 ATP synthase subunit alpha
+SAOUHSC_02346	atpH	F0F1 ATP synthase subunit delta
+SAOUHSC_02347	atpF	F0F1 ATP synthase subunit B
+S904	-	RNA feature, intergenic transcript
+SAOUHSC_02349	atpE	F0F1 ATP synthase subunit C
+SAOUHSC_02350	atpB	F0F1 ATP synthase subunit A
+SAOUHSC_02351	atpI	hypothetical protein
+SAOUHSC_02352	mnaA	UDP-GlcNAc 2-epimerase
+SAOUHSC_02353	upp	uracil phosphoribosyltransferase
+SAOUHSC_02354	glyA	serine hydroxymethyltransferase
+SAOUHSC_02355	-	hypothetical protein
+S905	-	RNA feature, 5'UTR of SAOUHSC_02355
+SAOUHSC_02356	ptpB	hypothetical protein
+SAOUHSC_02357	-	hypothetical protein
+SAOUHSC_02358	prmC	HemK family modification methylase
+S906	-	RNA feature, intergenic transcript
+SAOUHSC_02359	prfA	peptide chain release factor 1
+SAOUHSC_02360	tdk	thymidine kinase
+SAOUHSC_02361	rpmE2	50S ribosomal protein L31 type B
+S907	-	RNA feature, intergenic transcript
+SAOUHSC_02362	rho	transcription termination factor Rho
+S908	-	RNA feature, 5'UTR of SAOUHSC_02362
+SAOUHSC_02363	-	aldehyde dehydrogenase
+SAOUHSC_02364	qsrR	hypothetical protein
+S909	-	RNA feature, intergenic transcript
+SAOUHSC_02365	murA2	UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+S910	-	RNA feature, 5'UTR of SAOUHSC_02365
+S911	-	RNA feature, intergenic transcript
+SAOUHSC_02366	fbaA	fructose-bisphosphate aldolase
+SAOUHSC_02367	-	hypothetical protein
+S912	-	RNA feature, 3'UTR of SAOUHSC_02367
+SAOUHSC_02368	pyrG	CTP synthetase
+S913	-	RNA feature, intergenic transcript
+SAOUHSC_02369	rpoE	DNA-directed RNA polymerase subunit delta
+S914	-	RNA feature, 5'UTR of SAOUHSC_02369
+SAOUHSC_02370	-	hypothetical protein
+SAOUHSC_A02254	-	hypothetical protein
+SAOUHSC_02371	coaA	pantothenate kinase
+S915	-	RNA feature, 3'UTR of SAOUHSC_02372
+SAOUHSC_02372	-	hypothetical protein
+S916	-	RNA feature, intergenic transcript
+SAOUHSC_02373	-	hypothetical protein
+SAOUHSC_02374	hmrA	aminobenzoyl-glutamate utilization protein B
+S917	-	RNA feature, 5'UTR of SAOUHSC_02374
+S918	-	RNA feature, 5'UTR of SAOUHSC_02375
+SAOUHSC_02375	luxS	S-ribosylhomocysteinase
+SAOUHSC_02376	-	hypothetical protein
+SAOUHSC_02377	pdp	pyrimidine-nucleoside phosphorylase
+SAOUHSC_02378	-	hypothetical protein
+S919	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02379	deoC2	2-deoxyribose-5-phosphate aldolase
+S920	-	RNA feature, 5'UTR of SAOUHSC_02379
+S921	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02380	deoD	purine nucleoside phosphorylase
+SAOUHSC_02381	dps	hypothetical protein
+S922	-	RNA feature, intergenic transcript
+SAOUHSC_02382	-	hypothetical protein
+S923	-	RNA feature, 3'UTR of SAOUHSC_02383
+SAOUHSC_02383	pcdA	hypothetical protein
+S924	-	RNA feature, 5'UTR of SAOUHSC_02383
+S925	-	RNA feature, 3'UTR of SAOUHSC_02384
+SAOUHSC_02384	-	hypothetical protein
+SAOUHSC_02385	manA	mannose-6-phosphate isomerase
+SAOUHSC_02386	-	hypothetical protein
+S926	-	RNA feature, 5'UTR of SAOUHSC_02386
+S927	-	RNA feature, intergenic transcript
+SAOUHSC_02387	-	hypothetical protein
+SAOUHSC_02388	czrA	hypothetical protein
+SAOUHSC_02389	czrB	cation efflux family protein
+SAOUHSC_02390	-	lytic regulatory protein
+S928	-	RNA feature, 3'UTR of SAOUHSC_02391
+S929	-	RNA feature, independent transcript
+S930	-	RNA feature, 3'UTR of SAOUHSC_02391
+SAOUHSC_02391	-	hypothetical protein
+S931	-	RNA feature, 3'UTR of S929, antisense RNA
+S932	-	RNA feature, 5'UTR of SAOUHSC_02391
+S933	-	RNA feature, intergenic transcript
+SAOUHSC_02392	-	truncated resolvase
+SAOUHSC_02393	-	hypothetical protein
+S934	-	RNA feature, 5'UTR of SAOUHSC_02393, antisense RNA
+SAOUHSC_02394	-	hypothetical protein
+SAOUHSC_A02273	-	hypothetical protein
+SAOUHSC_02396	-	hypothetical protein
+S935	-	RNA feature, intergenic transcript
+SAOUHSC_02397	-	ABC transporter ATP-binding protein
+SAOUHSC_02399	glmS	glucosamine--fructose-6-phosphate aminotransferase
+S936	-	RNA feature, 5'UTR of SAOUHSC_02399, glmS leader
+SAOUHSC_02400	mtlA	PTS system mannitol-specific protein
+SAOUHSC_02401	mtlR	hypothetical protein
+SAOUHSC_02402	mtlF	PTS system mannitol-specific transporter subunit IIA
+SAOUHSC_02403	mtlD	mannitol-1-phosphate 5-dehydrogenase
+S937	-	RNA feature, 3'UTR of SAOUHSC_02403
+SAOUHSC_02404	fmtB	hypothetical protein
+SAOUHSC_02405	glmM	phosphoglucosamine mutase
+SAOUHSC_02406	cdaR	hypothetical protein
+SAOUHSC_02407	dacA	hypothetical protein
+SAOUHSC_02409	rocF	arginase
+SAOUHSC_02410	tnp4	
+SAOUHSC_02411	-	hypothetical protein
+SAOUHSC_T00037	trnaK	tRNA-Lys
+SAOUHSC_02412	-	hypothetical protein
+SAOUHSC_T00017	trnaQ	tRNA-Gln
+SAOUHSC_T00058	trnaY	tRNA-Tyr
+SAOUHSC_T00061	trnaV	tRNA-Val
+SAOUHSC_T00020	trnaE	tRNA-Glu
+SAOUHSC_T00010	trnaN	tRNA-Asn
+SAOUHSC_R00015	rrf	5S Ribosomal RNA
+SAOUHSC_R00010	rrlF	23S Ribosomal RNA
+SAOUHSC_T00029	-	tRNA-Ile
+SAOUHSC_R0005	rrsF	16S Ribosomal RNA
+S938	-	RNA feature, intergenic transcript
+SAOUHSC_02416	-	hypothetical protein
+SAOUHSC_02417	salA	
+S940	-	RNA feature, 5'UTR of SAOUHSC_02417
+SAOUHSC_02418	lmrS	hypothetical protein
+S941	-	RNA feature, 5'UTR of SAOUHSC_02418
+SAOUHSC_02419	sepA	hypothetical protein
+S942	-	RNA feature, intergenic transcript
+SAOUHSC_02420	sdrM	hypothetical protein
+S943	-	RNA feature, intergenic transcript
+SAOUHSC_02422	-	hypothetical protein
+SAOUHSC_02423	nagU	UDP-N-acetylglucosamine pyrophosphorylase
+SAOUHSC_02424	-	hypothetical protein
+SAOUHSC_02425	-	hypothetical protein
+S944	-	RNA feature, 3'UTR of SAOUHSC_02425
+SAOUHSC_02426	-	hypothetical protein
+S945	-	RNA feature, 5'UTR of SAOUHSC_02426
+SAOUHSC_02427	htsC	hypothetical protein
+SAOUHSC_02428	htsB	hypothetical protein
+SAOUHSC_02430	htsA	ABC transporter substrate-binding protein
+S946	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02432	-	hypothetical protein
+SAOUHSC_02433	sfnaC	hypothetical protein
+SAOUHSC_02434	sfnaB	hypothetical protein
+SAOUHSC_02435	sfnaA	hypothetical protein
+S947	-	RNA feature, 5'UTR of SAOUHSC_02436, antisense RNA
+SAOUHSC_02436	sfnaD	hypothetical protein
+S948	-	RNA feature, 3'UTR of SAOUHSC_02436
+SAOUHSC_02437	-	
+SAOUHSC_02441	asp23	alkaline shock protein 23
+SAOUHSC_02442	-	hypothetical protein
+SAOUHSC_02443	amaP	hypothetical protein
+S949	-	RNA feature, 5'UTR of SAOUHSC_02443
+SAOUHSC_02444	opuD2	BCCT family osmoprotectant transporter
+SAOUHSC_02445	-	hypothetical protein
+S950	-	RNA feature, 3'UTR of SAOUHSC_02447
+SAOUHSC_02447	-	hypothetical protein
+S951	-	RNA feature, intergenic transcript
+SAOUHSC_02448	-	hypothetical protein
+SAOUHSC_02449	lacG	6-phospho-beta-galactosidase
+SAOUHSC_02450	lacE	PTS system lactose-specific transporter subunit IIBC
+SAOUHSC_02451	lacF	PTS system lactose-specific transporter subunit IIA
+SAOUHSC_02452	lacD	tagatose 1,6-diphosphate aldolase
+SAOUHSC_02453	lacC	tagatose-6-phosphate kinase
+SAOUHSC_02454	lacB	galactose-6-phosphate isomerase subunit LacB
+SAOUHSC_02455	lacA	galactose-6-phosphate isomerase subunit LacA
+SAOUHSC_02456	lacR	lactose phosphotransferase system repressor
+SAOUHSC_02457	cobB	NAD-dependent deacetylase
+SAOUHSC_A02331	-	hypothetical protein
+S952	-	RNA feature, 3'UTR of SAOUHSC_02458, antisense RNA
+SAOUHSC_02458	-	hypothetical protein
+S953	-	RNA feature, intergenic transcript
+SAOUHSC_02459	-	hypothetical protein
+S954	-	RNA feature, 5'UTR of SAOUHSC_02459
+SAOUHSC_02460	-	hypothetical protein
+SAOUHSC_02461	-	MerR family transcriptional regulator
+S955	-	RNA feature, 5'UTR of SAOUHSC_02461
+SAOUHSC_02462	-	hypothetical protein
+SAOUHSC_02463	hysA	hyaluronate lyase
+SAOUHSC_02464	-	hypothetical protein
+S956	-	RNA feature, intergenic transcript
+SAOUHSC_02465	-	hypothetical protein
+SAOUHSC_02466	eapH1	truncated MHC class II analog protein
+S957	-	RNA feature, 3'UTR of SAOUHSC_02466
+S958	-	RNA feature, 3'UTR of SAOUHSC_02467
+SAOUHSC_02467	budA1	alpha-acetolactate decarboxylase
+SAOUHSC_02468	budB	acetolactate synthase
+S959	-	RNA feature, 5'UTR of SAOUHSC_02468
+SAOUHSC_02469	-	hypothetical protein
+SAOUHSC_02470	-	hypothetical protein
+S960	-	RNA feature, intergenic transcript
+SAOUHSC_02471	-	hypothetical protein
+S961	-	RNA feature, intergenic transcript
+SAOUHSC_02472	-	hypothetical protein
+SAOUHSC_02474	-	hypothetical protein
+SAOUHSC_02475	-	hypothetical protein
+SAOUHSC_02476	-	hypothetical protein
+SAOUHSC_A02350	-	hypothetical protein
+SAOUHSC_02477	rpsI	30S ribosomal protein S9
+SAOUHSC_02478	rplM	50S ribosomal protein L13
+S962	-	RNA feature, 5'UTR of SAOUHSC_02478, L13 leader
+SAOUHSC_02480	truA	tRNA pseudouridine synthase A
+SAOUHSC_02481	ecfT	cobalt transport protein
+SAOUHSC_02482	cbiO2	cobalt transporter ATP-binding subunit
+SAOUHSC_02483	cbiO1	cobalt transporter ATP-binding subunit
+S963	-	RNA feature, 3'UTR of SAOUHSC_02484
+S964	-	RNA feature, 3'UTR of SAOUHSC_02484
+SAOUHSC_02484	rplQ	50S ribosomal protein L17
+SAOUHSC_02485	rpoA	DNA-directed RNA polymerase subunit alpha
+SAOUHSC_02486	rpsK	30S ribosomal protein S11
+SAOUHSC_02487	rpsM	30S ribosomal protein S13
+SAOUHSC_02488	rpmJ	50S ribosomal protein L36
+SAOUHSC_02489	infA	translation initiation factor IF-1
+S965	-	RNA feature, intergenic transcript
+SAOUHSC_02490	adk	adenylate kinase
+SAOUHSC_02491	secY	preprotein translocase subunit SecY
+SAOUHSC_02492	rplO	50S ribosomal protein L15
+SAOUHSC_02493	rpmD	50S ribosomal protein L30
+SAOUHSC_02494	rpsE	30S ribosomal protein S5
+SAOUHSC_02495	rplR	50S ribosomal protein L18
+SAOUHSC_02496	rplF	50S ribosomal protein L6
+SAOUHSC_02498	rpsH	30S ribosomal protein S8
+SAOUHSC_02499	rpsN	30S ribosomal protein S14
+SAOUHSC_02500	rplE	50S ribosomal protein L5
+SAOUHSC_02501	rplX	50S ribosomal protein L24
+SAOUHSC_02502	rplN	50S ribosomal protein L14
+SAOUHSC_02503	rpsQ	30S ribosomal protein S17
+SAOUHSC_02504	rpmC	50S ribosomal protein L29
+SAOUHSC_02505	rplP	50S ribosomal protein L16
+SAOUHSC_02506	rpsC	30S ribosomal protein S3
+SAOUHSC_02507	rplV	50S ribosomal protein L22
+SAOUHSC_02508	rpsS	30S ribosomal protein S19
+S966	-	RNA feature, intergenic transcript
+SAOUHSC_02509	rplB	50S ribosomal protein L2
+SAOUHSC_02510	rplW	50S ribosomal protein L23
+SAOUHSC_02511	rplD	50S ribosomal protein L4
+SAOUHSC_02512	rplC	50S ribosomal protein L3
+SAOUHSC_02512a	rpsJ	30S ribosomal protein S10
+SAOUHSC_02515	-	hypothetical protein
+S968	-	RNA feature, 3'UTR of SAOUHSC_02515
+SAOUHSC_02516	pbuG	hypothetical protein
+S969	-	RNA feature, 5'UTR of SAOUHSC_02516
+SAOUHSC_02517	topB	DNA topoisomerase III
+SAOUHSC_02518	-	hypothetical protein
+SAOUHSC_02519	-	hypothetical protein
+SAOUHSC_02520	glcU	sugar transporter
+S970	-	RNA feature, 3'UTR of SAOUHSC_02520, antisense RNA
+SAOUHSC_02521	-	hypothetical protein
+S971	-	RNA feature, 3'UTR of SAOUHSC_02520
+SAOUHSC_02522	-	hypothetical protein
+S972	-	RNA feature, 5'UTR of SAOUHSC_02522
+SAOUHSC_02523	-	hypothetical protein
+S973	-	RNA feature, intergenic transcript
+SAOUHSC_02524	mspA	hypothetical protein
+S974	-	RNA feature, 3'UTR of SAOUHSC_02524
+SAOUHSC_02525	rnd2	hypothetical protein
+S975	-	RNA feature, 5'UTR of SAOUHSC_02525
+SAOUHSC_02527	femX	peptidoglycan pentaglycine interpeptide biosynthesis protein FmhB
+S976	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02528	-	hypothetical protein
+SAOUHSC_02529	-	hypothetical protein
+S977	-	RNA feature, 3'UTR of SAOUHSC_02528, antisense RNA
+SAOUHSC_02530	-	hypothetical protein
+SAOUHSC_02531	-	hypothetical protein
+SAOUHSC_02532	sarV	hypothetical protein
+S978	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02533	-	hypothetical protein
+SAOUHSC_02534	-	hypothetical protein
+SAOUHSC_02535	-	hypothetical protein
+S979	-	RNA feature, 3'UTR of SAOUHSC_02536
+SAOUHSC_02536	moaA	molybdenum cofactor biosynthesis protein A
+SAOUHSC_02537	mobA	molybdopterin-guanine dinucleotide biosynthesis protein MobA
+SAOUHSC_02538	moaD	molybdopterin converting factor subunit 1
+SAOUHSC_02540	moaE	molybdopterin converting factor moa
+SAOUHSC_02541	mobB	molybdopterin-guanine dinucleotide biosynthesis protein MobB
+SAOUHSC_02542	moeA	molybdopterin biosynthesis protein MoeA
+S980	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02543	moaC	molybdenum cofactor biosynthesis protein MoaC
+SAOUHSC_02544	moaB	molybdopterin precursor biosynthesis MoaB
+SAOUHSC_02545	moeB	hypothetical protein
+S981	-	RNA feature, intergenic transcript
+SAOUHSC_02546	modC	molybdenum transport ATP-binding protein ModC
+SAOUHSC_02547	modB	molybdenum ABC transporter permease
+SAOUHSC_02549	modA	molybdenum ABC transporter substrate-binding protein
+S982	-	RNA feature, 5'UTR of SAOUHSC_02549
+SAOUHSC_02550	fdhD	formate dehydrogenase accessory protein
+SAOUHSC_02551	-	hypothetical protein
+SAOUHSC_02552	bioY	hypothetical protein
+SAOUHSC_02553	-	hypothetical protein
+SAOUHSC_02554	fhuD2	hypothetical protein
+SAOUHSC_02555	ydbM	
+S984	-	RNA feature, 5'UTR of SAOUHSC_02556
+SAOUHSC_02557	-	urea transporter
+SAOUHSC_02558	ureA	urease subunit gamma
+SAOUHSC_02559	ureB	urease subunit beta
+SAOUHSC_02561	ureC	urease subunit alpha
+SAOUHSC_02562	ureE	urease accessory protein UreE
+SAOUHSC_02563	ureF	urease accessory protein UreF
+SAOUHSC_02564	ureG	urease accessory protein UreG
+SAOUHSC_02565	ureD	urease accessory protein UreD
+S985	-	RNA feature, 3'UTR of SAOUHSC_02566
+SAOUHSC_02566	sarR	hypothetical protein
+S986	-	RNA feature, 5'UTR of SAOUHSC_02566
+S987	-	RNA feature, intergenic transcript
+SAOUHSC_02567	-	hypothetical protein
+SAOUHSC_02568	-	hypothetical protein
+SAOUHSC_02569	sarY	hypothetical protein
+SAOUHSC_02570	-	hypothetical protein
+S988	-	RNA feature, 5'UTR of SAOUHSC_02571
+S989	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02571	ssaA	secretory antigen
+SAOUHSC_02572	-	hypothetical protein
+S990	-	RNA feature, 5'UTR of SAOUHSC_02572
+SAOUHSC_02573	nhaC	Na+/H+ antiporter NhaC
+S991	-	RNA feature, intergenic transcript
+SAOUHSC_02574	-	hypothetical protein
+S992	-	RNA feature, 5'UTR of SAOUHSC_02574
+SAOUHSC_02575	-	hypothetical protein
+S993	-	RNA feature, 5'UTR of SAOUHSC_02576
+SAOUHSC_02576	-	secretory antigen SsaA
+SAOUHSC_A02445	-	hypothetical protein
+SAOUHSC_02577	-	D-isomer specific 2-hydroxyacid dehydrogenase NAD binding domain-containing protein
+SAOUHSC_02579	-	hypothetical protein
+SAOUHSC_02580	sagA	N-acetylmuramoyl-L-alanine amidase
+S994	-	RNA feature, intergenic transcript
+SAOUHSC_A02450	-	hypothetical protein
+SAOUHSC_02581	-	hypothetical protein
+SAOUHSC_02582	fdhA	formate dehydrogenase subunit alpha
+S995	-	RNA feature, 5'UTR of SAOUHSC_02582
+S996	-	RNA feature, 5'UTR of SAOUHSC_02582
+S997	-	RNA feature, 3'UTR of SAOUHSC_02583
+SAOUHSC_02583	lcpC	transcriptional regulator
+S998	-	RNA feature, intergenic transcript
+SAOUHSC_02584	-	hypothetical protein
+S999	-	sRNA
+SAOUHSC_02585	-	hypothetical protein
+SAOUHSC_02586	-	hypothetical protein
+SAOUHSC_02587	spdB	hypothetical protein
+SAOUHSC_02588	-	hypothetical protein
+S1000	-	RNA feature, 5'UTR of SAOUHSC_02587, antisense RNA
+S1001	-	RNA feature, 5'UTR of SAOUHSC_02589
+SAOUHSC_02589	rpiRc	hypothetical protein
+S1002	-	RNA feature, 3'UTR of SAOUHSC_02589
+S1003	-	RNA feature, 3'UTR of SAOUHSC_02590
+SAOUHSC_02590	-	hypothetical protein
+S1004	-	RNA feature, 5'UTR of SAOUHSC_02590, antisense RNA
+SAOUHSC_02591	-	hypothetical protein
+SAOUHSC_02592	-	hypothetical protein
+SAOUHSC_02593	-	hypothetical protein
+SAOUHSC_02594	-	hypothetical protein
+SAOUHSC_02595	-	hypothetical protein
+SAOUHSC_02596	-	hypothetical protein
+SAOUHSC_02597	glvC	PTS system transporter
+S1005	-	RNA feature, 5'UTR of SAOUHSC_02599
+SAOUHSC_02599	glvR	hex regulon repressor
+SAOUHSC_02600	-	hypothetical protein
+S1006	-	RNA feature, intergenic transcript
+SAOUHSC_02601	-	Na+/H+ antiporter
+SAOUHSC_02602	-	hypothetical protein
+S1007	-	RNA feature, intergenic transcript, antisense RNA
+S1008	-	RNA feature, 5'UTR of SAOUHSC_02601, S-box
+SAOUHSC_02603	-	hypothetical protein
+SAOUHSC_02604	-	hypothetical protein
+S1009	-	RNA feature, intergenic transcript
+SAOUHSC_02605	-	hypothetical protein
+SAOUHSC_02606	hutI	imidazolonepropionase
+SAOUHSC_02607	hutU	urocanate hydratase
+S1010	-	RNA feature, 5'UTR of SAOUHSC_02607
+SAOUHSC_02608	hutR	hypothetical protein
+SAOUHSC_02609	fosB	fosfomycin resistance protein FosB
+S1011	-	RNA feature, 3'UTR of SAOUHSC_02610
+SAOUHSC_02610	hutG	formimidoylglutamase
+S1012	-	RNA feature, 5'UTR of SAOUHSC_02610
+SAOUHSC_02611	lyrA	hypothetical protein
+SAOUHSC_02612	rpiA	ribose-5-phosphate isomerase A
+SAOUHSC_02613	-	hypothetical protein
+SAOUHSC_A02483	-	hypothetical protein
+S1013	-	RNA feature, 3'UTR of SAOUHSC_02614, antisense RNA
+SAOUHSC_02614	galM	aldose 1-epimerase
+SAOUHSC_02615	-	hypothetical protein
+SAOUHSC_02616	-	hypothetical protein
+SAOUHSC_02618	-	hypothetical protein
+SAOUHSC_02619	-	hypothetical protein
+SAOUHSC_02620	-	hypothetical protein
+S1014	-	RNA feature, 5'UTR of SAOUHSC_02620
+SAOUHSC_02621	aag	DNA-3-methyladenine glycosylase
+S1015	-	RNA feature, 5'UTR of SAOUHSC_02622
+SAOUHSC_02622	gltS	sodium/glutamate symporter
+SAOUHSC_02623	fni	isopentenyl pyrophosphate isomerase
+SAOUHSC_02624	corA	hypothetical protein
+SAOUHSC_02625	-	hypothetical protein
+SAOUHSC_02626	-	hypothetical protein
+SAOUHSC_02627	-	hypothetical protein
+S1016	-	RNA feature, 5'UTR of SAOUHSC_02627
+S1017	-	RNA feature, 5'UTR of SAOUHSC_02628
+SAOUHSC_02628	-	hypothetical protein
+SAOUHSC_02629	emrB	EmrB/QacA family drug resistance transporter
+SAOUHSC_02630	-	hypothetical protein
+S1018	-	RNA feature, 5'UTR of SAOUHSC_02631
+SAOUHSC_02631	-	hypothetical protein
+S1019	-	RNA feature, 3'UTR of SAOUHSC_02631
+SAOUHSC_02632	tcaB	
+S1020	-	RNA feature, 5'UTR of SAOUHSC_02633
+SAOUHSC_02634	-	hypothetical protein
+SAOUHSC_02635	tcaA	hypothetical protein
+SAOUHSC_A02503	-	hypothetical protein
+S1021	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02636	tcaR	
+S1022	-	RNA feature, 5'UTR of SAOUHSC_02637, antisense RNA
+SAOUHSC_02638	-	hypothetical protein
+S1023	-	RNA feature, 5'UTR of SAOUHSC_02637, antisense RNA
+SAOUHSC_A02505	-	hypothetical protein
+SAOUHSC_02639	-	putative transposase
+SAOUHSC_02640	hrtA	hypothetical protein
+SAOUHSC_02641	hrtB	permease domain-containing protein
+SAOUHSC_02643	hssR	DNA-binding response regulator
+SAOUHSC_02644	hssS	sensor histidine kinase
+SAOUHSC_02645	-	hypothetical protein
+SAOUHSC_02646	-	hypothetical protein
+S1024	-	RNA feature, 3'UTR of SAOUHSC_02646, antisense RNA
+SAOUHSC_02647	mqo	malate:quinone oxidoreductase
+S1025	-	RNA feature, 5'UTR of SAOUHSC_02647
+S1026	-	RNA feature, 5'UTR of SAOUHSC_02647
+SAOUHSC_02648	lctP2	L-lactate permease
+S1027	-	RNA feature, 5'UTR of SAOUHSC_02648
+SAOUHSC_02649	-	hypothetical protein
+S1028	-	RNA feature, 3'UTR of SAOUHSC_02649
+SAOUHSC_02650	-	hypothetical protein
+S1029	-	RNA feature, 5'UTR of SAOUHSC_02650
+S1030	-	RNA feature, intergenic transcript
+SAOUHSC_02651	paiA	hypothetical protein
+S1031	-	RNA feature, 5'UTR of SAOUHSC_02651
+S1032	-	RNA feature, 5'UTR of SAOUHSC_02652
+SAOUHSC_02652	-	hypothetical protein
+SAOUHSC_02653	-	hypothetical protein
+S1033	-	RNA feature, intergenic transcript
+SAOUHSC_02654	iruO	hypothetical protein
+SAOUHSC_02655	-	hypothetical protein
+SAOUHSC_02656	-	hypothetical protein
+SAOUHSC_02657	-	hypothetical protein
+SAOUHSC_02658	-	hypothetical protein
+S1034	-	RNA feature, 5'UTR of SAOUHSC_02659
+SAOUHSC_02659	-	hypothetical protein
+SAOUHSC_02660	corA2	hypothetical protein
+SAOUHSC_02661	sacP	PTS system sucrose-specific transporter subunit IIBC
+S1035	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02663	-	hypothetical protein
+S1036	-	sRNA
+S1037	-	RNA feature, 5'UTR of SAOUHSC_02664
+SAOUHSC_02664	rsp	transcriptional regulator
+SAOUHSC_02665	-	hypothetical protein
+S1038	-	RNA feature, 3'UTR of SAOUHSC_02665
+SAOUHSC_02666	-	hypothetical protein
+S1039	-	RNA feature, 3'UTR of SAOUHSC_02666
+SAOUHSC_02667	gltT	hypothetical protein
+S1040	-	RNA feature, intergenic transcript
+SAOUHSC_02668	-	hypothetical protein
+S1041	-	RNA feature, 5'UTR of SAOUHSC_02668
+SAOUHSC_02669	sarZ	hypothetical protein
+S1042	-	RNA feature, intergenic transcript
+SAOUHSC_02670	-	hypothetical protein
+SAOUHSC_02671	narK	hypothetical protein
+S1043	-	RNA feature, 5'UTR of SAOUHSC_02671
+SAOUHSC_02672	-	
+SAOUHSC_02674	-	hypothetical protein
+SAOUHSC_02675	nreC	hypothetical protein
+S1044	-	RNA feature, intergenic transcript
+SAOUHSC_02676	nreB	hypothetical protein
+SAOUHSC_02677	nreA	hypothetical protein
+SAOUHSC_02678	narI	respiratory nitrate reductase subunit gamma
+SAOUHSC_02679	narJ	respiratory nitrate reductase subunit delta
+SAOUHSC_02680	narH	nitrate reductase subunit beta
+S1045	-	RNA feature, intergenic transcript
+SAOUHSC_02681	narG	nitrate reductase subunit alpha
+S1046	-	RNA feature, 5'UTR of SAOUHSC_02681
+SAOUHSC_02682	nasF	uroporphyrin-III C-methyltransferase
+SAOUHSC_02683	nasE	assimilatory nitrite reductase [NAD(P)H] small subunit
+SAOUHSC_02684	nasD	assimilatory nitrite reductase [NAD(P)H] large subunit
+SAOUHSC_02685	nirR	hypothetical protein
+SAOUHSC_02686	-	hypothetical protein
+SAOUHSC_02687	-	formate/nitrite transporter
+S1047	-	RNA feature, intergenic transcript
+SAOUHSC_02688	-	hypothetical protein
+SAOUHSC_02689	-	hypothetical protein
+SAOUHSC_02690	-	hypothetical protein
+SAOUHSC_02691	yoeB1	hypothetical protein
+SAOUHSC_02692	yefM1	hypothetical protein
+SAOUHSC_02693	-	hypothetical protein
+SAOUHSC_02694	dsbA	hypothetical protein
+SAOUHSC_02695	-	hypothetical protein
+S1048	-	RNA feature, 5'UTR of SAOUHSC_02695
+SAOUHSC_02696	fmhA	methicillin resistance determinant protein FmhA
+SAOUHSC_02697	tcyC	amino acid ABC transporter ATP-binding protein
+SAOUHSC_02698	tcyB	amino acid ABC transporter permease
+SAOUHSC_02699	tcyA	hypothetical protein
+S1049	-	RNA feature, intergenic transcript
+SAOUHSC_02700	mdeA	hypothetical protein
+SAOUHSC_02701	-	hypothetical protein
+S1050	-	RNA feature, 5'UTR of SAOUHSC_02701
+S1051	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02702	-	hypothetical protein
+S1052	-	RNA feature, 3'UTR of SAOUHSC_02702
+SAOUHSC_02703	gpmA	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+S1053	-	RNA feature, 5'UTR of SAOUHSC_02703
+SAOUHSC_02704	-	hypothetical protein
+SAOUHSC_02705	-	hypothetical protein
+SAOUHSC_02706	sbi	immunoglobulin G-binding protein Sbi
+SAOUHSC_02707	-	hypothetical protein
+S1054	-	RNA feature, 3'UTR of SAOUHSC_02706, antisense RNA
+SAOUHSC_02708	hlgA	gamma-hemolysin h-gamma-II subunit
+S1055	-	RNA feature, 5'UTR of SAOUHSC_02709
+SAOUHSC_02709	hlgC	leukocidin s subunit
+SAOUHSC_02710	hlgB	leukocidin f subunit
+S1056	-	RNA feature, independent transcript, antisense RNA
+SAOUHSC_02711	bioX	hypothetical protein
+SAOUHSC_02712	bioW	6-carboxyhexanoate--CoA ligase
+SAOUHSC_02713	bioF	hypothetical protein
+SAOUHSC_02714	bioB	biotin synthase
+SAOUHSC_02715	bioA	adenosylmethionine--8-amino-7-oxononanoate aminotransferase BioA
+SAOUHSC_02716	bioD	dethiobiotin synthase
+SAOUHSC_A02577	-	hypothetical protein
+SAOUHSC_02717	-	hypothetical protein
+S1057	-	RNA feature, 3'UTR of SAOUHSC_02718
+SAOUHSC_02718	-	hypothetical protein
+SAOUHSC_02719	-	hypothetical protein
+SAOUHSC_02720	-	hypothetical protein
+SAOUHSC_02721	-	hypothetical protein
+S1058	-	RNA feature, 5'UTR of SAOUHSC_02721
+SAOUHSC_02722	-	hypothetical protein
+S1059	-	RNA feature, 5'UTR of SAOUHSC_02722
+SAOUHSC_02723	-	glycerate kinase
+SAOUHSC_02724	-	hypothetical protein
+SAOUHSC_02725	-	hypothetical protein
+SAOUHSC_02726	-	hypothetical protein
+S1060	-	RNA feature, 5'UTR of SAOUHSC_02727
+SAOUHSC_02727	-	hypothetical protein
+SAOUHSC_02728	-	hypothetical protein
+S1061	-	RNA feature, 5'UTR of SAOUHSC_02729
+SAOUHSC_02729	-	amino acid ABC transporter-like protein
+SAOUHSC_02731	-	hypothetical protein
+SAOUHSC_02732	-	hypothetical protein
+SAOUHSC_02733	kimA	hypothetical protein
+SAOUHSC_02734	-	hypothetical protein
+SAOUHSC_02736	flp	hypothetical protein
+SAOUHSC_02737	-	epimerase/dehydratase
+SAOUHSC_02738	-	hypothetical protein
+SAOUHSC_02739	-	2-dehydropantoate 2-reductase
+S1062	-	RNA feature, intergenic transcript
+SAOUHSC_02740	-	drug transporter
+SAOUHSC_02741	opuCD	amino acid ABC transporter permease
+SAOUHSC_02742	opuCC	amino acid transporter
+SAOUHSC_02743	opuCB	amino acid ABC transporter permease
+SAOUHSC_02744	opuCA	amino acid ABC transporter ATP-binding protein
+S1063	-	RNA feature, 5'UTR of SAOUHSC_02744
+SAOUHSC_02745	-	hypothetical protein
+SAOUHSC_02746	-	hypothetical protein
+SAOUHSC_02747	-	hypothetical protein
+SAOUHSC_02750	aimA	hypothetical protein
+S1064	-	RNA feature, 3'UTR of SAOUHSC_02750
+S1065	-	RNA feature, 5'UTR of SAOUHSC_02751
+SAOUHSC_02751	pnbA	hypothetical protein
+S1066	-	RNA feature, 3'UTR of SAOUHSC_02751, antisense RNA
+SAOUHSC_02752	-	hypothetical protein
+S1067	-	RNA feature, 5'UTR of SAOUHSC_02752
+S1068	-	RNA feature, 3'UTR of SAOUHSC_02753
+SAOUHSC_02753	-	hypothetical protein
+SAOUHSC_02754	-	ABC transporter ATP-binding protein
+SAOUHSC_02755	-	hypothetical protein
+S1069	-	RNA feature, intergenic transcript
+S1070	-	RNA feature, 3'UTR of SAOUHSC_02756
+SAOUHSC_02756	yoeB2	hypothetical protein
+SAOUHSC_02757	yefM2	hypothetical protein
+SAOUHSC_02758	-	hypothetical protein
+SAOUHSC_02759	-	hypothetical protein
+S1071	-	RNA feature, 3'UTR of SAOUHSC_02760
+SAOUHSC_02760	-	glutamate synthase subunit alpha
+S1072	-	RNA feature, 5'UTR of SAOUHSC_02760
+SAOUHSC_02761	lnsB	hypothetical protein
+S1073	-	RNA feature, 3'UTR of SAOUHSC_02762
+SAOUHSC_02762	cntE	hypothetical protein
+SAOUHSC_02763	cntF	peptide ABC transporter ATP-binding protein
+SAOUHSC_02764	cntD	peptide ABC transporter ATP-binding protein
+SAOUHSC_02765	cntC	nickel ABC transporter permease
+SAOUHSC_02766	cntB	peptide ABC transporter permease
+SAOUHSC_02767	cntA	peptide ABC transporter substrate-binding protein
+S1074	-	RNA feature, intergenic transcript
+SAOUHSC_02768	cntM	hypothetical protein
+S1075	-	RNA feature, intergenic transcript
+SAOUHSC_02769	cntL	hypothetical protein
+SAOUHSC_02770	cntK	hypothetical protein
+S1076	-	RNA feature, intergenic transcript
+S1077	-	RNA feature, independent transcript
+SAOUHSC_02771	-	hypothetical protein
+S1078	-	RNA feature, intergenic transcript
+SAOUHSC_02772	-	hypothetical protein
+S1079	-	RNA feature, 5'UTR of SAOUHSC_02772
+SAOUHSC_02773	-	transporter
+S1080	-	RNA feature, 3'UTR of SAOUHSC_02774
+SAOUHSC_02774	-	hypothetical protein
+S1081	-	RNA feature, 5'UTR of SAOUHSC_02774
+SAOUHSC_02775	-	hypothetical protein
+SAOUHSC_02776	-	hypothetical protein
+SAOUHSC_A02635	-	hypothetical protein
+SAOUHSC_02777	-	hypothetical protein
+S1082	-	RNA feature, intergenic transcript
+SAOUHSC_02778	-	hypothetical protein
+S1083	-	RNA feature, 5'UTR of SAOUHSC_02779
+S1084	-	RNA feature, intergenic transcript
+S1085	-	RNA feature, 3'UTR of SAOUHSC_02781, antisense RNA
+SAOUHSC_02779	-	hypothetical protein
+SAOUHSC_02780	-	hypothetical protein
+S1086	-	RNA feature, 3'UTR of SAOUHSC_02781
+SAOUHSC_02781	-	hypothetical protein
+S1087	-	RNA feature, 5'UTR of SAOUHSC_02781
+SAOUHSC_02782	-	hypothetical protein
+SAOUHSC_02783	-	hypothetical protein
+SAOUHSC_02784	-	hypothetical protein
+SAOUHSC_02785	-	hypothetical protein
+SAOUHSC_02786	-	
+SAOUHSC_02788	-	hypothetical protein
+SAOUHSC_02789	-	hypothetical protein
+S1088	-	RNA feature, intergenic transcript
+SAOUHSC_02790	-	hypothetical protein
+SAOUHSC_02791	-	pyrophosphohydrolase
+SAOUHSC_02793	pgcA	hypothetical protein
+S1089	-	RNA feature, 5'UTR of SAOUHSC_02794
+SAOUHSC_02794	scrA	hypothetical protein
+S1090	-	RNA feature, intergenic transcript
+SAOUHSC_02795	-	hypothetical protein
+SAOUHSC_02796	-	hypothetical protein
+SAOUHSC_02797	-	hypothetical protein
+SAOUHSC_02798	sasG	hypothetical protein
+SAOUHSC_02799	sarT	accessory regulator T
+S1091	-	RNA feature, 5'UTR of SAOUHSC_02799
+SAOUHSC_02800	sarU	hypothetical protein
+SAOUHSC_02801	gtaB	UTP-glucose-1-phosphate uridylyltransferase
+S1092	-	RNA feature, 5'UTR of SAOUHSC_02801
+SAOUHSC_02802	fnbB	fibronectin binding protein B
+SAOUHSC_02803	fnbA	fibronectin-binding protein
+SAOUHSC_02804	-	hypothetical protein
+SAOUHSC_02805	-	hypothetical protein
+SAOUHSC_02806	gntP	gluconate permease
+S1093	-	RNA feature, intergenic transcript
+SAOUHSC_02808	gntK	gluconate kinase
+SAOUHSC_02809	gntR	gluconate operon transcriptional repressor
+SAOUHSC_02810	-	hypothetical protein
+S1094	-	RNA feature, intergenic transcript
+SAOUHSC_02811	relP	hypothetical protein
+SAOUHSC_02812	-	hypothetical protein
+S1095	-	RNA feature, independent transcript, antisense RNA
+S1096	-	RNA feature, intergenic transcript
+SAOUHSC_02813	-	
+S1097	-	RNA feature, 5'UTR of SAOUHSC_02814
+SAOUHSC_02815	-	hypothetical protein
+S1098	-	RNA feature, 5'UTR of SAOUHSC_02815
+S1099	-	RNA feature, 5'UTR of SAOUHSC_02816
+SAOUHSC_02816	-	hypothetical protein
+SAOUHSC_02817	-	hypothetical protein
+SAOUHSC_02818	-	hypothetical protein
+SAOUHSC_02819	-	hypothetical protein
+SAOUHSC_02820	-	hypothetical protein
+SAOUHSC_02821	-	membrane spanning protein
+S1100	-	RNA feature, 3'UTR of SAOUHSC_02821
+SAOUHSC_02822	fbp	hypothetical protein
+SAOUHSC_A02680	-	hypothetical protein
+S1101	-	RNA feature, 5'UTR of SAOUHSC_02823
+SAOUHSC_02823	-	hypothetical protein
+S1102	-	RNA feature, 3'UTR of SAOUHSC_02823
+SAOUHSC_02824	mhqD	hypothetical protein
+SAOUHSC_02825	mhqE	hypothetical protein
+SAOUHSC_02826	mhqR	hypothetical protein
+SAOUHSC_02827	-	hypothetical protein
+SAOUHSC_02828	-	hypothetical protein
+SAOUHSC_02829	frp	NAD(P)H-flavin oxidoreductase
+S1103	-	RNA feature, 5'UTR of SAOUHSC_02830
+SAOUHSC_02830	ddh	D-lactate dehydrogenase
+SAOUHSC_02831	-	hypothetical protein
+S1104	-	RNA feature, 5'UTR of SAOUHSC_02832
+SAOUHSC_02832	-	hypothetical protein
+SAOUHSC_02833	-	hypothetical protein
+SAOUHSC_02834	srtA	sortase
+SAOUHSC_02836	-	hypothetical protein
+S1105	-	RNA feature, 3'UTR of SAOUHSC_02836
+SAOUHSC_02837	-	hypothetical protein
+SAOUHSC_02838	-	hypothetical protein
+SAOUHSC_02839	sdaAA	L-serine dehydratase, iron-sulfur-dependent subunit alpha
+SAOUHSC_02840	sdaAB	L-serine dehydratase iron-sulfur-dependent subunit beta
+SAOUHSC_02841	-	hypothetical protein
+S1106	-	RNA feature, 5'UTR of SAOUHSC_02841
+S1107	-	RNA feature, 5'UTR of SAOUHSC_02841
+SAOUHSC_02842	-	hypothetical protein
+S1108	-	RNA feature, 3'UTR of SAOUHSC_02842
+S1109	-	RNA feature, 5'UTR of SAOUHSC_02843
+SAOUHSC_02843	-	hypothetical protein
+SAOUHSC_02844	-	hypothetical protein
+S1110	-	RNA feature, intergenic transcript
+SAOUHSC_02845	-	hypothetical protein
+SAOUHSC_02846	-	hypothetical protein
+S1111	-	RNA feature, 3'UTR of SAOUHSC_02848
+SAOUHSC_02848	glcB	PTS system glucose-specific transporter subunit IIABC
+S1112	-	RNA feature, 5'UTR of SAOUHSC_02848
+SAOUHSC_02849	cidC	pyruvate oxidase
+SAOUHSC_02850	cidB	hypothetical protein
+SAOUHSC_02851	cidA	hypothetical protein
+SAOUHSC_02852	cidR	hypothetical protein
+S1113	-	RNA feature, 5'UTR of SAOUHSC_02852
+SAOUHSC_02853	-	hypothetical protein
+S1114	-	RNA feature, 3'UTR of SAOUHSC_02853
+SAOUHSC_02855	-	LysM domain-containing protein
+S1115	-	RNA feature, 3'UTR of SAOUHSC_02856
+SAOUHSC_02856	-	hypothetical protein
+S1116	-	RNA feature, intergenic transcript
+SAOUHSC_02857	-	hypothetical protein
+S1117	-	RNA feature, intergenic transcript
+SAOUHSC_02858	-	hypothetical protein
+S1118	-	RNA feature, 3'UTR of SAOUHSC_02859
+SAOUHSC_02859	mvaA	hydroxymethylglutaryl-CoA reductase
+S1119	-	RNA feature, 5'UTR of SAOUHSC_02859
+S1120	-	RNA feature, 5'UTR of SAOUHSC_02860
+SAOUHSC_02860	mvaS	HMG-CoA synthase
+S1121	-	RNA feature, 3'UTR of SAOUHSC_02861
+SAOUHSC_02861	-	methylated-DNA--protein-cysteine methyltransferase
+S1122	-	RNA feature, 5'UTR of SAOUHSC_02862
+SAOUHSC_02862	clpL	ATP-dependent Clp protease ATP-binding subunit ClpC
+SAOUHSC_02863	-	hypothetical protein
+SAOUHSC_02864	feoB	ferrous iron transport protein B
+SAOUHSC_02865	feoA	hypothetical protein
+SAOUHSC_02866	farE	hypothetical protein
+S1123	-	RNA feature, 5'UTR of SAOUHSC_02866
+S1124	-	RNA feature, 5'UTR of SAOUHSC_02867
+SAOUHSC_02867	farR	hypothetical protein
+SAOUHSC_02868	-	hypothetical protein
+SAOUHSC_02869	rocA	1-pyrroline-5-carboxylate dehydrogenase
+S1125	-	RNA feature, 5'UTR of SAOUHSC_02869
+SAOUHSC_02871	-	hypothetical protein
+SAOUHSC_02872	cwrA	hypothetical protein
+S1126	-	RNA feature, 3'UTR of SAOUHSC_02872
+SAOUHSC_02873	copA	cation transporter E1-E2 family ATPase
+S1127	-	RNA feature, intergenic transcript
+SAOUHSC_02874	copZ	cation transporter E1-E2 family ATPase
+SAOUHSC_02875	-	D-lactate dehydrogenase
+SAOUHSC_02876	-	hypothetical protein
+S1128	-	RNA feature, 5'UTR of SAOUHSC_02876
+S1129	-	RNA feature, 3'UTR of SAOUHSC_02877
+SAOUHSC_02877	crtN	squalene synthase
+SAOUHSC_02879	crtM	squalene desaturase
+SAOUHSC_02880	crtQ	hypothetical protein
+SAOUHSC_02881	crtP	hypothetical protein
+SAOUHSC_02882	crtO	hypothetical protein
+S1130	-	RNA feature, 5'UTR of SAOUHSC_02882
+SAOUHSC_02883	-	LysM domain-containing protein
+S1131	-	RNA feature, 5'UTR of SAOUHSC_02883
+SAOUHSC_02885	oatA	hypothetical protein
+S1132	-	RNA feature, intergenic transcript
+SAOUHSC_02886	-	hypothetical protein
+S1133	-	RNA feature, intergenic transcript
+SAOUHSC_02887	isaA	immunodominant antigen A
+S1134	-	RNA feature, 5'UTR of SAOUHSC_02887
+S1135	-	RNA feature, 3'UTR of SAOUHSC_02888
+SAOUHSC_02888	-	hypothetical protein
+S1136	-	RNA feature, intergenic transcript
+SAOUHSC_02889	-	hypothetical protein
+SAOUHSC_02890	-	hypothetical protein
+SAOUHSC_02891	-	hypothetical protein
+SAOUHSC_02892	-	hypothetical protein
+SAOUHSC_02893	-	hypothetical protein
+SAOUHSC_02894	-	hypothetical protein
+SAOUHSC_02895	-	hypothetical protein
+SAOUHSC_02896	-	hypothetical protein
+S1137	-	RNA feature, 5'UTR of SAOUHSC_02896
+SAOUHSC_02897	gbaA	hypothetical protein
+SAOUHSC_02898	gbaB	hypothetical protein
+S1138	-	RNA feature, 5'UTR of SAOUHSC_02899
+SAOUHSC_02899	-	hypothetical protein
+SAOUHSC_02900	-	hypothetical protein
+S1139	-	RNA feature, 3'UTR of SAOUHSC_02901
+SAOUHSC_02901	-	hypothetical protein
+S1140	-	RNA feature, intergenic transcript
+SAOUHSC_02902	-	
+SAOUHSC_02904	-	hypothetical protein
+S1141	-	RNA feature, 5'UTR of SAOUHSC_02904
+S1142	-	RNA feature, 3'UTR of SAOUHSC_02905
+SAOUHSC_02905	-	hypothetical protein
+SAOUHSC_02906	lapT2	hypothetical protein
+SAOUHSC_02907	lapT1	hypothetical protein
+SAOUHSC_02908	-	hypothetical protein
+S1143	-	RNA feature, 5'UTR of SAOUHSC_02909
+SAOUHSC_02909	pyrD	dihydroorotate dehydrogenase 2
+S1144	-	RNA feature, 5'UTR of SAOUHSC_02910
+SAOUHSC_02910	-	hypothetical protein
+S1145	-	RNA feature, 3'UTR of SAOUHSC_02910
+SAOUHSC_02911	-	hypothetical protein
+SAOUHSC_02912	-	hypothetical protein
+SAOUHSC_02913	-	hypothetical protein
+SAOUHSC_02914	-	hypothetical protein
+SAOUHSC_02915	-	hypothetical protein
+SAOUHSC_02916	panD	aspartate alpha-decarboxylase
+SAOUHSC_02918	panC	pantoate--beta-alanine ligase
+SAOUHSC_02919	panB	3-methyl-2-oxobutanoate hydroxymethyltransferase
+S1146	-	RNA feature, 5'UTR of SAOUHSC_02919, antisense RNA
+SAOUHSC_02920	panE	2-dehydropantoate 2-reductase
+SAOUHSC_02921	budA2	alpha-acetolactate decarboxylase
+S1147	-	RNA feature, 5'UTR of SAOUHSC_02921
+SAOUHSC_02922	ldh2	L-lactate dehydrogenase
+S1148	-	RNA feature, 5'UTR of SAOUHSC_02922
+S1149	-	RNA feature, 5'UTR of SAOUHSC_02923, antisense RNA
+SAOUHSC_A02771	-	hypothetical protein
+SAOUHSC_02923	bcaP	hypothetical protein
+SAOUHSC_02924	-	4-aminobutyrate aminotransferase
+S1150	-	RNA feature, 5'UTR of SAOUHSC_02924
+SAOUHSC_02925	-	hypothetical protein
+S1151	-	RNA feature, intergenic transcript
+SAOUHSC_02926	fdaB	fructose-1,6-bisphosphate aldolase
+SAOUHSC_02927	lqo	malate:quinone oxidoreductase
+S1152	-	RNA feature, 5'UTR of SAOUHSC_02927
+S1153	-	RNA feature, 5'UTR of SAOUHSC_02927
+SAOUHSC_02928	-	hypothetical protein
+SAOUHSC_02929	mbcS	acetyl-CoA synthetase
+S1154	-	RNA feature, 5'UTR of SAOUHSC_02929
+S1155	-	RNA feature, intergenic transcript
+SAOUHSC_02930	-	hypothetical protein
+SAOUHSC_02931	-	hypothetical protein
+SAOUHSC_02932	betA	choline dehydrogenase
+S1156	-	RNA feature, intergenic transcript
+SAOUHSC_02933	betB	betaine aldehyde dehydrogenase
+SAOUHSC_02934	-	hypothetical protein
+SAOUHSC_02935	-	hypothetical protein
+S1157	-	RNA feature, 3'UTR of SAOUHSC_02935
+S1158	-	RNA feature, 3'UTR of SAOUHSC_02936
+SAOUHSC_02936	-	hypothetical protein
+SAOUHSC_02937	cudT	choline transporter
+S1159	-	RNA feature, 5'UTR of SAOUHSC_02937
+SAOUHSC_02939	-	hypothetical protein
+SAOUHSC_02940	-	hypothetical protein
+SAOUHSC_02941	nrdG	hypothetical protein
+SAOUHSC_02942	nrdD	anaerobic ribonucleoside triphosphate reductase
+SAOUHSC_02943	citM	citrate transporter
+SAOUHSC_02944	-	hypothetical protein
+S1160	-	RNA feature, intergenic transcript
+SAOUHSC_02945	cysG	precorrin-2 dehydrogenase
+SAOUHSC_02947	cysJ	sulfite reductase (NADPH) flavoprotein subunit alpha
+S1161	-	RNA feature, 5'UTR of SAOUHSC_02947, antisense RNA
+SAOUHSC_02948	-	hypothetical protein
+SAOUHSC_02949	gpxA2	hypothetical protein
+SAOUHSC_A02794	-	hypothetical protein
+S1162	-	RNA feature, 5'UTR of SAOUHSC_A02794
+SAOUHSC_02950	-	hypothetical protein
+SAOUHSC_A02795	-	hypothetical protein
+S1163	-	RNA feature, 5'UTR of SAOUHSC_02950, antisense RNA
+SAOUHSC_02953	braE	permease domain-containing protein
+SAOUHSC_02954	braD	ABC transporter ATP-binding protein
+SAOUHSC_02955	nsaS	nisin susceptibility-associated sensor histidine kinase
+SAOUHSC_02956	nsaR	nisin susceptibility-associated DNA-binding response regulator
+SAOUHSC_02957	-	hypothetical protein
+SAOUHSC_A02801	-	hypothetical protein
+SAOUHSC_02958	phoB	alkaline phosphatase III
+S1164	-	RNA feature, independent transcript, antisense RNA
+SAOUHSC_02960	-	hypothetical protein
+SAOUHSC_02961	-	hypothetical protein
+SAOUHSC_02962	estA	tributyrin esterase
+SAOUHSC_02963	clfB	clumping factor B
+SAOUHSC_02964	arcR	hypothetical protein
+S1165	-	RNA feature, independent transcript, antisense RNA
+SAOUHSC_02965	arcC	carbamate kinase
+SAOUHSC_02967	arcD	arginine/ornithine antiporter
+SAOUHSC_02968	arcB	ornithine carbamoyltransferase
+SAOUHSC_02969	arcA	arginine deiminase
+SAOUHSC_A02811	-	hypothetical protein
+SAOUHSC_02970	argR1	hypothetical protein
+SAOUHSC_02971	aur	zinc metalloproteinase aureolysin
+SAOUHSC_02972	isaB	immunodominant antigen B
+SAOUHSC_02973	-	hypothetical protein
+SAOUHSC_02974	-	hypothetical protein
+SAOUHSC_02975	manP	PTS system fructose-specific transporter subunit IIABC
+SAOUHSC_02976	pmi	mannose-6-phosphate isomerase
+SAOUHSC_02978	-	phage infection protein
+S1166	-	RNA feature, 5'UTR of SAOUHSC_02978
+S1167	-	RNA feature, 5'UTR of SAOUHSC_02979
+SAOUHSC_02979	scaH	N-acetylmuramoyl-L-alanine amidase
+S1168	-	RNA feature, 3'UTR of SAOUHSC_02980
+SAOUHSC_02980	-	hypothetical protein
+S1169	-	RNA feature, intergenic transcript
+SAOUHSC_02982	sasF	hypothetical protein
+S1170	-	RNA feature, intergenic transcript
+SAOUHSC_02983	gtfB	accessory Sec system glycosylation chaperone GtfB
+SAOUHSC_02984	gtfA	accessory Sec system glycosyltransferase GtfA
+SAOUHSC_02985	secA2	accessory Sec system translocase SecA2
+SAOUHSC_02986	asp3	accessory Sec system protein Asp3
+SAOUHSC_02987	asp2	accessory Sec system protein Asp2
+SAOUHSC_02988	asp1	accessory Sec system protein Asp1
+SAOUHSC_02989	secY2	accessory Sec system protein translocase subunit SecY2
+SAOUHSC_02990	sasA	hypothetical protein
+S1171	-	RNA feature, 5'UTR of SAOUHSC_02990
+SAOUHSC_02991	-	hypothetical protein
+S1172	-	RNA feature, intergenic transcript, antisense RNA
+SAOUHSC_02992	-	hypothetical protein
+SAOUHSC_02993	-	hypothetical protein
+SAOUHSC_02994	-	hypothetical protein
+SAOUHSC_02995	-	hypothetical protein
+SAOUHSC_02996	msrA3	methionine sulfoxide reductase A
+SAOUHSC_02997	-	hypothetical protein
+SAOUHSC_02998	cap1C	capsular polysaccharide biosynthesis protein Cap5C
+SAOUHSC_02999	cap1B	capsular polysaccharide biosynthesis protein Cap5B
+SAOUHSC_03000	cap1A	capsular polysaccharide biosynthesis protein CapA
+S1173	-	RNA feature, 3'UTR of SAOUHSC_03001
+SAOUHSC_03001	icaR	ica operon transcriptional regulator IcaR
+S1174	-	RNA feature, 5'UTR of SAOUHSC_03001
+SAOUHSC_03002	icaA	N-glycosyltransferase
+SAOUHSC_03003	icaD	hypothetical protein
+SAOUHSC_03004	icaB	intercellular adhesion protein B
+SAOUHSC_03005	icaC	intercellular adhesion protein C
+S1175	-	RNA feature, 3'UTR of SAOUHSC_03006
+SAOUHSC_03006	gehA	lipase
+S1176	-	RNA feature, 5'UTR of SAOUHSC_03006
+S1177	-	RNA feature, independent transcript, antisense RNA
+SAOUHSC_A02856	-	hypothetical protein
+S1178	-	RNA feature, intergenic transcript
+SAOUHSC_03008	hisF	multifunctional imidazole glycerol phosphate synthase subunit/phosphoribosyl-AMP cyclohydrolase/phosphoribosyl-ATP pyrophosphatase
+SAOUHSC_03009	hisA	1-(5-phosphoribosyl)-5-[(5- phosphoribosylamino)methylideneamino] imidazole-4-carboxamide isomerase
+SAOUHSC_03010	hisH	imidazole glycerol phosphate synthase subunit HisH
+SAOUHSC_03011	hisB	imidazoleglycerol-phosphate dehydratase
+SAOUHSC_03012	-	histidinol-phosphate aminotransferase
+SAOUHSC_03013	hisD	histidinol dehydrogenase
+SAOUHSC_03014	hisG	ATP phosphoribosyltransferase catalytic subunit
+SAOUHSC_03015	hisZ	ATP phosphoribosyltransferase regulatory subunit
+S1179	-	RNA feature, 5'UTR of SAOUHSC_03015
+SAOUHSC_03016	-	hypothetical protein
+S1180	-	RNA feature, intergenic transcript
+SAOUHSC_03017	-	hypothetical protein
+SAOUHSC_03018	-	hypothetical protein
+SAOUHSC_03019	-	ABC transporter ATP-binding protein
+SAOUHSC_03020	-	hypothetical protein
+SAOUHSC_03021	-	hypothetical protein
+S1181	-	RNA feature, 5'UTR of SAOUHSC_03021
+S1182	-	RNA feature, 5'UTR of SAOUHSC_03022
+SAOUHSC_03022	-	hypothetical protein
+SAOUHSC_03023	drp35	lactonase Drp35
+S1183	-	RNA feature, 5'UTR of SAOUHSC_03024
+SAOUHSC_03024	-	hypothetical protein
+SAOUHSC_03025	pcp	pyrrolidone-carboxylate peptidase
+S1184	-	RNA feature, 3'UTR of SAOUHSC_03026
+SAOUHSC_03026	-	hypothetical protein
+SAOUHSC_03027	-	hypothetical protein
+SAOUHSC_03028	bstA	hypothetical protein
+SAOUHSC_03030	-	sodium, sulfate symporter
+SAOUHSC_03031	rarD	hypothetical protein
+SAOUHSC_03032	-	hypothetical protein
+SAOUHSC_03033	nixA	high affinity nickel transporter
+S1185	-	RNA feature, 3'UTR of SAOUHSC_03033
+SAOUHSC_03034	-	hypothetical protein
+SAOUHSC_03035	-	hypothetical protein
+SAOUHSC_03036	vraD	ABC transporter ATP-binding protein
+SAOUHSC_03037	vraE	permease
+SAOUHSC_03037a	vraH	membrane protein
+SAOUHSC_03040	-	integrase/recombinase
+SAOUHSC_03041	-	hypothetical protein
+SAOUHSC_03042	-	integrase/recombinase core subunit
+SAOUHSC_3042a	vraH2	SAOUHSC_13820
+S1186	-	RNA feature, 5'UTR of SAOUHSC_03045
+SAOUHSC_03045	cspB	cold shock protein
+SAOUHSC_03046	mbtS	helix-turn-helix domain-containing protein
+S1187	-	RNA feature, intergenic transcript
+SAOUHSC_03047	-	hypothetical protein
+S1188	-	RNA feature, intergenic transcript
+SAOUHSC_03048	-	hypothetical protein
+SAOUHSC_03049	noc	hypothetical protein
+SAOUHSC_03051	gidB	16S rRNA methyltransferase GidB
+SAOUHSC_03052	gidA	tRNA uridine 5-carboxymethylaminomethyl modification protein GidA
+SAOUHSC_03053	trmE	tRNA modification GTPase TrmE
+S1190	-	RNA feature, intergenic transcript
+SAOUHSC_03054	rnpA	ribonuclease P
+S1191	-	RNA feature, intergenic transcript
+SAOUHSC_03055	rpmH	50S ribosomal protein L34
+S1192	-	RNA feature, 5'UTR of SAOUHSC_03055
+
+created by aureowiki on 2026 Dec 06
