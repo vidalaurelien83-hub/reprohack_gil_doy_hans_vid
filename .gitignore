@@ -21,6 +21,8 @@ Rapport_latex/*.fls
 Rapport_latex/*.synctex.gz
 Rapport_latex/*.out
 Rapport_latex/*.toc
+# PDF compilé : la version versionnée est Rapport_Reprohackathon.pdf (racine)
+Rapport_latex/rapport.pdf
 
 # Fichiers de verrou Word
 ~$*

@@ -1,0 +1,3 @@
+# Après chaque compilation réussie, copie le PDF à la racine du dépôt
+# (Rapport_Reprohackathon.pdf). Utilisé par latexmk et par LaTeX Workshop (VS Code).
+$pdflatex = 'pdflatex %O %S && cp %D ../Rapport_Reprohackathon.pdf';
